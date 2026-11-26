@@ -89,7 +89,7 @@ export const ProceduresPlaceholderPage: React.FC = () => {
             <CheckCircle2 className="w-6 h-6 text-medical-primary" />
             <h3 className="font-serif text-lg font-bold text-navy-800">Recuperación Asistida</h3>
             <p className="text-xs text-graphite-body leading-relaxed">
-              Acompañamiento 1 a 1 con la Jefa de Enfermería Dora Calderón Vega y guardia postoperatoria 24/7.
+              Acompañamiento continuo 1 a 1 por nuestro equipo de profesionales y auxiliares de enfermería, con guardia postoperatoria 24/7.
             </p>
           </div>
         </div>
@@ -100,7 +100,7 @@ export const ProceduresPlaceholderPage: React.FC = () => {
             Agenda tu valoración para {currentProcedure.name}
           </h2>
           <p className="text-xs sm:text-sm text-cream-200/90 max-w-xl mx-auto leading-relaxed">
-            El Dr. Andrés Gómez analizará tu caso en consulta diagnóstica personalizada en el Consultorio 805 de Torre Zentai Bogotá o mediante teleconsulta médica guiada.
+            El Dr. Andrés Gómez analizará tu caso en consulta de valoración presencial en el Consultorio 805 de Torre Zentai Bogotá o mediante teleconsulta médica guiada.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link
@@ -182,7 +182,7 @@ export const ProceduresPlaceholderPage: React.FC = () => {
     <div className="py-10 lg:py-16 space-y-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SectionHeading
         kicker="Catálogo Quirúrgico Integral"
-        title="Los 28 procedimientos quirúrgicos con *excelencia* y rigor bioético"
+        title="Los 29 procedimientos quirúrgicos con *excelencia* y rigor bioético"
         subtitle="Explora nuestras tres áreas quirúrgicas especializadas: Cirugía Corporal, Facial e Íntima en Bogotá."
       />
 

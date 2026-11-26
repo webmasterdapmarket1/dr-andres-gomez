@@ -311,12 +311,12 @@ export const ContactPage: React.FC = () => {
           <div className="rounded-3xl overflow-hidden border border-cream-300 shadow-sm">
             <img
               src="/images/consulta-examen.png"
-              alt="Consultorio médico de valoración diagnóstica"
+              alt="Consultorio médico de valoración presencial"
               className="w-full h-64 object-cover"
               loading="lazy"
             />
             <div className="p-4 bg-white text-xs">
-              <span className="font-bold text-navy-800 block">Consultorio de Valoración Diagnóstica</span>
+              <span className="font-bold text-navy-800 block">Consultorio de Valoración Presencial</span>
               <span className="text-graphite-muted">Espacio médico equipado para evaluación clínica y antropométrica.</span>
             </div>
           </div>

@@ -48,7 +48,7 @@ export const ProceduresIndexPage: React.FC = () => {
   const intimaCount = allProcedures.filter((p) => p.category === 'cirugia-intima').length;
 
   const whatsappGeneralUrl = `https://wa.me/573123255900?text=${encodeURIComponent(
-    'Hola Dr. Andrés Gómez, deseo agendar una valoración diagnóstica para cirugía plástica en Torre Zentai.'
+    'Hola Dr. Andrés Gómez, deseo agendar una consulta de valoración presencial para cirugía plástica en Torre Zentai.'
   )}`;
 
   return (
@@ -74,8 +74,8 @@ export const ProceduresIndexPage: React.FC = () => {
 
         <SectionHeading
           kicker="Catálogo Quirúrgico de Vanguardia"
-          title="28 Procedimientos Diseñados para una *armonía* natural"
-          subtitle="Cirugía plástica de alta definición, protocolos hospitalarios acreditados y tecnología Vaser/Láser en Torre Zentai, Bogotá."
+          title="29 Procedimientos Diseñados para una *armonía* natural"
+          subtitle="Cirugía plástica con protocolos hospitalarios acreditados, tecnología láser personalizada y J-Plasma (Renuvion) en Torre Zentai, Bogotá."
           align="center"
           className="mb-8"
         />
@@ -84,11 +84,11 @@ export const ProceduresIndexPage: React.FC = () => {
         <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-4 text-xs font-semibold text-navy-800 mb-12">
           <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-cream-300 shadow-sm">
             <GeneralSurgery className="w-4 h-4 text-medical-primary" />
-            28 Procedimientos Quirúrgicos
+            29 Procedimientos Quirúrgicos
           </span>
           <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-cream-300 shadow-sm">
             <span className="w-2 h-2 rounded-full bg-medical-primary" />
-            15 Cirugía Corporal
+            17 Cirugía Corporal
           </span>
           <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-cream-300 shadow-sm">
             <span className="w-2 h-2 rounded-full bg-medical-primary" />
@@ -96,7 +96,7 @@ export const ProceduresIndexPage: React.FC = () => {
           </span>
           <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-cream-300 shadow-sm">
             <ShieldCheck className="w-4 h-4 text-medical-primary" />
-            6 Cirugía Íntima
+            5 Cirugía Íntima
           </span>
           <a
             href={siteConfig.contact.address.mapsUrl}
@@ -120,23 +120,23 @@ export const ProceduresIndexPage: React.FC = () => {
                   Especialidad Quirúrgica
                 </span>
                 <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-cream-50 text-navy-800 border border-cream-300">
-                  15 Cirugías
+                  17 Cirugías
                 </span>
               </div>
               <h2 className="font-serif text-2xl font-semibold text-navy-800 mb-2">
                 Cirugía Corporal
               </h2>
               <p className="text-sm text-graphite-body mb-4 leading-relaxed">
-                Contorno tridimensional y cirugía mamaria de alta definición con tecnologías Vaser, Láser, Tensamax y Microaire.
+                Contorno corporal y cirugía mamaria integrando tecnología láser personalizada, J-Plasma (Renuvion), Tensamax y Microaire.
               </p>
               <ul className="space-y-1.5 text-xs text-graphite-muted mb-6">
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="w-3.5 h-3.5 text-medical-primary shrink-0" />
-                  <span>10 Procedimientos de Contorno Corporal HD</span>
+                  <span>13 Procedimientos de Contorno y Tecnología</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="w-3.5 h-3.5 text-medical-primary shrink-0" />
-                  <span>5 Procedimientos de Cirugía Mamaria</span>
+                  <span>4 Procedimientos de Cirugía Mamaria</span>
                 </li>
               </ul>
             </div>
@@ -194,14 +194,14 @@ export const ProceduresIndexPage: React.FC = () => {
                   Especialidad Quirúrgica
                 </span>
                 <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-cream-50 text-navy-800 border border-cream-300">
-                  6 Cirugías
+                  5 Cirugías
                 </span>
               </div>
               <h2 className="font-serif text-2xl font-semibold text-navy-800 mb-2">
                 Cirugía Íntima
               </h2>
               <p className="text-sm text-graphite-body mb-4 leading-relaxed">
-                Ginecoestética y cirugía reconstructiva con rigor médico, recuperación funcional y protocolo de confidencialidad absoluta.
+                Procedimientos íntimos femeninos y masculinos con rigor médico, recuperación funcional y protocolo de confidencialidad absoluta.
               </p>
               <ul className="space-y-1.5 text-xs text-graphite-muted mb-6">
                 <li className="flex items-center gap-2">
@@ -210,7 +210,7 @@ export const ProceduresIndexPage: React.FC = () => {
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="w-3.5 h-3.5 text-medical-primary shrink-0" />
-                  <span>Labioplastia, Vaginoplastia y Tensado Láser</span>
+                  <span>Rejuvenecimiento Vaginal, Faloplastia y más</span>
                 </li>
               </ul>
             </div>
@@ -351,7 +351,7 @@ export const ProceduresIndexPage: React.FC = () => {
               VALORACIÓN MÉDICA PERSONALIZADA
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl font-semibold text-white mb-4 leading-tight">
-              Toda transformación comienza con una valoración diagnóstica <em className="italic text-medical-soft">honesta</em>
+              Toda transformación comienza con una consulta de valoración <em className="italic text-medical-soft">honesta</em>
             </h2>
             <p className="text-sm sm:text-base text-cream-200/90 leading-relaxed mb-8">
               En consultorios privados en Torre Zentai, Bogotá, el Dr. Andrés Gómez analiza tu estructura anatómica, historia clínica y expectativas para estructurar un plan quirúrgico a tu medida.

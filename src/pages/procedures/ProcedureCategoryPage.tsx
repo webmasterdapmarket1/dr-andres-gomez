@@ -33,15 +33,15 @@ const CATEGORY_CONFIGS: Record<ProcedureCategory, CategoryConfig> = {
   'cirugia-facial': {
     kicker: 'Armonización Estructural y Rejuvenecimiento',
     title: 'Cirugía Facial y Armonización con *precisión* milimétrica',
-    subtitle: 'Procedimientos faciales que buscan restaurar la juventud y balance de las facciones preservando la expresividad natural y evitando resultados artificiales o sobrecorregidos.',
-    doctorQuote: 'En cirugía facial, un milímetro marca la diferencia entre un resultado imperceptible y uno artificial. La preservación de los vectores naturales de tensión y la tecnología ultrasónica garantizan recuperaciones nobles y resultados armónicos.',
+    subtitle: 'Procedimientos faciales que buscan restaurar la juventud y balance de las facciones preservando la expresividad natural y el equilibrio anatómico.',
+    doctorQuote: 'En cirugía facial, un milímetro marca la diferencia entre un resultado imperceptible y uno artificial. La preservación de los vectores naturales de tensión y la tecnología ultrasónica favorecen recuperaciones nobles y resultados armónicos.',
     categoryLabel: 'Cirugía Facial',
   },
   'cirugia-intima': {
-    kicker: 'Ginecoestética y Reconstrucción Funcional',
-    title: 'Cirugía Íntima Femenina con Rigor y *confidencialidad* absoluta',
-    subtitle: 'Cirugía estética y reconstructiva de la zona íntima enfocada en restituir el confort funcional, la simetría anatómica y la seguridad personal bajo los más estrictos estándares de bioética.',
-    doctorQuote: 'La cirugía íntima es ante todo una restauración de la calidad de vida y la comodidad de la mujer. Abordamos cada caso desde el respeto absoluto, la ciencia médica y la privacidad más rigurosa.',
+    kicker: 'Estética y Reconstrucción Íntima',
+    title: 'Cirugía Íntima con Rigor y *confidencialidad* absoluta',
+    subtitle: 'Cirugía estética y reconstructiva de la zona íntima femenina y masculina enfocada en restituir el confort funcional, la simetría anatómica y la seguridad personal bajo estrictos estándares de bioética.',
+    doctorQuote: 'La cirugía íntima es ante todo una restauración de la calidad de vida y la comodidad del paciente. Abordamos cada caso desde el respeto absoluto, la ciencia médica y la privacidad más rigurosa.',
     categoryLabel: 'Cirugía Íntima',
   },
 };
@@ -97,7 +97,7 @@ export const ProcedureCategoryPage: React.FC<ProcedureCategoryPageProps> = ({
   ).length;
 
   const whatsappUrl = `https://wa.me/573123255900?text=${encodeURIComponent(
-    `Hola Dr. Andrés Gómez, deseo agendar una valoración médica para procedimientos de ${config.categoryLabel} en Torre Zentai.`
+    `Hola Dr. Andrés Gómez, deseo agendar una consulta de valoración presencial para procedimientos de ${config.categoryLabel} en Torre Zentai.`
   )}`;
 
   return (
@@ -260,10 +260,10 @@ export const ProcedureCategoryPage: React.FC<ProcedureCategoryPageProps> = ({
               ATENCIÓN PERSONALIZADA EN TORRE ZENTAI
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl font-semibold text-white mb-4 leading-tight">
-              ¿Deseas saber si eres candidato para una cirugía de <em className="italic text-medical-soft">{config.categoryLabel}</em>?
+              ¿Deseas saber si eres candidato para un procedimiento de <em className="italic text-medical-soft">{config.categoryLabel}</em>?
             </h2>
             <p className="text-sm sm:text-base text-cream-200/90 leading-relaxed mb-8">
-              Agenda tu consulta diagnóstica presencial en Torre Zentai, Bogotá, o solicita una teleconsulta guiada si resides fuera de la ciudad.
+              Agenda tu consulta de valoración presencial en Torre Zentai, Bogotá, o solicita una teleconsulta guiada si resides fuera de la ciudad.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

@@ -62,8 +62,8 @@ export const BookAppointmentPage: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         <SectionHeading
           kicker="Atención Personalizada en Torre Zentai"
-          title="Reserva tu cita de *valoración* médica diagnóstica"
-          subtitle="Da el primer paso hacia tu procedimiento con el Dr. Andrés Gómez. Valoración presencial en Bogotá o teleconsulta virtual guiada si resides fuera de la ciudad."
+          title="Reserva tu cita de *valoración* médica presencial"
+          subtitle="Da el primer paso hacia tu procedimiento con el Dr. Andrés Gómez. Consulta de valoración presencial en Bogotá o teleconsulta virtual guiada si resides fuera de la ciudad."
         />
 
         {/* 3-Step Journey Infographic */}
@@ -219,10 +219,10 @@ export const BookAppointmentPage: React.FC = () => {
                     />
                   </div>
 
-                  {/* 28-Procedure <optgroup> Selector */}
+                  {/* 29-Procedure <optgroup> Selector */}
                   <div className="space-y-1.5">
                     <label htmlFor="procedure" className="text-xs font-bold text-navy-800">
-                      Procedimiento de Interés (28) *
+                      Procedimiento de Interés (29) *
                     </label>
                     <select
                       id="procedure"
@@ -243,8 +243,8 @@ export const BookAppointmentPage: React.FC = () => {
                         </optgroup>
                       ))}
                       <optgroup label="Otra opción">
-                        <option value="Valoración diagnóstica general / Múltiples zonas">
-                          Valoración diagnóstica general / Múltiples zonas
+                        <option value="Consulta de valoración general / Múltiples zonas">
+                          Consulta de valoración general / Múltiples zonas
                         </option>
                       </optgroup>
                     </select>

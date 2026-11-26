@@ -71,7 +71,7 @@ export const ProcedureDetailPage: React.FC<ProcedureDetailPageProps> = ({
   const whatsappConsultationUrl = `https://wa.me/573123255900?text=${encodeURIComponent(
     procedure.isSensitiveIntimate
       ? `Hola Dr. Andrés Gómez, deseo agendar una consulta médica privada y confidencial sobre ${procedure.name} en Torre Zentai.`
-      : `Hola Dr. Andrés Gómez, deseo agendar una valoración diagnóstica para ${procedure.name} en Torre Zentai.`
+      : `Hola Dr. Andrés Gómez, deseo agendar una consulta de valoración presencial para ${procedure.name} en Torre Zentai.`
   )}`;
 
   const toggleFaq = (index: number) => {
@@ -181,7 +181,7 @@ export const ProcedureDetailPage: React.FC<ProcedureDetailPageProps> = ({
                 className="btn-primary inline-flex items-center gap-2 text-sm font-semibold shadow-md"
               >
                 <Calendar className="w-4 h-4" />
-                <span>Solicitar Valoración Diagnóstica</span>
+                <span>Agendar Consulta de Valoración</span>
               </Link>
 
               <a
@@ -521,7 +521,7 @@ export const ProcedureDetailPage: React.FC<ProcedureDetailPageProps> = ({
               {procedure.isSensitiveIntimate && (
                 <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-medical-soft bg-navy-800 px-2 py-0.5 rounded-full border border-navy-700">
                   <Lock className="w-3 h-3 text-medical-soft" />
-                  Privacidad Garantizada
+                  Privacidad Protegida
                 </span>
               )}
             </div>
@@ -530,7 +530,7 @@ export const ProcedureDetailPage: React.FC<ProcedureDetailPageProps> = ({
               id="cta-heading"
               className="font-serif text-2xl sm:text-4xl font-semibold text-white mb-4 leading-tight"
             >
-              Agenda tu valoración diagnóstica para <em className="italic text-medical-soft">{procedure.name}</em>
+              Agenda tu consulta de valoración para <em className="italic text-medical-soft">{procedure.name}</em>
             </h2>
 
             <p className="text-sm sm:text-base text-cream-200/90 leading-relaxed mb-6">

@@ -7,7 +7,7 @@
  * - Primary CTAs: Agendar Consulta de Valoración | Explorar Procedimientos
  * - Hero typography rule: title="Cirugía Plástica Avanzada con *excelencia* y naturalidad"
  * - Button transitions: transition-shadow
- * - Medical trust cards: Seguridad Quirúrgica | 28 Procedimientos | Tecnología Avanzada
+ * - Medical trust cards: Seguridad Quirúrgica | 29 Procedimientos | Tecnología Avanzada
  * - Medical icons: ShieldCheck | Stethoscope | GeneralSurgery
  * - Institutional backing: Clínica Colombiana de Obesidad y Metabolismo (CCOM)
  * - Credential membership: Sociedad Colombiana de Cirugía Plástica (SCCP)
@@ -59,7 +59,7 @@ export const App: React.FC = () => {
           <Route path="/recursos/historias-de-vida/:slug" element={<StoryDetailPage />} />
           <Route path="/recursos/prensa" element={<PressPage />} />
 
-          {/* Catálogo Quirúrgico (28 Procedimientos) */}
+          {/* Catálogo Quirúrgico (29 Procedimientos) */}
           <Route path="/procedimientos/*" element={<ProcedureRoutes />} />
 
           {/* Conversión, Contacto & Legal */}

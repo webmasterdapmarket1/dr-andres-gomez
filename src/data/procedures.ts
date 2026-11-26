@@ -235,34 +235,34 @@ export const procedures: Procedure[] = [
         answer: 'Se recomiendan entre 15 y 21 días de reposo relativo para labores de oficina, y 6 a 8 semanas para levantar pesos o ejercicio físico intenso.'
       }
     ],
-    relatedSlugs: ['lipoescultura-laser', 'mini-abdominoplastia', 'aumento-de-senos'],
+    relatedSlugs: ['lipoescultura-laser', 'levantamiento-de-gluteos', 'aumento-de-senos'],
     isSensitiveIntimate: false
   },
   {
-    id: 'mini-abdominoplastia',
-    slug: 'mini-abdominoplastia',
-    aliases: ['mini-lipectomia'],
-    name: 'Mini-abdominoplastia',
-    subtitle: 'Corrección localizada del abdomen inferior con cicatriz reducida',
+    id: 'levantamiento-de-gluteos',
+    slug: 'levantamiento-de-gluteos',
+    aliases: ['pexia-glutea-laser', 'lifting-gluteo'],
+    name: 'Levantamiento de Glúteos / Pexia Glútea',
+    subtitle: 'Elevación y reafirmación del tejido glúteo con soporte anatómico y tecnología láser',
     category: 'cirugia-corporal',
     bodySubcategory: 'contorno-corporal',
-    shortDescription: 'Variante conservadora de la abdominoplastia enfocada en el área infraumbilical sin transposición del ombligo.',
-    overview: 'Intervención quirúrgica diseñada para pacientes con flacidez moderada exclusivamente localizada debajo del ombligo. Permite tensar la musculatura inferior sin requerir cicatriz periumbilical ni cortes amplios.',
+    shortDescription: 'Procedimiento quirúrgico que eleva y redefine el contorno glúteo corrigiendo el descolgamiento tisular.',
+    overview: 'La pexia o levantamiento glúteo reposiciona los tejidos descendidos por pérdida ponderal o envejecimiento dérmico, remodelando el polo superior y definiendo el surco subglúteo con asistencia láser o resección cutánea discreta.',
     candidateProfile: [
-      'Pacientes delgadas con abultamiento o piel suelta solo en el bajo vientre',
-      'Sin diástasis muscular supraumbilical significativa',
-      'Cicatriz de cesárea previa hundida o adherida que requiere corrección'
+      'Pacientes con ptosis o caída del tejido glúteo tras pérdida de peso significativa',
+      'Flacidez cutánea en el polo inferior del glúteo y pérdida de definición del surco',
+      'Deseo de elevar y reafirmar la forma glútea con aspecto armónico'
     ],
     keyBenefits: [
-      'Cicatriz corta similar a la de una cesárea previa',
-      'No altera ni transpone el ombligo natural del paciente',
-      'Recuperación mucho más corta y menor dolor posoperatorio'
+      'Elevación natural del contorno glúteo y recuperación de la firmeza',
+      'Definición del pliegue subglúteo con transición armónica hacia el muslo',
+      'Combinable con lipoinyección glútea o tecnologías de retracción cutánea'
     ],
     clinicalMetrics: {
-      anesthesia: 'Anestesia peridural o local con sedación',
-      duration: '1.5 a 2 horas',
-      recovery: '7 a 10 días',
-      hospitalStay: 'Ambulatorio'
+      anesthesia: 'Anestesia peridural o general',
+      duration: '2 a 3 horas',
+      recovery: '10 a 14 días',
+      hospitalStay: 'Ambulatorio o 1 noche'
     },
     preparation: [
       'Exámenes sanguíneos prequirúrgicos completos',
@@ -270,25 +270,25 @@ export const procedures: Procedure[] = [
       'Suspensión de fármacos que alteren la coagulación'
     ],
     postCare: [
-      'Reposo relativo de 7 días con deambulación suave',
-      'Faja de contorno moderado durante 4 a 6 semanas',
-      'Higiene antiséptica de la incisión baja'
+      'Uso de faja compresiva anatómica durante 4 a 6 semanas',
+      'Evitar presión directa prolongada las primeras 2 semanas',
+      'Drenajes linfáticos postoperatorios asistidos'
     ],
     faqs: [
       {
-        question: '¿Se toca el ombligo en una mini-abdominoplastia?',
-        answer: 'No, el ombligo permanece en su posición y fijación anatómica original sin ninguna incisión ni cicatriz a su alrededor.'
+        question: '¿Se puede combinar con lipoinyección glútea?',
+        answer: 'Sí, en muchos casos se combina el levantamiento con transferencia grasa autóloga para aportar proyección al polo superior.'
       },
       {
-        question: '¿Es más rápida la recuperación?',
-        answer: 'Sí, al no requerir plicatura supraumbilical extensa ni despegamiento completo de tejidos, la reincorporación a oficina suele tomar 7 días.'
+        question: '¿Dónde quedan ubicadas las incisiones?',
+        answer: 'Según el grado de flacidez, pueden ser mínimas para asistencia láser o ubicarse estratégicamente en el pliegue superior o inferior oculto bajo ropa interior.'
       },
       {
-        question: '¿Se puede combinar con lipoescultura?',
-        answer: 'Con frecuencia se combina con lipólisis de flancos y cintura para lograr una silueta estilizada y armoniosa.'
+        question: '¿Cuánto tiempo tarda la recuperación inicial?',
+        answer: 'La mayoría de pacientes retoman actividades cotidianas moderadas entre 10 y 14 días después de la intervención.'
       }
     ],
-    relatedSlugs: ['abdominoplastia', 'lipoescultura-laser', 'marcacion-abdominal-hd'],
+    relatedSlugs: ['transferencia-glutea-bbl', 'gluteoplastia', 'lipoescultura-laser'],
     isSensitiveIntimate: false
   },
   {
@@ -413,7 +413,7 @@ export const procedures: Procedure[] = [
       'Estructura osteomuscular apta para soporte protésico'
     ],
     keyBenefits: [
-      'Aumento de volumen garantizado en personas constitucionalmente delgadas',
+      'Aumento de volumen predecible en personas constitucionalmente delgadas',
       'Prótesis de alta cohesividad diseñadas para resistir la presión mecánica corporal',
       'Cicatriz oculta en el pliegue interglúteo, invisible con traje de baño'
     ],
@@ -436,7 +436,7 @@ export const procedures: Procedure[] = [
     faqs: [
       {
         question: '¿Dónde se coloca el implante glúteo?',
-        answer: 'El Dr. Gómez coloca el implante en el plano intramuscular (dentro del músculo glúteo mayor), garantizando una cobertura acolchada natural que evita que la prótesis sea visible o palpable.'
+        answer: 'El Dr. Gómez coloca el implante en el plano intramuscular (dentro del músculo glúteo mayor), brindando una cobertura acolchada natural que evita que la prótesis sea visible o palpable.'
       },
       {
         question: '¿Se sienten los implantes al sentarse?',
@@ -557,79 +557,238 @@ export const procedures: Procedure[] = [
     isSensitiveIntimate: false
   },
   {
-    id: 'correccion-de-cicatrices',
-    slug: 'correccion-de-cicatrices',
-    aliases: ['revision-de-cicatrices', 'plastias-cicatriciales'],
-    name: 'Corrección de Cicatrices',
-    subtitle: 'Cirugía reconstructiva y estética para armonizar, disimular y afinar secuelas cicatriciales',
+    id: 'extraccion-de-biopolimeros',
+    slug: 'extraccion-de-biopolimeros',
+    aliases: ['retiro-de-biopolimeros', 'biopolimeros'],
+    name: 'Retiro de Biopolímeros',
+    subtitle: 'Cirugía reconstructiva especializada para remoción segura de sustancias alogénicas',
     category: 'cirugia-corporal',
     bodySubcategory: 'contorno-corporal',
-    shortDescription: 'Procedimientos de plastia dérmica, láser fraccionado y reorientación de cicatrices hipertróficas o retráctiles.',
-    overview: 'Cirugía plástica reconstructiva orientada a reparar cicatrices antiestéticas, dehiscentes, queloides o retráctiles originadas por traumatismos o cirugías previas. Se aplican plastias en Z, plastias en W y suturas intradérmicas sin tensión en las líneas de Langer.',
+    shortDescription: 'Extracción quirúrgica planificada de biopolímeros con preservación vascular y reconstrucción anatómica.',
+    overview: 'Intervención reconstructiva enfocada en retirar la mayor cantidad posible de material alogénico (biopolímeros o silicona líquida) y tejido inflamatorio crónico en glúteos, caderas o rostro, respetando planos neurovasculares y reconstruyendo el contorno corporal.',
     candidateProfile: [
-      'Pacientes con cicatrices hipertróficas, ensanchadas, deprimidas o hiperpigmentadas',
-      'Presencia de retracciones o contracturas cicatrizales que limitan la movilidad o generan dolor',
-      'Cicatrices consolidadas con más de 6 a 12 meses de evolución'
+      'Pacientes con antecedentes de infiltración de sustancias de relleno no autorizadas',
+      'Presencia de dolor, nódulos, inflamación recurrente, migración del material o cambios cutáneos',
+      'Estudio previo mediante resonancia magnética nuclear con protocolo específico'
     ],
     keyBenefits: [
-      'Afinamiento, nivelación y camuflaje visual de la cicatriz con el tono vecino',
-      'Liberación de contracturas dolorosas y tirantez tisular',
-      'Técnicas avanzadas de sutura plástica intradérmica y apoyo con láser fraccionado'
+      'Disminución de la carga inflamatoria crónica y alivio progresivo de síntomas locales',
+      'Abordaje anatómico cuidadoso que preserva la irrigación y vitalidad de la piel',
+      'Reconstrucción estética inmediata o diferida del contorno corporal'
     ],
     clinicalMetrics: {
-      anesthesia: 'Anestesia local con o sin sedación',
-      duration: '1 a 2 horas',
-      recovery: '3 a 5 días',
-      hospitalStay: 'Ambulatorio'
+      anesthesia: 'Anestesia general balanceada',
+      duration: '3 a 5 horas',
+      recovery: '15 a 21 días',
+      hospitalStay: '1 noche hospitalaria'
     },
     preparation: [
-      'Evitar exposición solar en la zona cicatrizal previa a la cirugía',
-      'Tratamiento previo de cualquier proceso inflamatorio o infeccioso local',
-      'Evaluación dermatológica y fotográfica'
+      'Resonancia magnética de tejidos blandos para mapear ubicación y profundidad del material',
+      'Panel de laboratorios inmunológicos y de coagulación completos',
+      'Valoración preanestésica integral'
     ],
     postCare: [
-      'Protección solar estricta SPF 50+ durante un mínimo de 6 meses',
-      'Uso de láminas de gel de silicona y masajes compresivos guías de colágeno',
-      'Evitar tracción sobre la herida suturada'
+      'Manejo cuidadoso de drenes cerrados de aspiración suave durante los primeros días',
+      'Faja compresiva de soporte moderado y curaciones estériles periódicas',
+      'Seguimiento médico estrecho para controlar la evolución cicatricial'
     ],
     faqs: [
       {
-        question: '¿Una cicatriz se puede borrar por completo?',
-        answer: 'Ninguna cirugía borra una cicatriz al 100%, pero la técnica plástica avanzada logra transformarla en una línea fina, plana y casi imperceptible.'
+        question: '¿Se logra retirar el 100% de los biopolímeros?',
+        answer: 'Ninguna técnica abierta o cerrada logra extraer el 100% microscópico cuando el material se ha infiltrado en tejidos sanos; el objetivo quirúrgico seguro es retirar el mayor porcentaje posible preservando la integridad vascular.'
       },
       {
-        question: '¿Qué se hace con las cicatrices queloides?',
-        answer: 'Se combinan plastias intralesionales con infiltraciones de corticoesteroides, presoterapia y terapia láser coadyuvante.'
+        question: '¿Qué examen se requiere antes de la cirugía?',
+        answer: 'Es indispensable una resonancia magnética nuclear de la zona comprometida para identificar planos, migración y cercanía a estructuras profundas.'
       },
       {
-        question: '¿Cuándo es el momento adecuado para corregir una cicatriz?',
-        answer: 'Generalmente después de que el tejido haya madurado fisiológicamente entre 6 y 12 meses desde el evento inicial.'
+        question: '¿Se puede reconstruir la zona en la misma cirugía?',
+        answer: 'En muchos casos se realiza reconstrucción tisular inmediata con colgajos propios o, según la calidad del tejido, se planifica una segunda etapa reconstructiva.'
       }
     ],
-    relatedSlugs: ['abdominoplastia', 'lipoescultura-laser', 'mini-abdominoplastia'],
+    relatedSlugs: ['gluteoplastia', 'levantamiento-de-gluteos', 'abdominoplastia'],
+    isSensitiveIntimate: false
+  },
+  {
+    id: 'renuvion-j-plasma',
+    slug: 'renuvion-j-plasma',
+    aliases: ['j-plasma', 'jplasma'],
+    name: 'J-Plasma (Renuvion)',
+    subtitle: 'Energía de helio plasma subdérmico para retracción cutánea avanzada sin cicatrices extensas',
+    category: 'cirugia-corporal',
+    bodySubcategory: 'contorno-corporal',
+    shortDescription: 'Tecnología de radiofrecuencia y gas helio que contrae los septos fibrosos subdérmicos de forma inmediata.',
+    overview: 'Renuvion / J-Plasma combina las propiedades únicas del plasma frío de helio con energía de radiofrecuencia controlada debajo de la piel. Actúa directamente sobre la red fibroseptal para contraer y tensar el tejido laxo en abdomen, brazos, espalda, muslos y cuello.',
+    candidateProfile: [
+      'Pacientes con flacidez leve a moderada que desean tensar la piel sin grandes cicatrices',
+      'Complemento ideal tras lipólisis láser o lipoescultura para adherir la piel al plano muscular',
+      'Flacidez residual en abdomen posparto, cara interna de brazos o muslos'
+    ],
+    keyBenefits: [
+      'Contracción tisular subdérmica significativa con microincisiones de 3 a 4 mm',
+      'Enfriamiento inmediato del tejido por flujo de helio que protege la dermis superficial',
+      'Menor tiempo de recuperación frente a cirugías reseccionales extensas'
+    ],
+    clinicalMetrics: {
+      anesthesia: 'Anestesia general o peridural con sedación',
+      duration: '1.5 a 3 horas',
+      recovery: '5 a 7 días',
+      hospitalStay: 'Ambulatorio'
+    },
+    preparation: [
+      'Exámenes prequirúrgicos completos y valoración de elasticidad cutánea',
+      'Ayuno de 8 horas y suspensión de tabaco 3 semanas antes',
+      'Suspender aspirina y suplementos anticoagulantes'
+    ],
+    postCare: [
+      'Uso de faja compresiva médica durante 4 a 6 semanas para consolidar la adhesión dérmica',
+      'Sesiones de drenaje linfático asistido con radiofrecuencia Tensamax',
+      'Evitar exposición solar directa sobre las microincisiones'
+    ],
+    faqs: [
+      {
+        question: '¿J-Plasma reemplaza una abdominoplastia?',
+        answer: 'En flacidez leve a moderada sin exceso severo de piel péndula ni diástasis amplia, J-Plasma ofrece una retracción notable; en excedentes cutáneos severos sigue siendo necesaria la resección quirúrgica.'
+      },
+      {
+        question: '¿Se combina con lipólisis láser o Vaser?',
+        answer: 'Sí, suele aplicarse inmediatamente después de extraer la grasa para lograr una piel más firme y adherida al contorno muscular.'
+      },
+      {
+        question: '¿Cuándo se observan los resultados finales?',
+        answer: 'La retracción inicial se percibe de forma temprana y continúa mejorando progresivamente entre los 3 y 6 meses por neocolagénesis.'
+      }
+    ],
+    relatedSlugs: ['lipoescultura-laser', 'lipo-vaser', 'retraction'],
+    isSensitiveIntimate: false
+  },
+  {
+    id: 'microaire',
+    slug: 'microaire',
+    aliases: ['liposuccion-microaire'],
+    name: 'Microaire (Liposucción Asistida)',
+    subtitle: 'Cánula vibratoria de alta frecuencia para extracción grasa atraumática y precisa',
+    category: 'cirugia-corporal',
+    bodySubcategory: 'contorno-corporal',
+    shortDescription: 'Tecnología de liposucción asistida por potencia que protege los tejidos y preserva adipocitos viables.',
+    overview: 'El sistema Microaire (PAL - Power Assisted Liposuction) emplea micro-oscilaciones suaves y controladas en la punta de la cánula para desprender el tejido adiposo sin fuerza mecánica brusca, reduciendo hematomas y acortando los tiempos operatorios.',
+    candidateProfile: [
+      'Pacientes que buscan moldeamiento corporal con menor trauma tisular y menos equimosis',
+      'Casos de liposucción secundaria o zonas fibrosas difíciles (espalda, flancos)',
+      'Pacientes candidatas a lipotransferencia glútea que requieren grasa de alta viabilidad'
+    ],
+    keyBenefits: [
+      'Menor trauma vascular, menor inflamación y recuperación más confortable',
+      'Preservación óptima de células grasas vivas para transferencia glútea',
+      'Precisión superior en zonas fibrosas o cirugías de contorno previas'
+    ],
+    clinicalMetrics: {
+      anesthesia: 'Anestesia general o peridural con sedación',
+      duration: '2 a 3 horas',
+      recovery: '5 a 7 días',
+      hospitalStay: 'Ambulatorio'
+    },
+    preparation: [
+      'Laboratorios prequirúrgicos completos y valoración anestésica',
+      'Suspender anticoagulantes y suplementos herbales 10 días antes',
+      'Ayuno de 8 horas previas'
+    ],
+    postCare: [
+      'Faja compresiva postquirúrgica durante 6 semanas',
+      'Protocolo de drenajes linfáticos desde las primeras 48 horas',
+      'Deambulación temprana y retorno progresivo a actividades'
+    ],
+    faqs: [
+      {
+        question: '¿En qué se diferencia Microaire de la liposucción convencional?',
+        answer: 'La vibración milimétrica realiza el trabajo de desprendimiento adiposo sin requerir movimientos bruscos del cirujano, disminuyendo drásticamente el trauma y los hematomas.'
+      },
+      {
+        question: '¿Sirve para corregir fibrosis de cirugías anteriores?',
+        answer: 'Sí, es especialmente eficaz para trabajar sobre planos cicatriciales previos con mayor suavidad y uniformidad.'
+      },
+      {
+        question: '¿Se puede combinar con tecnología láser o J-Plasma?',
+        answer: 'Con frecuencia se integra con láser o J-Plasma (Renuvion) para unir extracción atraumática y retracción dérmica.'
+      }
+    ],
+    relatedSlugs: ['lipoescultura-laser', 'lipo-vaser', 'transferencia-glutea-bbl'],
+    isSensitiveIntimate: false
+  },
+  {
+    id: 'retraction',
+    slug: 'retraction',
+    aliases: ['retraccion-tisular-retraction'],
+    name: 'Retraction (Retracción Tisular)',
+    subtitle: 'Plataforma subdérmica enfocada en firmeza cutánea y prevención de flacidez post-lipólisis',
+    category: 'cirugia-corporal',
+    bodySubcategory: 'contorno-corporal',
+    shortDescription: 'Tecnología médica diseñada para estimular contracción de septos fibrosos y remodelación de colágeno.',
+    overview: 'Retraction aplica energía térmica controlada en el plano subdérmico para provocar una contracción inmediata de las fibras de colágeno y los septos conectivos, logrando una mejor adherencia de la piel tras procedimientos de contorno corporal.',
+    candidateProfile: [
+      'Pacientes con laxitud cutánea localizada en abdomen, espalda, brazos o muslos',
+      'Personas con pérdida moderada de elasticidad tras embarazos o cambios de peso',
+      'Pacientes que desean potenciar el tensado de piel sin cicatrices largas'
+    ],
+    keyBenefits: [
+      'Estimulación profunda de neocolagénesis y tensado progresivo de la dermis',
+      'Adhesión uniforme de la piel al contorno muscular subyacente',
+      'Procedimiento complementario de rápida recuperación'
+    ],
+    clinicalMetrics: {
+      anesthesia: 'Anestesia general o local con sedación',
+      duration: '1.5 a 2.5 horas',
+      recovery: '5 a 7 días',
+      hospitalStay: 'Ambulatorio'
+    },
+    preparation: [
+      'Evaluación médica del grado de laxitud y espesor dérmico',
+      'Exámenes prequirúrgicos estándar y ayuno de 8 horas',
+      'Suspensión previa de tabaco y antiinflamatorios'
+    ],
+    postCare: [
+      'Faja compresiva anatómica continua durante 4 a 6 semanas',
+      'Drenajes linfáticos y radiofrecuencia Tensamax en postoperatorio',
+      'Hidratación cutánea y protección solar'
+    ],
+    faqs: [
+      {
+        question: '¿Cuándo se recomienda usar Retraction?',
+        answer: 'Se indica cuando la piel presenta flacidez moderada y requiere un estímulo subdérmico adicional para contraerse adecuadamente después de retirar volumen graso.'
+      },
+      {
+        question: '¿Deja cicatrices adicionales?',
+        answer: 'No, se introduce a través de las mismas microincisiones de 3 a 4 mm utilizadas en el procedimiento corporal.'
+      },
+      {
+        question: '¿Cuánto tiempo dura la mejoría de la piel?',
+        answer: 'La remodelación de colágeno continúa madurando durante los primeros meses y ofrece resultados duraderos manteniendo un peso estable.'
+      }
+    ],
+    relatedSlugs: ['lipoescultura-laser', 'renuvion-j-plasma', 'lipo-vaser'],
     isSensitiveIntimate: false
   },
 
-  // --- Subcategoría: Cirugía Mamaria (5 Procedimientos) ---
+  // --- Subcategoría: Cirugía Mamaria (4 Procedimientos) ---
   {
     id: 'aumento-de-senos',
     slug: 'aumento-de-senos',
     aliases: ['mamoplastia-de-aumento', 'protesis-mamarias'],
-    name: 'Aumento de Senos / Mamoplastia',
+    name: 'Mamoplastia de Aumento',
     subtitle: 'Proyección y armonización del busto mediante implantes de última generación',
     category: 'cirugia-corporal',
     bodySubcategory: 'cirugia-mamaria',
     shortDescription: 'Colocación de prótesis mamarias de gel de silicona cohesivo para recuperar o incrementar el volumen del escote.',
-    overview: 'La mamoplastia de aumento busca un escote natural y simétrico mediante implantes de gel cohesivo de silicona de alta biocompatibilidad colocados en plano retromuscular, subfascial o dual plane, preservando la sensibilidad y la glándula.',
+    overview: 'La mamoplastia de aumento busca un escote armónico y simétrico mediante implantes de gel cohesivo de silicona de alta biocompatibilidad colocados en plano retromuscular, subfascial o dual plane, preservando la sensibilidad y la glándula.',
     candidateProfile: [
-      'Mujeres con hipoplasia mamaria o senos pequeños constitucionalmente',
+      'Mujeres con hipoplasia mamaria o deseo de incrementar el volumen de su busto',
       'Pérdida de volumen glandular tras lactancias o fluctuaciones ponderales',
-      'Asimetrías mamarias congénitas que requieren compensación de volumen'
+      'Asimetrías mamarias que requieren compensación de volumen personalizada'
     ],
     keyBenefits: [
-      'Aumento armónico adaptado a la contextura torácica de cada paciente',
-      'Prótesis de marcas líderes aprobadas por INVIMA y FDA con garantía de por vida',
-      'Técnica de recuperación rápida de 24 a 48 horas sin vendajes opresivos'
+      'Volumen y proyección adaptados a las expectativas y contextura torácica de cada paciente',
+      'Prótesis de marcas líderes aprobadas por INVIMA y FDA con respaldo de fabricante',
+      'Técnica de recuperación ágil sin vendajes opresivos'
     ],
     clinicalMetrics: {
       anesthesia: 'Anestesia general o sedación profunda más bloqueo local',
@@ -650,7 +809,7 @@ export const procedures: Procedure[] = [
     faqs: [
       {
         question: '¿Dónde se coloca el implante: detrás o delante del músculo?',
-        answer: 'El Dr. Gómez evalúa el espesor de la cobertura tisular; en pacientes delgadas el plano retromuscular o dual plane ofrece una transición natural sin bordes perceptibles.'
+        answer: 'El Dr. Gómez evalúa el espesor de la cobertura tisular; en pacientes delgadas el plano retromuscular o dual plane ofrece una transición suave y segura.'
       },
       {
         question: '¿Puedo amamantar después de ponerme implantes?',
@@ -661,113 +820,60 @@ export const procedures: Procedure[] = [
         answer: 'Los implantes modernos de gel cohesivo de última generación no requieren recambio programado a los 10 años; solo se intervienen si la ecografía de control anual evidencia alguna alteración.'
       }
     ],
-    relatedSlugs: ['levantamiento-de-senos', 'reduccion-de-senos', 'explantacion-mamaria'],
+    relatedSlugs: ['reduccion-y-levantamiento-de-senos', 'explantacion-mamaria', 'ginecomastia'],
     isSensitiveIntimate: false
   },
   {
-    id: 'reduccion-de-senos',
-    slug: 'reduccion-de-senos',
-    aliases: ['reduccion-mamaria', 'mamoplastia-reductora'],
-    name: 'Reducción de Senos / Reductora',
-    subtitle: 'Alivio del dolor dorsal y remodelación estética en hipertrofia mamaria',
+    id: 'reduccion-y-levantamiento-de-senos',
+    slug: 'reduccion-y-levantamiento-de-senos',
+    aliases: ['reduccion-de-senos', 'reduccion-mamaria', 'mamoplastia-reductora', 'levantamiento-de-senos', 'pexia-mamaria', 'mastopexia'],
+    name: 'Reducción y/o Levantamiento de Senos',
+    subtitle: 'Reubicación, firmeza y/o reducción de volumen mamario con armonía anatómica',
     category: 'cirugia-corporal',
     bodySubcategory: 'cirugia-mamaria',
-    shortDescription: 'Resección del exceso de glándula, grasa y piel en mamas voluminosas para mejorar la postura y la salud.',
-    overview: 'Reduce el volumen mamario excesivo y reubica el complejo areola-pezón a una altura fisiológica y estéticamente armónica. Alivia de inmediato el peso sobre el raquis vertebral y suprime surcos dolorosos provocados por los tirantes del sostén.',
+    shortDescription: 'Mastopexia y mamoplastia reductora que elevan, estilizan y alivian el peso mamario según cada caso.',
+    overview: 'Procedimiento integral adaptado a la anatomía de cada paciente: permite elevar la glándula mamaria descendida (pexia o levantamiento, con o sin implantes) o reducir el exceso glandular y cutáneo en casos de hipertrofia mamaria, reposicionando el complejo areola-pezón a su altura fisiológica.',
     candidateProfile: [
-      'Mujeres con dolor crónico de cuello, hombros y columna dorsal por mamas voluminosas',
-      'Dificultad o incomodidad para realizar actividades físicas y deportes',
-      'Dermatitis o irritación persistente en el surco inframamario'
+      'Mujeres con mamas caídas tras embarazos, lactancia o variaciones ponderales',
+      'Pacientes con dolor dorsal, cervical o de hombros por volumen mamario excesivo',
+      'Deseo de recuperar firmeza, simetría y plenitud en el polo superior del escote'
     ],
     keyBenefits: [
-      'Alivio inmediato del peso sobre la espalda, cuello y articulaciones dorsales',
-      'Mamas ligeras, firmes, proporcionadas y con forma juvenil',
-      'Mejora sustancial en la postura corporal, libertad deportiva y autoestima'
+      'Elevación anatómica del complejo areola-pezón y contorno mamario firme',
+      'Alivio postural inmediato cuando se acompaña de reducción de peso glandular',
+      'Técnica adaptable: con tejido propio o con implantes según las expectativas de la paciente'
     ],
     clinicalMetrics: {
       anesthesia: 'Anestesia general',
-      duration: '3 a 4 horas',
-      recovery: '10 a 14 días',
+      duration: '2.5 a 4 horas',
+      recovery: '7 a 14 días',
       hospitalStay: 'Ambulatorio o 1 noche'
     },
     preparation: [
       'Ecografía mamaria y mamografía preoperatorias de control',
       'No fumar durante al menos un mes previo para proteger la vascularización areolar',
-      'Estudios completos de coagulación'
+      'Estudios completos de coagulación y valoración preanestésica'
     ],
     postCare: [
-      'Uso constante del brasier postquirúrgico de soporte firme por 6 semanas',
-      'Curaciones periódicas estériles de las incisiones',
-      'Evitar levantar objetos pesados con los brazos las primeras semanas'
+      'Uso constante del brasier anatómico postquirúrgico sin aros por 6 semanas',
+      'Curaciones periódicas estériles y cuidado cicatricial con láminas de silicona',
+      'Evitar levantar objetos pesados o deportes de impacto durante el primer mes'
     ],
     faqs: [
       {
-        question: '¿Qué tipo de cicatriz deja la reducción mamaria?',
-        answer: 'Comúnmente se emplea el patrón en ancla o T invertida, el cual permite retirar grandes excesos de tejido brindando un polo inferior redondeado y natural.'
+        question: '¿Es obligatorio colocar implantes en un levantamiento de senos?',
+        answer: 'No es obligatorio; si la paciente cuenta con volumen glandular suficiente se realiza la pexia con tejido propio, añadiendo implantes únicamente si desea mayor proyección en el escote superior.'
       },
       {
         question: '¿Se pierde sensibilidad en los pezones?',
-        answer: 'Puede ocurrir una hiposensibilidad temporal que se restablece paulatinamente gracias a técnicas modernas de preservación del pedículo neurovascular.'
-      },
-      {
-        question: '¿Cuánto peso se puede reducir?',
-        answer: 'Depende de la contextura individual, pudiendo extraerse desde 300 gramos hasta más de 1.000 gramos por mama según el grado de gigantomastia.'
-      }
-    ],
-    relatedSlugs: ['levantamiento-de-senos', 'aumento-de-senos', 'ginecomastia'],
-    isSensitiveIntimate: false
-  },
-  {
-    id: 'levantamiento-de-senos',
-    slug: 'levantamiento-de-senos',
-    aliases: ['pexia-mamaria', 'mastopexia'],
-    name: 'Levantamiento de Senos / Pexia',
-    subtitle: 'Reubicación y firmeza del busto caído con o sin prótesis mamarias',
-    category: 'cirugia-corporal',
-    bodySubcategory: 'cirugia-mamaria',
-    shortDescription: 'Mastopexia que eleva la glándula mamaria descolgada devolviendo la proyección juvenil al escote.',
-    overview: 'Cirugía que corrige la ptosis mamaria (caída de senos) provocada por lactancia, variaciones de peso o envejecimiento dérmico. Reposiciona la glándula, reseca el exceso de piel estirada y asciende el pezón; puede realizarse con tejido propio o con inclusión de implantes.',
-    candidateProfile: [
-      'Mujeres con mamas caídas tras embarazos o pérdida ponderal',
-      'Pezón ubicado a la altura o por debajo del pliegue inframamario',
-      'Deseo de recuperar firmeza y plenitud en el polo superior del escote'
-    ],
-    keyBenefits: [
-      'Elevación del complejo areola-pezón a su posición ideal en el tórax',
-      'Relleno y proyección natural del polo superior del escote',
-      'Procedimiento adaptable: factible con o sin implantes según preferencia de la paciente'
-    ],
-    clinicalMetrics: {
-      anesthesia: 'Anestesia general',
-      duration: '2.5 a 3.5 horas',
-      recovery: '7 a 10 días',
-      hospitalStay: 'Ambulatorio'
-    },
-    preparation: [
-      'Estudios de imagenología mamaria (ecografía y mamografía)',
-      'Evaluación médica del grado de ptosis mamaria (grados I a III)',
-      'Ayuno de 8 horas'
-    ],
-    postCare: [
-      'Sujetador anatómico médico sin aros metálicos las 24 horas',
-      'Evitar esfuerzos físicos intensos y deportes de impacto durante un mes',
-      'Aplicación de cremas cicatrizantes y protección solar'
-    ],
-    faqs: [
-      {
-        question: '¿Es obligatorio colocar implantes en una mastopexia?',
-        answer: 'No es obligatorio; si la paciente cuenta con volumen glandular propio suficiente se realiza un auto-injerto o pexia con tejido autólogo; se añade prótesis solo si busca mayor proyección en el escote superior.'
+        answer: 'Puede presentarse una alteración sensitiva temporal que suele recuperarse progresivamente gracias a las técnicas de preservación del pedículo neurovascular.'
       },
       {
         question: '¿Cómo evolucionan las cicatrices?',
-        answer: 'Con el protocolo postquirúrgico guiado de láser y láminas de silicona, maduran progresivamente hacia líneas finas, suaves y claras.'
-      },
-      {
-        question: '¿Cuánto tiempo dura el resultado?',
-        answer: 'Es un resultado duradero y estable, siempre que se eviten variaciones bruscas de peso o nuevos embarazos.'
+        answer: 'Con el protocolo postoperatorio indicado y protección solar, las cicatrices maduran progresivamente hacia líneas finas y claras.'
       }
     ],
-    relatedSlugs: ['aumento-de-senos', 'reduccion-de-senos', 'explantacion-mamaria'],
+    relatedSlugs: ['aumento-de-senos', 'explantacion-mamaria', 'ginecomastia'],
     isSensitiveIntimate: false
   },
   {
@@ -820,7 +926,7 @@ export const procedures: Procedure[] = [
         answer: 'Sí, todas las cápsulas resecadas se envían a estudio histopatológico de rutina para máxima seguridad y tranquilidad de la paciente.'
       }
     ],
-    relatedSlugs: ['levantamiento-de-senos', 'reduccion-de-senos', 'aumento-de-senos'],
+    relatedSlugs: ['reduccion-y-levantamiento-de-senos', 'aumento-de-senos', 'ginecomastia'],
     isSensitiveIntimate: false
   },
   {
@@ -930,7 +1036,7 @@ export const procedures: Procedure[] = [
         answer: 'Al retirar la férula a los 7 días se aprecia el cambio estructural; la definición completa de la piel de la punta concluye entre los 6 y 12 meses.'
       }
     ],
-    relatedSlugs: ['mentoplastia', 'bichectomia', 'blefaroplastia'],
+    relatedSlugs: ['alectoplastia', 'bichectomia', 'blefaroplastia'],
     isSensitiveIntimate: false
   },
   {
@@ -982,7 +1088,7 @@ export const procedures: Procedure[] = [
         answer: 'A partir de los 10 días tras la cirugía, una vez las microincisiones han cerrado completamente.'
       }
     ],
-    relatedSlugs: ['lifting-facial', 'rinoplastia-ultrasonica', 'cervicoplastia-cuello'],
+    relatedSlugs: ['lifting-facial', 'rinoplastia-ultrasonica', 'lipopapada'],
     isSensitiveIntimate: false
   },
   {
@@ -1034,7 +1140,7 @@ export const procedures: Procedure[] = [
         answer: 'La inflamación cede significativamente a las 2 semanas y el perfilamiento definitivo se consolida a partir del segundo mes.'
       }
     ],
-    relatedSlugs: ['mentoplastia', 'rinoplastia-ultrasonica', 'cervicoplastia-cuello'],
+    relatedSlugs: ['lipopapada', 'rinoplastia-ultrasonica', 'lifting-facial'],
     isSensitiveIntimate: false
   },
   {
@@ -1086,111 +1192,111 @@ export const procedures: Procedure[] = [
         answer: 'Se ocultan meticulosamente en la línea del cuero cabelludo y en las curvas anatómicas pre y retroauriculares por delante del trago.'
       }
     ],
-    relatedSlugs: ['cervicoplastia-cuello', 'blefaroplastia', 'mentoplastia'],
+    relatedSlugs: ['lipopapada', 'blefaroplastia', 'bichectomia'],
     isSensitiveIntimate: false
   },
   {
-    id: 'cervicoplastia-cuello',
-    slug: 'cervicoplastia-cuello',
-    aliases: ['cervicoplastia', 'lifting-de-cuello'],
-    name: 'Cervicoplastia / Cuello',
-    subtitle: 'Definición del ángulo cervicomentoniano y eliminación de la papada y bandas platismales',
+    id: 'alectoplastia',
+    slug: 'alectoplastia',
+    aliases: ['reduccion-alas-nasales'],
+    name: 'Alectoplastia',
+    subtitle: 'Refinamiento y reducción armónica de las alas y base nasal',
     category: 'cirugia-facial',
-    shortDescription: 'Cirugía que elimina la papada, tensa los músculos platisma y define el contorno mandibular.',
-    overview: 'Intervención orientada a estilizar la región cervical y submentoniana. Elimina la papada mediante lipoaspiración precisa y corrige las bandas verticales del músculo platisma mediante plicatura anterior (corsé platismal), restableciendo un ángulo limpio y definido.',
+    shortDescription: 'Procedimiento quirúrgico preciso para estrechar fosas nasales anchas y armonizar la base de la nariz.',
+    overview: 'La alectoplastia remodela selectivamente el ancho de las alas nasales y las narinas para lograr una proporción equilibrada con el dorso, la punta nasal y la distancia intercantal del rostro, con cicatrices ocultas en el surco alar natural.',
     candidateProfile: [
-      'Pacientes con papada prominente, grasa submentoniana o bandas verticales de platisma',
-      'Pérdida del ángulo mandibular o cuello caído y descolgado',
-      'Deseo de estilizar el perfil del tercio inferior'
+      'Pacientes con alas nasales anchas o fosas nasales dilatadas al sonreír o en reposo',
+      'Deseo de refinar únicamente la base nasal sin intervenir el dorso óseo',
+      'Complemento estético durante una rinoplastia estructural'
     ],
     keyBenefits: [
-      'Ángulo cervicomental estilizado y tenso a 90 grados',
-      'Eliminación definitiva de la papada o doble mentón redundante',
-      'Perfil mandibular rejuvenecido, nítido y descansado'
+      'Base nasal más estilizada y proporcionada con las facciones del rostro',
+      'Procedimiento ambulatorio rápido con mínima inflamación',
+      'Cicatrices milimétricas ocultas en el pliegue natural del ala nasal'
     ],
     clinicalMetrics: {
-      anesthesia: 'Anestesia local con sedación o general',
-      duration: '2 a 3 horas',
-      recovery: '7 a 10 días',
+      anesthesia: 'Anestesia local o general si se combina con rinoplastia',
+      duration: '45 minutos a 1 hora',
+      recovery: '3 a 5 días',
       hospitalStay: 'Ambulatorio'
     },
     preparation: [
-      'Ecografía de tejidos blandos de cuello si hay sospecha de hipertrofia submandibular',
-      'Suspender aspirina y antiinflamatorios 10 días antes',
-      'Ayuno estándar de 8 horas'
+      'Evaluación fotográfica frontal y basal de las proporciones nasales',
+      'Exámenes prequirúrgicos básicos y ayuno si requiere sedación',
+      'Suspender anticoagulantes y aspirina 10 días antes'
     ],
     postCare: [
-      'Uso de mentonera elástica compresiva cervical durante 1 a 2 semanas',
-      'Dormir con el cuello alineado sobre almohada ergonómica',
-      'Evitar flexiones bruscas del cuello las primeras dos semanas'
+      'Higiene cuidadosa del surco alar y aplicación de pomada antibiótica indicada',
+      'Evitar gesticulación forzada o sonarse bruscamente durante la primera semana',
+      'Protección solar rigurosa sobre los pliegues nasales'
     ],
     faqs: [
       {
-        question: '¿Se puede hacer solo liposucción de papada?',
-        answer: 'Si el paciente es joven y conserva excelente elasticidad dérmica, una lipólisis de papada es suficiente; si existen bandas musculares o laxitud de piel, la cervicoplastia es la solución integral requerida.'
+        question: '¿La alectoplastia se puede hacer sola sin rinoplastia completa?',
+        answer: 'Sí; cuando el dorso y la punta nasal ya son armónicos, la alectoplastia puede realizarse de forma aislada bajo anestesia local.'
       },
       {
-        question: '¿Dónde se realiza la incisión?',
-        answer: 'Se efectúa una pequeña incisión oculta en el surco submentoniano bajo la barbilla y, si se requiere tensado lateral, pliegues retroauriculares.'
+        question: '¿Quedan cicatrices visibles?',
+        answer: 'Las incisiones se esconden exactamente en el surco natural donde el ala nasal se une con la mejilla, resultando prácticamente imperceptibles.'
       },
       {
-        question: '¿Es compatible con mentoplastia?',
-        answer: 'Frecuentemente se asocian en el mismo acto quirúrgico para maximizar la proyección armónica del perfil facial.'
+        question: '¿Afecta la respiración?',
+        answer: 'No, el Dr. Gómez planifica una resección calibrada que respeta la válvula nasal externa y la función respiratoria.'
       }
     ],
-    relatedSlugs: ['lifting-facial', 'mentoplastia', 'blefaroplastia'],
+    relatedSlugs: ['rinoplastia-ultrasonica', 'bichectomia', 'lipopapada'],
     isSensitiveIntimate: false
   },
   {
-    id: 'mentoplastia',
-    slug: 'mentoplastia',
-    aliases: ['cirugia-de-menton', 'aumento-de-menton'],
-    name: 'Mentoplastia / Implante Mentón',
-    subtitle: 'Armonización del perfil facial mediante implante anatómico de mentón o osteotomía',
+    id: 'lipopapada',
+    slug: 'lipopapada',
+    aliases: ['lipolisis-de-papada', 'perfilamiento-cervical'],
+    name: 'Lipopapada',
+    subtitle: 'Eliminación de grasa submentoniana y definición del contorno mandibular',
     category: 'cirugia-facial',
-    shortDescription: 'Procedimiento de perfiloplastia que otorga fuerza y proporción al mentón retraído.',
-    overview: 'Cirugía de armonización del perfil facial (perfiloplastia) que proyecta un mentón retraído o pequeño (microgenia) mediante la colocación de un implante anatómico biocompatible fijado al periostio óseo mandibular, mejorando la relación entre nariz, labios y cuello.',
+    shortDescription: 'Lipólisis láser o micro-aspiración selectiva para suprimir la papada y estilizar el perfil cervical.',
+    overview: 'Procedimiento mínimamente invasivo que extrae el depósito adiposo localizado bajo el mentón y el reborde mandibular mediante microcánulas y tecnología láser para favorecer la retracción cutánea y destacar el ángulo cervicomentoniano.',
     candidateProfile: [
-      'Microgenia o mentón retraído en vista de perfil que desequilibra las proporciones nasales',
-      'Deseo de mayor definición y presencia en la línea de la mandíbula',
-      'Oclusión dental normal sin alteración ortognática mayor'
+      'Pacientes con acumulación grasa submentoniana (papada) resistente a dieta',
+      'Pérdida de nitidez en la línea mandibular en vista de perfil',
+      'Buena calidad elástica de la piel del cuello'
     ],
     keyBenefits: [
-      'Mejora radical de la armonía geométrica del perfil facial',
-      'Procedimiento rápido de gran impacto estético y alta predictibilidad',
-      'Incisión intraoral sin ninguna cicatriz externa visible en la piel'
+      'Perfil facial y mandibular más nítido, estilizado y juvenil',
+      'Microincisión oculta de 3 mm bajo el mentón',
+      'Recuperación rápida con retorno ágil a labores cotidianas'
     ],
     clinicalMetrics: {
-      anesthesia: 'Anestesia local asistida con sedación',
-      duration: '1 a 1.5 horas',
-      recovery: '5 a 7 días',
+      anesthesia: 'Anestesia local tumescente con o sin sedación',
+      duration: '45 minutos a 1.5 horas',
+      recovery: '3 a 5 días',
       hospitalStay: 'Ambulatorio'
     },
     preparation: [
-      'Fotografía médica de perfilometría computarizada',
-      'Enjuagues bucales antisépticos previos',
-      'Pruebas de coagulación y hemostasia'
+      'Valoración médica de la elasticidad cutánea cervical',
+      'Laboratorios prequirúrgicos básicos',
+      'Suspender antiinflamatorios y suplementos 10 días antes'
     ],
     postCare: [
-      'Dieta blanda los primeros 3 días para cuidar la incisión mucosa',
-      'Micropore de fijación sobre el mentón durante una semana',
-      'Higiene bucal antiséptica tras cada comida'
+      'Uso de mentonera compresiva suave durante los primeros días según indicación',
+      'Dormir con cabecera ligeramente elevada las primeras 48 horas',
+      'Drenajes linfáticos faciales suaves'
     ],
     faqs: [
       {
-        question: '¿Se nota el implante al hablar o reír?',
-        answer: 'No; los implantes anatómicos se fijan sólidamente al periostio bajo el músculo mentoniano y se sienten exactamente igual a la estructura ósea mandibular.'
+        question: '¿Queda piel flácida después de retirar la grasa de la papada?',
+        answer: 'En pacientes con buena elasticidad o al asociar tecnología láser subdérmica, la piel se retrae y adhiere adecuadamente al contorno mandibular.'
       },
       {
-        question: '¿Se puede combinar con rinoplastia?',
-        answer: 'Sí, la perfiloplastia que combina rinoplastia y mentoplastia es una de las intervenciones más agradecidas por su armonización global de las facciones.'
+        question: '¿Se puede combinar con bichectomía?',
+        answer: 'Sí, la combinación de lipopapada y bichectomía es frecuente para afinar el tercio medio e inferior del rostro.'
       },
       {
-        question: '¿La cirugía deja cicatriz en la piel?',
-        answer: 'Generalmente se realiza por el surco gingivolabial inferior por dentro de la boca, sin ninguna cicatriz exterior.'
+        question: '¿Cuándo se ven los resultados?',
+        answer: 'El cambio inicial es visible desde la primera semana y el perfilamiento definitivo se aprecia entre 4 y 8 semanas.'
       }
     ],
-    relatedSlugs: ['rinoplastia-ultrasonica', 'bichectomia', 'cervicoplastia-cuello'],
+    relatedSlugs: ['bichectomia', 'lifting-facial', 'alectoplastia'],
     isSensitiveIntimate: false
   },
   {
@@ -1242,239 +1348,239 @@ export const procedures: Procedure[] = [
         answer: 'El vendaje inicial se retira a las 48-72 horas en consulta y se sustituye por una banda elástica suave tipo tenista para dormir.'
       }
     ],
-    relatedSlugs: ['rinoplastia-ultrasonica', 'blefaroplastia', 'lifting-facial'],
+    relatedSlugs: ['rinoplastia-ultrasonica', 'alectoplastia', 'blefaroplastia'],
     isSensitiveIntimate: false
   },
 
   // ==========================================================================
-  // CATEGORÍA 3: CIRUGÍA ÍNTIMA (6 PROCEDIMIENTOS)
+  // CATEGORÍA 3: CIRUGÍA ÍNTIMA (5 PROCEDIMIENTOS)
   // Tratamiento Bioético: Sin fotografías explícitas públicas; isSensitiveIntimate: true
   // ==========================================================================
   {
-    id: 'labioplastia-ninfoplastia',
-    slug: 'labioplastia-ninfoplastia',
-    aliases: ['labioplastia', 'ninfoplastia'],
-    name: 'Labioplastia / Ninfoplastia',
-    subtitle: 'Reducción y simetrización funcional y estética de los labios menores',
-    category: 'cirugia-intima',
-    shortDescription: 'Procedimiento reconstructivo y estético que reduce la hipertrofia de los labios menores vulvares.',
-    overview: 'Cirugía gineco-estética de precisión que reduce y remodela los labios menores hipertróficos o asimétricos mediante técnicas de resección en cuña o desepitelización con láser o radiofrecuencia, conservando la inervación sensitiva y la pigmentación anatómica del reborde.',
-    candidateProfile: [
-      'Mujeres con labios menores protruyentes o asimétricos que sobrepasan los labios mayores',
-      'Molestias crónicas por fricción al caminar, andar en bicicleta o con ropa ajustada',
-      'Dolor o incomodidad durante las relaciones íntimas (dispareunia)'
-    ],
-    keyBenefits: [
-      'Alivio inmediato de molestias físicas, pellizcamientos y rozaduras',
-      'Mejora estética y anatómica discreta con respeto absoluto de la sensibilidad',
-      'Técnica de resección láser o cuña con puntos reabsorbibles que caen por sí solos'
-    ],
-    clinicalMetrics: {
-      anesthesia: 'Anestesia local tumescente con sedación consciente',
-      duration: '1 a 1.5 horas',
-      recovery: '3 a 5 días',
-      hospitalStay: 'Ambulatorio'
-    },
-    preparation: [
-      'Citología cervicovaginal al día e higiene íntima con jabón pH neutro',
-      'Programar la cirugía fuera de los días del período menstrual',
-      'Suspender medicamentos que alteren la coagulación sanguínea'
-    ],
-    postCare: [
-      'Reposo relativo de 72 horas con compresas frías locales intermitentes',
-      'Uso de ropa holgada de algodón que no ejerza presión sobre la vulva',
-      'Abstenerse de relaciones sexuales y baños de inmersión durante 4 a 6 semanas'
-    ],
-    faqs: [
-      {
-        question: '¿Se pierde sensibilidad en la zona íntima?',
-        answer: 'No; el procedimiento se limita exclusivamente al borde de los labios menores respetando minuciosamente la inervación del clítoris y las terminaciones sensitivas erógenas.'
-      },
-      {
-        question: '¿Cuándo puedo retomar mis labores?',
-        answer: 'A los 3 a 5 días para labores cotidianas y de oficina; se sugiere vestir prendas holgadas durante la primera semana.'
-      },
-      {
-        question: '¿Los puntos se tienen que retirar?',
-        answer: 'No; se emplean suturas absorbibles ultrafinas que se degradan de forma espontánea entre la segunda y tercera semana.'
-      }
-    ],
-    relatedSlugs: ['vaginoplastia', 'rejuvenecimiento-vaginal-laser', 'lipotransferencia-labios-mayores'],
-    isSensitiveIntimate: true
-  },
-  {
-    id: 'vaginoplastia',
-    slug: 'vaginoplastia',
-    aliases: ['colporrafia-posterior', 'tensado-vaginal'],
-    name: 'Vaginoplastia (Tensado Vaginal)',
-    subtitle: 'Reconstrucción del canal vaginal y fortalecimiento del suelo pélvico',
-    category: 'cirugia-intima',
-    shortDescription: 'Cirugía que aproxima los músculos perineales distendidos devolviendo el tono al canal vaginal.',
-    overview: 'Cirugía reconstructiva del suelo pélvico (colporrafia) que aproxima y sutura los músculos elevadores del ano y fascias que han perdido tonicidad debido a partos vaginales o al paso de los años, estrechando el diámetro del canal vaginal y aumentando el soporte pélvico.',
-    candidateProfile: [
-      'Sensación de amplitud, flacidez o pérdida de tono en el canal vaginal',
-      'Inconformidad funcional o disminución de la fricción durante la intimidad',
-      'Debilidad del piso pélvico posterior posparto'
-    ],
-    keyBenefits: [
-      'Fortalecimiento integral del piso pélvico y soporte de las paredes vaginales',
-      'Aumento de la fricción, turgencia y satisfacción íntima de la pareja',
-      'Técnica reconstructiva precisa con abordaje interno sin cicatrices externas'
-    ],
-    clinicalMetrics: {
-      anesthesia: 'Anestesia peridural o general balanceada',
-      duration: '1.5 a 2 horas',
-      recovery: '7 a 10 días',
-      hospitalStay: 'Ambulatorio o 1 noche'
-    },
-    preparation: [
-      'Valoración uroginecológica y citología cervicovaginal reciente',
-      'Limpieza intestinal o dieta ligera previa',
-      'Ayuno quirúrgico estándar'
-    ],
-    postCare: [
-      'Reposo físico relativo y evitar levantar pesos mayores a 5 kg las primeras 6 semanas',
-      'Abstinencia sexual estricta por 6 semanas para permitir la cicatrización muscular',
-      'Ejercicios de fisioterapia de suelo pélvico a partir del segundo mes'
-    ],
-    faqs: [
-      {
-        question: '¿Se puede tener un parto natural después de una vaginoplastia?',
-        answer: 'Se recomienda para mujeres que han completado sus planes de maternidad, ya que un nuevo parto vaginal distendería la reparación muscular efectuada.'
-      },
-      {
-        question: '¿Es doloroso el postoperatorio?',
-        answer: 'Produce una molestia moderada similar a una sensación de presión pélvica, fácilmente controlable con analgésicos durante los primeros 4 días.'
-      },
-      {
-        question: '¿Ayuda con la incontinencia urinaria leve?',
-        answer: 'Al reforzar el suelo pélvico posterior y el cuerpo perineal, con frecuencia mejora el soporte uretral y la continencia de esfuerzo leve.'
-      }
-    ],
-    relatedSlugs: ['perineoplastia', 'labioplastia-ninfoplastia', 'rejuvenecimiento-vaginal-laser'],
-    isSensitiveIntimate: true
-  },
-  {
     id: 'rejuvenecimiento-vaginal-laser',
     slug: 'rejuvenecimiento-vaginal-laser',
-    aliases: ['laser-vaginal', 'tensado-laser'],
-    name: 'Rejuvenecimiento Vaginal Láser',
-    subtitle: 'Procedimiento no ablativo que estimula colágeno en la mucosa y canal vaginal',
+    aliases: ['rejuvenecimiento-vaginal', 'laser-vaginal', 'tensado-laser', 'vaginoplastia', 'tensado-vaginal'],
+    name: 'Rejuvenecimiento Vaginal',
+    subtitle: 'Vaginoplastia funcional y tensado láser del canal vaginal y suelo pélvico',
     category: 'cirugia-intima',
-    shortDescription: 'Tratamiento ambulatorio con láser fraccionado para tensado y lubricación vaginal sin cirugía.',
-    overview: 'Tratamiento médico no quirúrgico que emite energía térmica controlada mediante láser fraccionado en 360 grados sobre la mucosa vaginal. Estimula la formación de nuevo colágeno, aumenta la vascularización local y restaura la lubricación y el pH fisiológico.',
+    shortDescription: 'Procedimiento funcional y estético orientado a restaurar el tono, la lubricación y el confort íntimo.',
+    overview: 'Abordaje integral que puede combinar tecnología láser fraccionada o reparación quirúrgica del canal vaginal según la valoración médica, estimulando el colágeno mucoso y fortaleciendo el soporte pélvico para mejorar el bienestar íntimo.',
     candidateProfile: [
-      'Mujeres con sequedad vaginal, picor, ardor o atrofia vulvovaginal menopáusica',
-      'Laxitud vaginal leve a moderada tras partos',
-      'Incontinencia urinaria leve de esfuerzo al toser o reír'
+      'Mujeres con sensación de amplitud o pérdida de tono vaginal posparto',
+      'Sequedad vaginal, atrofia o molestias funcionales en la intimidad',
+      'Deseo de mejorar la firmeza y confort de la zona íntima con absoluta reserva'
     ],
     keyBenefits: [
-      'Procedimiento en consultorio médico sin anestesia general, incisiones ni sangrado',
-      'Mejora la lubricación, turgencia e hidratación de la mucosa vaginal',
-      'Reincorporación inmediata a las actividades de la vida diaria'
+      'Fortalecimiento del tono vaginal y soporte del suelo pélvico',
+      'Mejora en la hidratación, elasticidad y confort íntimo',
+      'Protocolo discreto con recuperación ágil y seguimiento médico privado'
     ],
     clinicalMetrics: {
-      anesthesia: 'Anestesia tópica en gel',
-      duration: '20 a 30 minutos',
-      recovery: 'Inmediata (1 día)',
-      hospitalStay: 'Ambulatorio en consultorio'
-    },
-    preparation: [
-      'Citología cervicovaginal al día con resultado normal',
-      'Descartar infecciones urinarias o vaginales activas',
-      'No requiere ayuno médico'
-    ],
-    postCare: [
-      'Evitar relaciones sexuales durante 48 a 72 horas tras cada sesión',
-      'Uso de geles hidratantes vulvares recomendados',
-      'Completar el protocolo de 2 a 3 sesiones según indicación médica'
-    ],
-    faqs: [
-      {
-        question: '¿Cuántas sesiones se necesitan?',
-        answer: 'Por lo general se realiza un protocolo de 2 a 3 sesiones espaciadas cada 4 a 6 semanas, según el grado de atrofia o laxitud diagnosticado.'
-      },
-      {
-        question: '¿Duele la sesión de láser vaginal?',
-        answer: 'No es doloroso; se percibe únicamente una leve vibración y una agradable sensación de calor en el interior del canal.'
-      },
-      {
-        question: '¿Cuánto duran los beneficios?',
-        answer: 'Los efectos duran entre 12 y 18 meses, recomendándose una sesión anual de mantenimiento para conservar la síntesis activa de colágeno.'
-      }
-    ],
-    relatedSlugs: ['labioplastia-ninfoplastia', 'vaginoplastia', 'lipotransferencia-labios-mayores'],
-    isSensitiveIntimate: true
-  },
-  {
-    id: 'lipotransferencia-labios-mayores',
-    slug: 'lipotransferencia-labios-mayores',
-    aliases: ['voluminizacion-labios-mayores', 'injerto-graso-vulvar'],
-    name: 'Lipotransferencia Labios Mayores',
-    subtitle: 'Restauración del volumen, turgencia y juventud de la vulva mediante microinjerto graso',
-    category: 'cirugia-intima',
-    shortDescription: 'Injerto de grasa purificada del propio paciente en los labios mayores para devolverles grosor y protección.',
-    overview: 'Restauración del volumen, firmeza y turgencia de los labios mayores vulvares mediante el injerto de micrograsa autóloga depurada, rica en células madre mesenquimales extraídas de una pequeña zona donante del cuerpo de la paciente.',
-    candidateProfile: [
-      'Mujeres con atrofia, arrugamiento o pérdida de volumen en labios mayores por edad o adelgazamiento',
-      'Sensación de desprotección o roce en el introito vulvar y labios menores',
-      'Deseo de rejuvenecimiento vulvar integral y aspecto turgente'
-    ],
-    keyBenefits: [
-      'Aspecto turgente, juvenil e hidratado de los genitales externos',
-      'Protección natural reforzada de los labios menores y la entrada vaginal',
-      'Uso de tejido autólogo 100% biocompatible sin sustancias sintéticas aloplásticas'
-    ],
-    clinicalMetrics: {
-      anesthesia: 'Anestesia local con sedación suave',
-      duration: '1 a 1.5 horas',
-      recovery: '3 a 5 días',
+      anesthesia: 'Anestesia tópica, local con sedación o peridural según técnica',
+      duration: '30 minutos a 1.5 horas',
+      recovery: '2 a 7 días',
       hospitalStay: 'Ambulatorio'
     },
     preparation: [
-      'Localización y marcación de la zona donante (abdomen bajo o cara interna de muslos)',
-      'Ayuno estándar de 8 horas',
-      'Pruebas de coagulación y hemostasia'
+      'Citología cervicovaginal al día e higiene íntima previa',
+      'Descartar infecciones urinarias o vaginales activas',
+      'Programar fuera de los días del período menstrual'
     ],
     postCare: [
-      'Evitar presión mecánica directa o ropa íntima ceñida por 10 días',
-      'Compresas frías suaves intermitentes las primeras 48 horas',
-      'Abstinencia sexual por 3 a 4 semanas para asegurar el prendimiento del injerto'
+      'Abstinencia sexual temporal según el tipo de abordaje realizado',
+      'Uso de ropa holgada de algodón y medidas de higiene suave',
+      'Controles médicos confidenciales de seguimiento'
     ],
     faqs: [
       {
-        question: '¿De dónde se extrae la grasa?',
-        answer: 'Se obtiene una cantidad pequeña (30 a 50 ml) de la zona del bajo abdomen o de la cara interna de los muslos mediante una microcánula atraumática.'
+        question: '¿El procedimiento requiere hospitalización?',
+        answer: 'No; tanto la modalidad con láser como la reparación ambulatoria permiten el retorno a casa el mismo día.'
       },
       {
-        question: '¿El resultado es permanente?',
-        answer: 'Entre el 65% y el 75% de la grasa transferida se vasculariza de forma permanente como tejido adiposo vivo definitivo.'
+        question: '¿Afecta la sensibilidad íntima?',
+        answer: 'Al contrario, está orientado a mejorar el tono tisular y el confort funcional respetando las estructuras sensitivas.'
       },
       {
-        question: '¿Se puede combinar con labioplastia?',
-        answer: 'Es una de las combinaciones más frecuentes para lograr una armonía vulvar total y rejuvenecida.'
+        question: '¿Cómo se protege mi privacidad?',
+        answer: 'Todo el proceso se maneja bajo estricto secreto profesional médico y agenda privada en Torre Zentai.'
       }
     ],
-    relatedSlugs: ['labioplastia-ninfoplastia', 'monsplastia-reduccion-monte-de-venus', 'vaginoplastia'],
+    relatedSlugs: ['monsplastia-reduccion-monte-de-venus', 'faloplastia'],
+    isSensitiveIntimate: true
+  },
+  {
+    id: 'faloplastia',
+    slug: 'faloplastia',
+    aliases: ['elongacion-peneana'],
+    name: 'Faloplastia',
+    subtitle: 'Elongación anatómica mediante liberación calibrada del ligamento suspensorio',
+    category: 'cirugia-intima',
+    shortDescription: 'Procedimiento íntimo masculino enfocado en ganar longitud visible en reposo con absoluta confidencialidad.',
+    overview: 'Intervención quirúrgica de cirugía íntima masculina que libera parcialmente el ligamento suspensorio del pene a través de una incisión discreta en la base púbica, permitiendo una mayor proyección externa del cuerpo peneano en estado de reposo.',
+    candidateProfile: [
+      'Hombres adultos con inquietud estética por la longitud aparente en estado de reposo',
+      'Evaluación médica individual de anatomía púbica y expectativas realistas',
+      'Compromiso con el protocolo de cuidados y tracción postoperatoria'
+    ],
+    keyBenefits: [
+      'Mayor proyección anatómica en reposo respetando la función eréctil y urinaria',
+      'Incisión camuflada en la zona púbica pilosa',
+      'Atención confidencial respaldada por formación internacional en estética íntima masculina'
+    ],
+    clinicalMetrics: {
+      anesthesia: 'Anestesia local con sedación o peridural',
+      duration: '1.5 a 2 horas',
+      recovery: '5 a 7 días',
+      hospitalStay: 'Ambulatorio'
+    },
+    preparation: [
+      'Consulta médica privada y valoración anatómica completa',
+      'Exámenes prequirúrgicos de laboratorio y ayuno de 8 horas',
+      'Rasurado higiénico de la zona púbica 24 horas antes'
+    ],
+    postCare: [
+      'Reposo relativo los primeros días y uso de ropa interior cómoda de soporte',
+      'Abstinencia sexual durante 4 a 6 semanas según evolución médica',
+      'Seguimiento estricto con protocolo de rehabilitación postoperatoria'
+    ],
+    faqs: [
+      {
+        question: '¿Afecta la función eréctil o la sensibilidad?',
+        answer: 'No; el procedimiento actúa sobre el ligamento suspensorio externo sin comprometer los cuerpos cavernosos ni las vías nerviosas sensitivas.'
+      },
+      {
+        question: '¿Se puede combinar con lipoplastia púbica?',
+        answer: 'Sí, retirar el exceso de grasa suprapúbica potencia visualmente la proyección lograda.'
+      },
+      {
+        question: '¿Cuándo se retoman las relaciones sexuales?',
+        answer: 'Por lo general se autoriza el retorno gradual entre las 4 y 6 semanas tras la revisión médica.'
+      }
+    ],
+    relatedSlugs: ['frenuloplastia', 'escrotoplastia', 'monsplastia-reduccion-monte-de-venus'],
+    isSensitiveIntimate: true
+  },
+  {
+    id: 'frenuloplastia',
+    slug: 'frenuloplastia',
+    aliases: ['frenuloplastia-laser'],
+    name: 'Frenuloplastia',
+    subtitle: 'Corrección quirúrgica del frenillo peneano corto o restrictivo con tecnología láser',
+    category: 'cirugia-intima',
+    shortDescription: 'Microcirugía ambulatoria que libera la tensión del frenillo corto evitando dolor o desgarros.',
+    overview: 'Procedimiento ambulatorio preciso que corrige el frenillo breve mediante plastia o liberación con láser o microbisturí, eliminando la tirantez durante la retracción del prepucio y previniendo molestias o sangrados en la intimidad.',
+    candidateProfile: [
+      'Hombres con frenillo corto que genera dolor, tirantez o curvatura ventral al retraer',
+      'Antecedentes de microdesgarros o sangrado recurrente durante las relaciones',
+      'Búsqueda de solución funcional rápida sin requerir circuncisión completa'
+    ],
+    keyBenefits: [
+      'Alivio definitivo de la tensión y dolor en el frenillo',
+      'Procedimiento ambulatorio breve bajo anestesia local',
+      'Suturas reabsorbibles finas con cicatrización discreta'
+    ],
+    clinicalMetrics: {
+      anesthesia: 'Anestesia local',
+      duration: '30 a 45 minutos',
+      recovery: '2 a 3 días',
+      hospitalStay: 'Ambulatorio'
+    },
+    preparation: [
+      'Higiene íntima cuidadosa previa al procedimiento',
+      'Valoración médica individual para descartar infecciones locales',
+      'No requiere hospitalización ni ayuno prolongado'
+    ],
+    postCare: [
+      'Lavados suaves con solución antiséptica indicada tras cada micción',
+      'Evitar fricción y mantener abstinencia sexual por 3 a 4 semanas',
+      'Los puntos absorbibles caen de forma espontánea'
+    ],
+    faqs: [
+      {
+        question: '¿La frenuloplastia es lo mismo que la circuncisión?',
+        answer: 'No; la frenuloplastia actúa exclusivamente sobre el frenillo para liberar tensión, conservando el prepucio si el paciente así lo desea.'
+      },
+      {
+        question: '¿Es un procedimiento doloroso?',
+        answer: 'Se realiza con anestesia local efectiva y el postoperatorio cursa con molestias leves controlables con analgésicos comunes.'
+      },
+      {
+        question: '¿Cuánto tiempo tarda la recuperación?',
+        answer: 'A los 2 o 3 días puede retomar labores de oficina; la cicatrización completa para actividad sexual toma cerca de 3 a 4 semanas.'
+      }
+    ],
+    relatedSlugs: ['faloplastia', 'escrotoplastia', 'monsplastia-reduccion-monte-de-venus'],
+    isSensitiveIntimate: true
+  },
+  {
+    id: 'escrotoplastia',
+    slug: 'escrotoplastia',
+    aliases: ['lifting-escrotal'],
+    name: 'Escrotoplastia',
+    subtitle: 'Resección y elevación del tejido escrotal redundante o colgante',
+    category: 'cirugia-intima',
+    shortDescription: 'Lifting escrotal funcional y estético que corrige la flacidez o descenso excesivo del escroto.',
+    overview: 'Cirugía íntima masculina enfocada en retirar el exceso de piel escrotal laxa o corregir el puente escroto-peneano alto ("webbed penis"), brindando un contorno más firme, elevado y cómodo al vestir o ejercitarse.',
+    candidateProfile: [
+      'Hombres con descenso o flacidez escrotal marcada que causa incomodidad física',
+      'Presencia de pliegue cutáneo alto entre el escroto y la base del pene',
+      'Molestias al practicar deportes o usar ropa interior ajustada'
+    ],
+    keyBenefits: [
+      'Contorno genital más firme, proporcionado y confortable',
+      'Mejora visual de la longitud aparente al corregir el pliegue escroto-peneano',
+      'Cicatriz fina oculta en el rafe medio escrotal'
+    ],
+    clinicalMetrics: {
+      anesthesia: 'Anestesia local con sedación',
+      duration: '1 a 1.5 horas',
+      recovery: '5 a 7 días',
+      hospitalStay: 'Ambulatorio'
+    },
+    preparation: [
+      'Valoración médica privada y exámenes básicos preoperatorios',
+      'Higiene local y rasurado cuidadoso según indicación médica',
+      'Suspender anticoagulantes 10 días antes'
+    ],
+    postCare: [
+      'Uso de suspensorio o ropa interior de soporte firme durante 2 semanas',
+      'Compresas frías suaves locales en las primeras 48 horas',
+      'Abstinencia sexual y de ejercicio intenso por 4 semanas'
+    ],
+    faqs: [
+      {
+        question: '¿Afecta la función testicular o la fertilidad?',
+        answer: 'No; la intervención se limita estrictamente a la piel superficial del escroto sin manipular los testículos ni el cordón espermático.'
+      },
+      {
+        question: '¿Dónde queda la cicatriz?',
+        answer: 'Se sitúa en la línea media natural del escroto (rafe), mimetizándose con los pliegues propios de la piel.'
+      },
+      {
+        question: '¿Se puede asociar con faloplastia?',
+        answer: 'Sí, con frecuencia se planifican en conjunto para lograr una armonía integral de la zona íntima masculina.'
+      }
+    ],
+    relatedSlugs: ['faloplastia', 'frenuloplastia', 'monsplastia-reduccion-monte-de-venus'],
     isSensitiveIntimate: true
   },
   {
     id: 'monsplastia-reduccion-monte-de-venus',
     slug: 'monsplastia-reduccion-monte-de-venus',
     aliases: ['lipoplastia-pubica', 'monsplastia'],
-    name: 'Monsplastia / Monte de Venus',
-    subtitle: 'Reducción del abultamiento graso y flacidez en el pubis para lucir trajes de baño con comodidad',
+    name: 'Lipoplastia Púbica / Monte de Venus',
+    subtitle: 'Reducción del abultamiento graso y flacidez en el pubis para mayor comodidad',
     category: 'cirugia-intima',
     shortDescription: 'Liposucción y resección de piel redundante en el área púbica o monte de Venus.',
     overview: 'Remodelación estética del monte de Venus mediante lipoaspiración precisa de la almohadilla grasa prominente y, si coexiste descolgamiento, resección y retensado cutáneo superior (lifting púbico), aplanando el perfil suprapúbico.',
     candidateProfile: [
       'Pacientes con acumulación grasa prominente o descolgamiento en el monte de Venus',
       'Incomodidad o abultamiento notorio con ropa ceñida, mallas deportivas o trajes de baño',
-      'Distensión suprapúbica tras pérdidas masivas de peso o cicatrices previas de cesárea'
+      'Distensión suprapúbica tras pérdidas masivas de peso o cicatrices previas'
     ],
     keyBenefits: [
       'Pubis plano, definido y proporcionado con la silueta abdominal',
-      'Comodidad total para vestir leggings, ropa deportiva y trajes de baño sin complejos',
+      'Comodidad total para vestir leggings, ropa deportiva y trajes de baño',
       'Procedimiento mínimamente invasivo con asistencia láser'
     ],
     clinicalMetrics: {
@@ -1496,7 +1602,7 @@ export const procedures: Procedure[] = [
     faqs: [
       {
         question: '¿Se puede hacer al mismo tiempo que una abdominoplastia?',
-        answer: 'Sí, frecuentemente se realiza dentro de la misma cirugía de lipectomía o lipoescultura para garantizar un contorno corporal y púbico continuo y estético.'
+        answer: 'Sí, frecuentemente se realiza dentro de la misma cirugía de lipectomía o lipoescultura para lograr un contorno corporal y púbico continuo y estético.'
       },
       {
         question: '¿Quedan cicatrices notorias?',
@@ -1504,62 +1610,10 @@ export const procedures: Procedure[] = [
       },
       {
         question: '¿Afecta la sensibilidad íntima?',
-        answer: 'No compromete ninguna estructura nerviosa profunda ni la sensibilidad del clítoris, actuando solo en el plano adiposo celular subcutáneo suprapúbico.'
+        answer: 'No compromete ninguna estructura nerviosa profunda ni la sensibilidad erógena, actuando solo en el plano adiposo celular subcutáneo suprapúbico.'
       }
     ],
-    relatedSlugs: ['abdominoplastia', 'labioplastia-ninfoplastia', 'lipotransferencia-labios-mayores'],
-    isSensitiveIntimate: true
-  },
-  {
-    id: 'perineoplastia',
-    slug: 'perineoplastia',
-    aliases: ['reconstruccion-perineal', 'reparacion-del-introito'],
-    name: 'Perineoplastia Reconstructiva',
-    subtitle: 'Reparación del cuerpo perineal, introito vaginal y cicatrices posparto de episiotomía',
-    category: 'cirugia-intima',
-    shortDescription: 'Cirugía que reconstruye el periné y corrige desgarros o cicatrices dolorosas de partos anteriores.',
-    overview: 'Reconstrucción plástica del cuerpo perineal (la región anatómica entre la entrada vaginal y el esfínter anal). Repara desgarros obstétricos antiguos o cicatrices dolorosas de episiotomías mal afrontadas, reforzando la musculatura de cierre del introito vulvar.',
-    candidateProfile: [
-      'Mujeres con cicatriz de episiotomía rígida, dolorosa o deformada que genera molestias en la intimidad',
-      'Abertura excesiva del introito vulvar tras partos vaginales',
-      'Pérdida de la distancia anatómica entre la vulva y el ano'
-    ],
-    keyBenefits: [
-      'Eliminación del dolor crónico durante las relaciones íntimas originado por cicatrices rígidas',
-      'Restauración del soporte y tono muscular de cierre del introito vaginal',
-      'Rejuvenecimiento anatómico y funcional de la región perineal externa'
-    ],
-    clinicalMetrics: {
-      anesthesia: 'Anestesia local con sedación o peridural',
-      duration: '1 a 1.5 horas',
-      recovery: '5 a 7 días',
-      hospitalStay: 'Ambulatorio'
-    },
-    preparation: [
-      'Evaluación médica perineal previa y citología',
-      'Tratamiento previo de cualquier infección urinaria o vulvovaginal',
-      'Ayuno prequirúrgico de 8 horas'
-    ],
-    postCare: [
-      'Lavados de la zona con agua templada y secado suave con toques tras cada evacuación',
-      'Uso de ropa interior de algodón holgada',
-      'Abstinencia sexual y evitar montar en bicicleta o ejercicios de impacto por 4 a 6 semanas'
-    ],
-    faqs: [
-      {
-        question: '¿En qué se diferencia de la vaginoplastia?',
-        answer: 'La perineoplastia se enfoca en la reconstrucción del introito externo y el cuerpo perineal entre la vagina y el ano; la vaginoplastia interviene sobre la longitud interna del canal vaginal.'
-      },
-      {
-        question: '¿Alivia el dolor de una episiotomía previa mal cicatrizada?',
-        answer: 'Sí, libera el tejido fibrótico retráctil y reaproxima los planos musculares sanos, eliminando la dispareunia y el dolor al sentarse.'
-      },
-      {
-        question: '¿Cuándo puedo retomar el ejercicio?',
-        answer: 'Caminar a los pocos días; deportes de impacto, montar en bicicleta o actividades extenuantes a partir de la sexta semana.'
-      }
-    ],
-    relatedSlugs: ['vaginoplastia', 'labioplastia-ninfoplastia', 'rejuvenecimiento-vaginal-laser'],
+    relatedSlugs: ['abdominoplastia', 'faloplastia', 'rejuvenecimiento-vaginal-laser'],
     isSensitiveIntimate: true
   }
 ];
@@ -1569,7 +1623,7 @@ export const procedures: Procedure[] = [
 // ============================================================================
 
 /**
- * Returns the complete list of all 28 surgical procedures.
+ * Returns the complete list of all 29 surgical procedures.
  */
 export function getAllProcedures(): Procedure[] {
   return procedures;
