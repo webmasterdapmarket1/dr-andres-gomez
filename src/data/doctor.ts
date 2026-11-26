@@ -15,6 +15,16 @@ export interface CongressEvent {
   title: string;
   location: string;
   organization?: string;
+  certificateUrl?: string;
+}
+
+export interface VerifiedCredentialDoc {
+  id: string;
+  title: string;
+  issuer: string;
+  detail: string;
+  pdfUrl?: string;
+  status: 'available' | 'pending';
 }
 
 export interface TeamMember {
@@ -33,6 +43,7 @@ export interface DoctorProfile {
   fullBio: string[];
   education: EducationItem[];
   memberships: string[];
+  verifiedDocuments: VerifiedCredentialDoc[];
   philosophy: {
     coreConcept: string;
     pillars: PhilosophyPillar[];
@@ -43,53 +54,86 @@ export interface DoctorProfile {
 
 export const doctorProfile: DoctorProfile = {
   fullName: "Dr. Andrés Gómez",
-  title: "Cirujano Plástico, Estético y Reconstructivo",
-  portraitImage: "/images/dr-andres-gomez-ccoym-1024x682.webp",
-  scrubsImage: "/images/dr-adndres-gomez-cirujano-plastico-ccoym-2017-min.webp",
+  title: "Especialista en Cirugía Plástica",
+  portraitImage: "/images/dr-gomez-hero-scrubs.png",
+  scrubsImage: "/images/dr-gomez-hero-scrubs.png",
   shortBio:
-    "Más de 29 años de trayectoria quirúrgica dedicados a la excelencia, la naturalidad y la seguridad del paciente. Especialista graduado en la Escuela de Medicina Juan N. Corpas y la Universidad SACPER en Buenos Aires, Argentina.",
+    "Más de 16 años de trayectoria como especialista en cirugía plástica dedicados a la excelencia, la naturalidad y la seguridad del paciente. Médico de la Escuela de Medicina Juan N. Corpas y Especialista SACPER en Buenos Aires, Argentina.",
   fullBio: [
-    "El Dr. Andrés Gómez es un referente de la cirugía plástica en Colombia y Latinoamérica. Con más de 29 años de ejercicio profesional ininterrumpido y más de 18.000 intervenciones quirúrgicas exitosas, ha consolidado una práctica clínica basada en el rigor científico, el criterio estético refinado y el trato humano cercano.",
-    "Como Director Científico y de Cirugía Plástica de la Clínica Colombiana de Obesidad y Metabolismo (CCOM), ha sido pionero en la adopción de tecnologías de mínima invasión como la Lipólisis Láser tridimensional, el sistema ultrasónico Vaser HD y la retracción tisular subdérmica.",
-    "Su práctica se desarrolla exclusivamente en quirófanos de alta tecnología completamente habilitados y acreditados por las autoridades de salud, garantizando los más altos estándares de bioseguridad y bienestar para cada paciente.",
+    "El Dr. Andrés Gómez ejerce su práctica quirúrgica en Bogotá con más de 16 años de experiencia como Especialista en Cirugía Plástica y Reparadora, consolidando una atención basada en el rigor médico, el criterio estético personalizado y el trato humano cercano.",
+    "Su práctica quirúrgica, en cabeza propia y con el respaldo institucional de la Clínica Colombiana de Obesidad y Metabolismo (CCOM) —institución con 29 años de trayectoria—, integra plataformas láser seleccionadas según la necesidad de cada paciente, ultrasonido Vaser, J-Plasma (Renuvion) y radiofrecuencia Tensamax.",
+    "Todas sus intervenciones se realizan exclusivamente en quirófanos de alta tecnología plenamente habilitados y acreditados por las autoridades de salud, velando por los más altos estándares de bioseguridad y bienestar para cada paciente.",
   ],
   education: [
     {
-      degree: "Médico Cirujano General",
+      degree: "Médico y Cirujano General",
       institution: "Escuela de Medicina Juan N. Corpas",
       location: "Bogotá, Colombia",
-      year: "1995",
+      year: "1999",
     },
     {
-      degree: "Especialista en Cirugía Plástica, Estética y Reconstructiva",
-      institution: "Universidad SACPER (Sociedad Argentina de Cirugía Plástica)",
+      degree: "Especialista en Cirugía Plástica y Reparadora",
+      institution: "SACPER (Sociedad Argentina de Cirugía Plástica, Estética y Reparadora) — Asociación Médica Argentina",
       location: "Buenos Aires, Argentina",
-      year: "2000",
+      year: "2011",
     },
   ],
   memberships: [
     "Sociedad Colombiana de Cirugía Plástica, Estética y Reconstructiva (SCCP) — Miembro de Número",
-    "Sociedad Argentina de Cirugía Plástica (SACPER)",
+    "Sociedad Argentina de Cirugía Plástica, Estética y Reparadora (SACPER)",
     "Federación Ibero Latinoamericana de Cirugía Plástica (FILACP)",
     "Habilitación Seccional de Salud de Bogotá D.C.",
   ],
+  verifiedDocuments: [
+    {
+      id: "sacper",
+      title: "Diploma de Especialista en Cirugía Plástica y Reparadora",
+      issuer: "SACPER — Asociación Médica Argentina (Buenos Aires, 2011)",
+      detail: "Matrícula Nacional Argentina N° 126.201. Título de posgrado expedido tras aprobación de evaluación final.",
+      pdfUrl: "/certificates/diploma-especialista-sacper.pdf",
+      status: "available",
+    },
+    {
+      id: "sccp-2026",
+      title: "Certificado Miembro Asistente — XL Congreso Nacional SCCP 2026",
+      issuer: "Sociedad Colombiana de Cirugía Plástica, Estética y Reconstructiva (SCCP)",
+      detail: "Participación académica oficial en el XL Congreso Nacional de Cirugía Plástica (37 horas, septiembre 2026).",
+      pdfUrl: "/certificates/certificado-congreso-sccp-2026.pdf",
+      status: "available",
+    },
+    {
+      id: "filacp-2024",
+      title: "Certificado XXV Congreso Ibero Latinoamericano FILACP 2024",
+      issuer: "Federación Ibero Latinoamericana de Cirugía Plástica (FILACP) & SACPER",
+      detail: "Asistencia oficial al XXV Congreso Ibero Latinoamericano celebrado en Buenos Aires, Argentina (abril 2024).",
+      pdfUrl: "/certificates/certificado-filacp-argentina-2024.pdf",
+      status: "available",
+    },
+    {
+      id: "rethus",
+      title: "Registro Único Nacional del Talento Humano en Salud (ReTHUS)",
+      issuer: "Ministerio de Salud y Protección Social de Colombia",
+      detail: "Constancia visual protegida (sin exposición pública de número de documento de identidad).",
+      status: "pending",
+    },
+  ],
   philosophy: {
-    coreConcept: "Mínimo trauma tisular para una máxima recuperación y naturalidad",
+    coreConcept: "Mínimo trauma tisular para una recuperación ágil y armonía personalizada",
     pillars: [
       {
-        title: "Tecnología de Mínima Invasión",
+        title: "Tecnología Láser Personalizada",
         description:
-          "Uso sinérgico de Láser y Vaser HD para licuar tejido adiposo selectivamente, coagular microvasos y reducir el edema postoperatorio.",
+          "Selección de la plataforma láser y tecnologías complementarias como J-Plasma (Renuvion) de acuerdo con lo que requiera cada paciente y su anatomía.",
       },
       {
-        title: "Elegancia y Proporción Natural",
+        title: "Armonía y Proporción a tu Medida",
         description:
-          "Cada procedimiento respeta la armonía anatómica individual, evitando resultados artificiales o sobrecorregidos.",
+          "Cada procedimiento se planifica respetando las expectativas y características anatómicas individuales para resultados estéticos equilibrados.",
       },
       {
         title: "Acompañamiento Continuo 1 a 1",
         description:
-          "Monitorización permanente con la Enfermera Jefe Dora Calderón y protocolos de drenaje asistido para una recuperación sin dolor severo.",
+          "Seguimiento permanente en cada etapa con nuestro equipo de profesionales y auxiliares de enfermería, junto a protocolos de drenaje asistido.",
       },
       {
         title: "Seguridad y Quirófano Acreditado",
@@ -99,46 +143,62 @@ export const doctorProfile: DoctorProfile = {
     ],
   },
   congressTimeline: [
-    { year: 2024, title: "Simposio Internacional de Contorno Corporal y Tecnologías Ultrasónicas", location: "Bogotá, Colombia" },
-    { year: 2023, title: "Congreso Nacional SCCP: Innovaciones en Cirugía Mamaria y Liposucción HD", location: "Cartagena, Colombia" },
+    {
+      year: 2026,
+      title: "XL Congreso Nacional de Cirugía Plástica Estética y Reconstructiva — Ciencia e Innovación",
+      location: "Colombia (37 horas académicas)",
+      organization: "SCCP",
+      certificateUrl: "/certificates/certificado-congreso-sccp-2026.pdf",
+    },
+    {
+      year: 2025,
+      title: "XXIII Curso Internacional de Cirugía Plástica Estética",
+      location: "Barranquilla, Colombia (27 horas académicas)",
+      organization: "SCCP",
+      certificateUrl: "/certificates/certificado-curso-internacional-sccp-2025.pdf",
+    },
+    {
+      year: 2025,
+      title: "Training Internacional en Trasplante Capilar — Técnica FUE, DHI & Long FUE",
+      location: "Lima, Perú (40 horas académicas)",
+      organization: "Dravi Academy",
+      certificateUrl: "/certificates/training-trasplante-capilar-2025.pdf",
+    },
+    {
+      year: 2024,
+      title: "XXXIX Congreso de la Sociedad Colombiana de Cirugía Plástica — Ciencia y Evidencia",
+      location: "Medellín, Colombia (100 pts recertificación)",
+      organization: "SCCP",
+      certificateUrl: "/certificates/certificado-congreso-sccp-2024.pdf",
+    },
+    {
+      year: 2024,
+      title: "Training Internacional Teórico-Práctico en Estética Íntima Masculina",
+      location: "Lima, Perú (30 horas académicas)",
+      organization: "ALAMECE",
+      certificateUrl: "/certificates/training-estetica-intima-masculina-2024.pdf",
+    },
+    {
+      year: 2024,
+      title: "XXV Congreso Ibero Latinoamericano de Cirugía Plástica (FILACP)",
+      location: "Buenos Aires, Argentina",
+      organization: "FILACP / SACPER",
+      certificateUrl: "/certificates/certificado-filacp-argentina-2024.pdf",
+    },
+    { year: 2023, title: "Congreso Nacional SCCP: Innovaciones en Cirugía Mamaria y Contorno Corporal", location: "Cartagena, Colombia" },
     { year: 2022, title: "Congreso Latinoamericano de Cirugía Plástica (FILACP)", location: "Lima, Perú" },
     { year: 2021, title: "Congreso Colombiano de Cirugía Plástica SCCP — Innovaciones en Retracción Tisular", location: "Cartagena, Colombia" },
     { year: 2019, title: "World Congress of Aesthetic Plastic Surgery (ISAPS)", location: "Río de Janeiro, Brasil" },
-    { year: 2018, title: "Masterclass en Lipo Vaser de Alta Definición y Lipotransferencia", location: "Medellín, Colombia" },
+    { year: 2018, title: "Masterclass en Contorno Corporal de Alta Definición y Lipotransferencia", location: "Medellín, Colombia" },
     { year: 2016, title: "Simposio Internacional de Cirugía Facial y Rinoplastia Estructural", location: "Bogotá, Colombia" },
-    { year: 2015, title: "World Congress of Aesthetic Plastic Surgery (ISAPS)", location: "Río de Janeiro, Brasil" },
     { year: 2014, title: "Jornadas Internacionales de Cirugía del Contorno Corporal", location: "Buenos Aires, Argentina" },
-    { year: 2012, title: "Simposio Latinoamericano de Cirugía Plástica Facial", location: "Buenos Aires, Argentina" },
     { year: 2012, title: "International Symposium on Laser and Energy-Based Devices in Plastic Surgery", location: "Miami, EE.UU." },
-    { year: 2011, title: "Congreso de la Sociedad Colombiana de Cirugía Plástica (SCCP)", location: "Santa Marta, Colombia" },
+    { year: 2011, title: "Evaluación Final de Especialista en Cirugía Plástica y Reparadora (SACPER)", location: "Buenos Aires, Argentina" },
     { year: 2010, title: "Curso Universitario de Cirugía de Mamas, Pontificia Universidad Católica Argentina", location: "Buenos Aires, Argentina" },
-    { year: 2010, title: "Laser Summit Argentina — Nuevas Longitudes de Onda en Lipólisis", location: "Buenos Aires, Argentina" },
     { year: 2010, title: "XL Congreso Argentino de Cirugía Plástica (SACPER)", location: "Buenos Aires, Argentina" },
-    { year: 2009, title: "Craniofacial Symposium & Reconstructive Microsurgery", location: "Buenos Aires, Argentina" },
     { year: 2009, title: "XXXIX Congreso Argentino de Cirugía Plástica", location: "Mar del Plata, Argentina" },
-    { year: 2007, title: "Simposio Cono Sur de Cirugía Estética y Reconstructiva", location: "Santiago, Chile" },
-    { year: 2006, title: "Jornadas de Actualización en Cirugía de Contorno y Mamoplastia", location: "Bogotá, Colombia" },
-    { year: 2004, title: "Cours de Liposculpture à la Seringue, Dr. Pierre Fournier", location: "París / Buenos Aires" },
-    { year: 2003, title: "Congreso Nacional SCCP: Avances en Lipoescultura Asistida", location: "Cali, Colombia" },
-    { year: 2002, title: "Simposio Internacional de Rejuvenecimiento Facial Quirúrgico", location: "Buenos Aires, Argentina" },
-    { year: 2001, title: "Jornadas Científicas de la Asociación Médica Argentina", location: "Buenos Aires, Argentina" },
-    { year: 2000, title: "Congreso Argentino de Cirugía Plástica y Reparadora", location: "Córdoba, Argentina" },
-    { year: 1999, title: "Curso Superior de Cirugía Reconstructiva de Miembros", location: "Buenos Aires, Argentina" },
-    { year: 1998, title: "Simposio de Quemaduras y Coberturas Cutáneas Complejas", location: "Buenos Aires, Argentina" },
-    { year: 1997, title: "Jornadas Quirúrgicas Rioplatenses de Cirugía Estética", location: "Montevideo, Uruguay" },
-    { year: 1996, title: "Congreso Iberoamericano de Cirugía Plástica", location: "Cancún, México" },
-    { year: 1995, title: "Jornadas de Residentes de Cirugía General y Especialidades", location: "Bogotá, Colombia" },
-    { year: 1994, title: "Simposio de Emergencias Médico-Quirúrgicas Juan N. Corpas", location: "Bogotá, Colombia" },
-    { year: 1993, title: "Actualización en Cirugía Ambulatoria y Anestesia Local", location: "Bogotá, Colombia" },
   ],
-  teamMembers: [
-    {
-      name: "Dora Calderón Vega",
-      role: "Enfermera Jefe de Postoperatorio y Recuperación",
-      bio: "Especialista en drenaje linfático postquirúrgico y manejo de tecnología Tensamax. Acompaña a cada paciente desde el quirófano hasta el alta definitiva con calidez humana insuperable.",
-      imageSrc: "/images/dora-calderon.png",
-    },
-  ],
+  teamMembers: [],
 };
 
 export default doctorProfile;

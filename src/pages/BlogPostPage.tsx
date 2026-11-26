@@ -115,9 +115,9 @@ export const BlogPostPage: React.FC = () => {
         {/* Author Card */}
         <div className="p-6 rounded-2xl bg-cream-50 border border-cream-300 flex flex-col sm:flex-row items-center gap-6">
           <img
-            src="/images/dr-andres-gomez-ccoym-1024x682.webp"
+            src="/images/dr-gomez-hero-scrubs.png"
             alt="Dr. Andrés Gómez MD"
-            className="w-20 h-20 rounded-full object-cover object-[45%_18%] border-2 border-medical-primary shadow-sm flex-shrink-0"
+            className="w-20 h-20 rounded-full object-cover object-top bg-cream-100 border-2 border-medical-primary shadow-sm flex-shrink-0"
           />
           <div className="space-y-1 text-center sm:text-left">
             <span className="text-xs font-bold text-medical-primary uppercase tracking-wider block">
@@ -127,7 +127,7 @@ export const BlogPostPage: React.FC = () => {
               Dr. Andrés Gómez MD
             </h4>
             <p className="text-xs text-graphite-body leading-relaxed">
-              Cirujano Plástico, Estético y Reconstructivo con más de 29 años de experiencia. Especialista SACPER, miembro de número SCCP y Director Científico de Cirugía Plástica en CCOM Bogotá.
+              Especialista en Cirugía Plástica con más de 16 años de experiencia. Especialista SACPER, miembro de número SCCP, con práctica respaldada por la CCOM en Bogotá.
             </p>
           </div>
         </div>
@@ -135,7 +135,7 @@ export const BlogPostPage: React.FC = () => {
         {/* Bottom Booking CTA Banner */}
         <div className="p-8 rounded-3xl bg-navy-900 text-white text-center space-y-4">
           <h3 className="font-serif text-2xl sm:text-3xl font-bold">
-            ¿Deseas una valoración diagnóstica personalizada?
+            ¿Deseas una consulta de valoración presencial?
           </h3>
           <p className="text-xs sm:text-sm text-cream-200/90 max-w-lg mx-auto">
             Agenda tu cita en el Consultorio 805 de Torre Zentai o mediante teleconsulta médica guiada.

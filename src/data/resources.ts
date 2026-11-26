@@ -48,7 +48,7 @@ export const blogPosts: BlogPost[] = [
       "La evolución tecnológica en la cirugía de contorno corporal ha transformado radicalmente la experiencia del paciente. Lejos de la liposucción mecánica tradicional, hoy disponemos de herramientas de alta precisión que protegen los tejidos circundantes.",
       "La Lipólisis Láser utiliza una microfibra óptica calibrada que emite energía térmica controlada. Esta energía licúa selectivamente las células adiposas mientras coagula pequeños vasos sanguíneos, reduciendo el sangrado y estimulando la neocologénesis profunda para una retracción cutánea uniforme.",
       "Por su parte, el sistema Vaser emplea ondas de ultrasonido de frecuencia específica para resonar con las células de grasa, desprendiéndolas suavemente sin fracturar las estructuras vasculares ni la matriz tisular. Esto permite definir surcos anatómicos atléticos (marcación HD) y obtener grasa de óptima calidad para injertos autólogos.",
-      "En la valoración diagnóstica personalizada en Torre Zentai determinamos la combinación adecuada según el grosor del panículo adiposo, el tono elástico de la piel y los objetivos estéticos del paciente."
+      "En la consulta de valoración presencial en Torre Zentai determinamos la combinación adecuada según el grosor del panículo adiposo, el tono elástico de la piel y los objetivos estéticos del paciente."
     ],
     category: "Corporal",
     author: "Dr. Andrés Gómez",
@@ -64,7 +64,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       "El éxito de una cirugía corporal depende en un 50% de la técnica quirúrgica y en un 50% de la disciplina y calidad del protocolo postoperatorio asistido.",
       "La tecnología Tensamax de radiofrecuencia monopolar focalizada reactiva la microcirculación tisular y promueve el drenaje linfático fisiológico sin aplicar presiones traumáticas sobre los tejidos recién operados.",
-      "Bajo la supervisión experta de nuestra enfermera jefe Dora Calderón Vega, cada paciente recibe un plan personalizado de sesiones desde los primeros días postoperatorios. Esto previene eficazmente la formación de adherencias o fibrosis, acelerando el retorno a las actividades cotidianas."
+      "Con el acompañamiento de nuestro equipo de profesionales y auxiliares de enfermería, cada paciente recibe un plan personalizado de sesiones desde los primeros días postoperatorios. Esto ayuda a prevenir la formación de adherencias o fibrosis, favoreciendo el retorno ágil a las actividades cotidianas."
     ],
     category: "Recuperación",
     author: "Dr. Andrés Gómez",
@@ -95,7 +95,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Criterios anatómicos, prueba de probadores y diferencias entre colocación subfascial, retromuscular y subglandular.",
     content: [
       "Elegir el volumen y perfil de un implante no es una decisión aislada de catálogo; requiere un análisis antropométrico riguroso del tórax, el grosor del tejido mamario y la simetría esquelética.",
-      "En consulta diagnóstica evaluamos la cobertura cutánea existente para definir el plano anatómico idóneo: retromuscular para mayor naturalidad en pacientes delgadas, o subfascial para transiciones suaves sin alterar la mecánica muscular.",
+      "En la consulta de valoración evaluamos la cobertura cutánea existente para definir el plano anatómico idóneo: retromuscular para mayor naturalidad en pacientes delgadas, o subfascial para transiciones suaves sin alterar la mecánica muscular.",
       "Nuestro objetivo es lograr un busto móvil, suave al tacto y equilibrado que conserve su elegancia a lo largo de los años."
     ],
     category: "Corporal",
@@ -131,7 +131,7 @@ export const blogPosts: BlogPost[] = [
       "2. Membresía activa en la Sociedad Colombiana de Cirugía Plástica (SCCP) o federaciones internacionales reconocidas como SACPER o FILACP.",
       "3. Quirófanos plenamente habilitados por la Secretaría Distrital de Salud con infraestructura de reanimación y esterilización hospitalaria.",
       "4. Monitoreo permanente por médico especialista en Anestesiología.",
-      "5. Valoración diagnóstica individual donde se expliquen honestamente las indicaciones y los cuidados postoperatorios."
+      "5. Consulta de valoración individual donde se expliquen honestamente las indicaciones y los cuidados postoperatorios."
     ],
     category: "Bienestar",
     author: "Dr. Andrés Gómez",
@@ -155,8 +155,8 @@ export const patientStories: PatientStory[] = [
     quote: "El Dr. Andrés Gómez entendió exactamente lo que buscaba: definir mi cintura sin exageraciones. La recuperación con el equipo de enfermería fue increíblemente rápida y sin dolor.",
     fullNarrative: [
       "Tras haber probado dietas estrictas y rutinas intensas en el gimnasio, persistían depósitos grasos en mi abdomen bajo y flancos que me hacían sentir incómoda con mi ropa.",
-      "En la valoración diagnóstica en Torre Zentai, el Dr. Gómez me explicó con total honestidad qué podíamos lograr mediante Lipólisis Láser y retracción de piel con Tensamax.",
-      "A los cuatro meses de la intervención, mi silueta es armónica, natural y mi piel quedó completamente adherida. La atención de la jefa Dora fue insuperable."
+      "En la consulta de valoración presencial en Torre Zentai, el Dr. Gómez me explicó con total honestidad qué podíamos lograr mediante Lipólisis Láser y retracción de piel con Tensamax.",
+      "A los cuatro meses de la intervención, mi silueta es armónica, natural y mi piel quedó completamente adherida. La atención del equipo de enfermería fue insuperable."
     ],
     verified: true
   },
@@ -267,7 +267,7 @@ export const pressArticles: PressItem[] = [
   {
     id: "press-6",
     mediaOutlet: "RCN Radio / Programa Salud y Vida",
-    title: "La importancia de la valoración diagnóstica personalizada antes de cualquier cirugía plástica",
+    title: "La importancia de la consulta de valoración presencial antes de cualquier cirugía plástica",
     date: "Marzo 2025",
     type: "Radio",
     summary: "Conversatorio especializado sobre la relación médico-paciente, consentimientos informados y prevención de complicaciones.",

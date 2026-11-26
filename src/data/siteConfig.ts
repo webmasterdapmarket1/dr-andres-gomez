@@ -13,8 +13,8 @@ export interface SiteConfig {
     specialty: string;
     credentials: string[];
     experienceYears: number;
-    surgeriesCount: string;
-    accreditationsCount: string;
+    proceduresCount: number;
+    satisfactionRate: string;
     accreditedORPercent: string;
   };
   contact: {
@@ -48,6 +48,7 @@ export interface SiteConfig {
   };
   institutional: {
     clinicName: string;
+    clinicYears: number;
     clinicUrl: string;
     clinicMapsUrl: string;
     badgeText: string;
@@ -65,16 +66,16 @@ export const siteConfig: SiteConfig = {
     name: "Dr. Andrés Gómez",
     fullName: "Dr. Andrés Gómez",
     title: "Dr. Andrés Gómez MD",
-    specialty: "Cirujano Plástico, Estético y Reconstructivo",
+    specialty: "Especialista en Cirugía Plástica",
     credentials: [
-      "Médico Cirujano de la Escuela de Medicina Juan N. Corpas",
-      "Especialista en Cirugía Plástica, Estética y Reconstructiva (SACPER, Argentina)",
-      "Director de Cirugía Plástica — Clínica Colombiana de Obesidad y Metabolismo",
+      "Médico y Cirujano General de la Escuela de Medicina Juan N. Corpas",
+      "Especialista en Cirugía Plástica y Reparadora (SACPER, Buenos Aires, Argentina)",
       "Miembro de Número de la Sociedad Colombiana de Cirugía Plástica (SCCP)",
+      "Práctica quirúrgica respaldada por la Clínica Colombiana de Obesidad y Metabolismo (CCOM)",
     ],
-    experienceYears: 29,
-    surgeriesCount: "+18.000",
-    accreditationsCount: "+5",
+    experienceYears: 16,
+    proceduresCount: 29,
+    satisfactionRate: "+90%",
     accreditedORPercent: "100%",
   },
   contact: {
@@ -114,6 +115,7 @@ export const siteConfig: SiteConfig = {
   },
   institutional: {
     clinicName: "Clínica Colombiana de Obesidad y Metabolismo (CCOM)",
+    clinicYears: 29,
     clinicUrl: "https://clinicacolombianaobesidad.com",
     clinicMapsUrl: "https://maps.app.goo.gl/m88t5MnQyuwVAXJN9",
     badgeText: "Respaldo e Infraestructura Quirúrgica Acreditada",
@@ -123,8 +125,8 @@ export const siteConfig: SiteConfig = {
     disclaimerImages:
       "Las fotografías de resultados (antes y después) publicadas en este sitio corresponden a pacientes reales, quienes otorgaron su consentimiento informado y autorización expresa para su uso con fines informativos y educativos. Los resultados pueden variar de una persona a otra y dependen de las condiciones particulares de cada paciente. La información de este sitio no reemplaza una valoración médica.",
     habeasDataText:
-      "Tratamiento de datos personales según la Ley 1581 de 2012 de la República de Colombia. Secreto profesional médico garantizado.",
-    copyrightText: `© ${new Date().getFullYear()} Dr. Andrés Gómez. Cirujano Plástico & Reconstructivo. Todos los derechos reservados.`,
+      "Tratamiento de datos personales según la Ley 1581 de 2012 de la República de Colombia. Secreto profesional médico protegido por ley.",
+    copyrightText: `© ${new Date().getFullYear()} Dr. Andrés Gómez. Especialista en Cirugía Plástica. Todos los derechos reservados.`,
   },
 };
 

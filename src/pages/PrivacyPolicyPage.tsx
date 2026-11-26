@@ -39,7 +39,7 @@ export const PrivacyPolicyPage: React.FC = () => {
               1. Identificación del Responsable del Tratamiento
             </h2>
             <p>
-              El responsable del tratamiento de los datos personales recopilados a través de este sitio web es el <strong>Dr. Andrés Gómez</strong>, médico especialista en Cirugía Plástica, Estética y Reconstructiva, con consultorio principal ubicado en el{' '}
+              El responsable del tratamiento de los datos personales recopilados a través de este sitio web es el <strong>Dr. Andrés Gómez</strong>, médico Especialista en Cirugía Plástica, con consultorio principal ubicado en el{' '}
               <a
                 href={siteConfig.contact.address.mapsUrl}
                 target="_blank"
@@ -106,7 +106,7 @@ export const PrivacyPolicyPage: React.FC = () => {
               Todas las fotografías de resultados (antes y después) exhibidas en este sitio web corresponden a pacientes reales que han suscrito voluntariamente un consentimiento informado específico para su difusión con fines educativos e ilustrativos.
             </p>
             <p>
-              En ninguna circunstancia se publicarán fotografías de procedimientos genitales o de cirugía íntima en este sitio web público, garantizando de forma absoluta la dignidad y reserva del paciente.
+              En ninguna circunstancia se publicarán fotografías de procedimientos genitales o de cirugía íntima en este sitio web público, velando de forma absoluta por la dignidad y reserva del paciente.
             </p>
           </section>
 

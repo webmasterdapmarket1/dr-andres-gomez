@@ -32,7 +32,7 @@ export const StoryDetailPage: React.FC = () => {
     },
     {
       title: '3. El día quirúrgico y la recuperación asistida',
-      content: story.fullNarrative[2] || 'Procedimiento seguro en quirófano acreditado y acompañamiento cercano de enfermería con Dora Calderón.',
+      content: story.fullNarrative[2] || 'Procedimiento seguro en quirófano acreditado y acompañamiento cercano del equipo de enfermería.',
     },
   ];
 
