@@ -86,16 +86,20 @@ export const AboutDoctorPage: React.FC = () => {
 
           {/* Right Column: Doctor Portrait & Official Badge */}
           <div className="lg:col-span-5 flex justify-center">
-            <div className="relative w-full max-w-md">
-              <div className="rounded-3xl overflow-hidden shadow-elevated border border-cream-300 bg-gradient-to-b from-cream-50 via-white to-cream-200/40 pt-6 px-4 flex justify-center">
+            <div className="relative w-full max-w-lg">
+              <div className="relative flex justify-center">
+                <div
+                  className="absolute inset-x-6 top-6 bottom-8 rounded-full bg-medical-soft/35 blur-3xl pointer-events-none"
+                  aria-hidden="true"
+                />
                 <img
                   src="/images/dr-gomez-hero-scrubs.png"
                   alt="Dr. Andrés Gómez, Especialista en Cirugía Plástica Corpas y SACPER"
-                  className="w-full aspect-[4/3.8] object-contain object-bottom"
+                  className="relative z-10 w-full h-auto object-contain object-bottom drop-shadow-[0_18px_32px_rgba(20,30,50,0.12)] [mask-image:linear-gradient(to_bottom,black_84%,transparent_100%)]"
                 />
               </div>
 
-              <div className="mt-4 p-4 rounded-2xl bg-white border border-cream-300 shadow-sm space-y-2.5">
+              <div className="relative z-20 -mt-6 p-4 rounded-2xl bg-white border border-cream-300 shadow-sm space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 text-xs font-bold text-navy-800">
                     <ShieldCheck className="w-4 h-4 text-medical-primary" />
@@ -187,18 +191,22 @@ export const AboutDoctorPage: React.FC = () => {
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-12">
-          <div className="lg:col-span-4 flex justify-center">
-            <div className="w-full max-w-sm rounded-3xl overflow-hidden border border-cream-300 shadow-elevated bg-gradient-to-b from-cream-100 via-cream-50 to-white pt-6 px-6 flex flex-col items-center">
+          <div className="lg:col-span-5 flex justify-center">
+            <div className="relative w-full max-w-md flex flex-col items-center">
+              <div
+                className="absolute inset-x-6 top-6 bottom-8 rounded-full bg-medical-soft/30 blur-3xl pointer-events-none"
+                aria-hidden="true"
+              />
               <img
                 src="/images/dr-adndres-gomez-cirujano-plastico-ccoym-2017-min.webp"
                 alt="Dr. Andrés Gómez en indumentaria quirúrgica CCOM"
-                className="w-full max-w-[260px] h-auto object-contain object-bottom"
+                className="relative z-10 w-full max-w-[360px] h-auto object-contain object-bottom drop-shadow-[0_18px_32px_rgba(20,30,50,0.12)] [mask-image:linear-gradient(to_bottom,black_82%,transparent_100%)]"
                 loading="lazy"
               />
             </div>
           </div>
 
-          <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
             {doctorProfile.philosophy.pillars.map((pillar, idx) => (
               <div
                 key={idx}

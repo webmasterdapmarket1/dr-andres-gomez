@@ -140,18 +140,20 @@ export const HomePage: React.FC = () => {
 
             {/* Right Column: Doctor Hero Portrait & Credentials Overlay */}
             <div className="lg:col-span-5 relative flex justify-center">
-              <div className="relative w-full max-w-md">
-                <div className="rounded-3xl overflow-hidden shadow-2xl border border-cream-300 bg-gradient-to-b from-cream-50 via-white to-cream-200/50 pt-6 px-4 flex justify-center">
-                  <img
-                    src="/images/dr-gomez-hero-scrubs.png"
-                    alt="Dr. Andrés Gómez, Especialista en Cirugía Plástica en Bogotá"
-                    className="w-full aspect-[4/4.3] object-contain object-bottom"
-                    loading="eager"
-                  />
-                </div>
+              <div className="relative w-full max-w-lg flex justify-center">
+                <div
+                  className="absolute inset-x-6 top-6 bottom-10 rounded-full bg-medical-soft/35 blur-3xl pointer-events-none"
+                  aria-hidden="true"
+                />
+                <img
+                  src="/images/dr-gomez-hero-scrubs.png"
+                  alt="Dr. Andrés Gómez, Especialista en Cirugía Plástica en Bogotá"
+                  className="relative z-10 w-full h-auto object-contain object-bottom drop-shadow-[0_20px_35px_rgba(20,30,50,0.12)] [mask-image:linear-gradient(to_bottom,black_84%,transparent_100%)]"
+                  loading="eager"
+                />
 
                 {/* Floating Doctor Overlay Card */}
-                <div className="absolute -bottom-6 -left-4 sm:-left-6 right-4 sm:right-6 p-4 rounded-2xl border shadow-elevated backdrop-blur-md transition-all bg-white/95 border-cream-300 text-navy-800">
+                <div className="absolute z-20 -bottom-6 -left-4 sm:-left-6 right-4 sm:right-6 p-4 rounded-2xl border shadow-elevated backdrop-blur-md transition-all bg-white/95 border-cream-300 text-navy-800">
                   <div className="flex items-center justify-between">
                     <div>
                       <span className="font-serif text-base font-bold block">
@@ -237,15 +239,17 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Doctor in Scrubs Image */}
             <div className="lg:col-span-5 flex justify-center">
-              <div className="relative w-full max-w-md">
-                <div className="rounded-3xl overflow-hidden shadow-elevated border border-cream-300 bg-gradient-to-b from-cream-100 via-cream-50 to-white pt-6 px-6 flex justify-center">
-                  <img
-                    src="/images/dr-adndres-gomez-cirujano-plastico-ccoym-2017-min.webp"
-                    alt="Dr. Andrés Gómez en quirófano de alta tecnología"
-                    className="w-full max-w-[320px] h-auto object-contain object-bottom"
-                    loading="lazy"
-                  />
-                </div>
+              <div className="relative w-full max-w-lg flex justify-center">
+                <div
+                  className="absolute inset-x-8 top-6 bottom-8 rounded-full bg-medical-soft/30 blur-3xl pointer-events-none"
+                  aria-hidden="true"
+                />
+                <img
+                  src="/images/dr-adndres-gomez-cirujano-plastico-ccoym-2017-min.webp"
+                  alt="Dr. Andrés Gómez en quirófano de alta tecnología"
+                  className="relative z-10 w-full max-w-[400px] h-auto object-contain object-bottom drop-shadow-[0_18px_32px_rgba(20,30,50,0.12)] [mask-image:linear-gradient(to_bottom,black_82%,transparent_100%)]"
+                  loading="lazy"
+                />
               </div>
             </div>
 
