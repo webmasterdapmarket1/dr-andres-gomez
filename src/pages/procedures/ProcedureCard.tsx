@@ -95,7 +95,7 @@ export const ProcedureCard: React.FC<ProcedureCardProps> = ({
         </div>
 
         {/* Card Action Link */}
-        <div className="mt-4 pt-3 border-t border-cream-200/60 flex items-center justify-between">
+        <div className="mt-4 pt-3 border-t border-cream-200/60 flex items-center">
           <Link
             to={`/procedimientos/${procedure.category}/${procedure.slug}`}
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-medical-primary group-hover:text-medical-hover focus:outline-none"
@@ -103,7 +103,6 @@ export const ProcedureCard: React.FC<ProcedureCardProps> = ({
             <span>Ver ficha clínica</span>
             <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1.5" />
           </Link>
-          <span className="text-xs text-graphite-muted">Torre Zentai</span>
         </div>
       </div>
     </article>
