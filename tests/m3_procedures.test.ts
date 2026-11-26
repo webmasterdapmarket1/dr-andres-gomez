@@ -15,6 +15,9 @@
 
 import { describe, it } from 'node:test';
 import { strict as assert } from 'node:assert';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import {
   procedures,
   getAllProcedures,
@@ -27,29 +30,33 @@ import {
 } from '../src/data/procedures.ts';
 import type { Procedure, ProcedureCategory, BodySubcategory } from '../src/types/procedure.ts';
 
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT_DIR = path.resolve(__dirname, '..');
+
 describe('M3: Procedimientos — Base de Datos Clínica y Contratos', () => {
-  it('TC-M3-01: Cuenta exacta de 28 procedimientos quirúrgicos', () => {
+  it('TC-M3-01: Cuenta exacta de 29 procedimientos quirúrgicos', () => {
     const all = getAllProcedures();
-    assert.equal(all.length, 28, 'Debe haber exactamente 28 procedimientos en el catálogo');
-    assert.equal(procedures.length, 28, 'procedures export debe contener 28 elementos');
+    assert.equal(all.length, 29, 'Debe haber exactamente 29 procedimientos en el catálogo');
+    assert.equal(procedures.length, 29, 'procedures export debe contener 29 elementos');
   });
 
-  it('TC-M3-02: Distribución canónica de categorías (15 Corporal, 7 Facial, 6 Íntima)', () => {
+  it('TC-M3-02: Distribución canónica de categorías (17 Corporal, 7 Facial, 5 Íntima)', () => {
     const corporal = getProceduresByCategory('cirugia-corporal');
     const facial = getProceduresByCategory('cirugia-facial');
     const intima = getProceduresByCategory('cirugia-intima');
 
-    assert.equal(corporal.length, 15, 'Debe haber 15 procedimientos en Cirugía Corporal');
+    assert.equal(corporal.length, 17, 'Debe haber 17 procedimientos en Cirugía Corporal');
     assert.equal(facial.length, 7, 'Debe haber 7 procedimientos en Cirugía Facial');
-    assert.equal(intima.length, 6, 'Debe haber 6 procedimientos en Cirugía Íntima');
+    assert.equal(intima.length, 5, 'Debe haber 5 procedimientos en Cirugía Íntima');
   });
 
-  it('TC-M3-03: Subcategorías de Cirugía Corporal (10 Contorno Corporal, 5 Cirugía Mamaria)', () => {
+  it('TC-M3-03: Subcategorías de Cirugía Corporal (13 Contorno Corporal, 4 Cirugía Mamaria)', () => {
     const contorno = getProceduresBySubcategory('contorno-corporal');
     const mamaria = getProceduresBySubcategory('cirugia-mamaria');
 
-    assert.equal(contorno.length, 10, 'Debe haber 10 cirugías de Contorno Corporal');
-    assert.equal(mamaria.length, 5, 'Debe haber 5 cirugías de Cirugía Mamaria');
+    assert.equal(contorno.length, 13, 'Debe haber 13 cirugías de Contorno Corporal');
+    assert.equal(mamaria.length, 4, 'Debe haber 4 cirugías de Cirugía Mamaria');
 
     // Total must equal all corporal procedures
     const corporal = getProceduresByCategory('cirugia-corporal');
@@ -88,7 +95,7 @@ describe('M3: Procedimientos — Base de Datos Clínica y Contratos', () => {
 
   it('TC-M3-05: Cumplimiento Bioético en Cirugía Íntima (isSensitiveIntimate: true, sin fotos explícitas)', () => {
     const intima = getProceduresByCategory('cirugia-intima');
-    assert.equal(intima.length, 6);
+    assert.equal(intima.length, 5);
 
     for (const proc of intima) {
       assert.equal(
@@ -137,8 +144,7 @@ describe('M3: Procedimientos — Base de Datos Clínica y Contratos', () => {
     }
   });
 
-  it('TC-M3-07: Resolución de Slugs Canónicos y 27 Aliases Históricos', () => {
-    // 28 canonical procedures + 27 aliases = 55 unique identifiers
+  it('TC-M3-07: Resolución de Slugs Canónicos y Aliases Históricos', () => {
     const registeredAliases = [
       { alias: 'lipolisis-laser', canonical: 'lipoescultura-laser' },
       { alias: 'lipo-laser', canonical: 'lipoescultura-laser' },
@@ -146,25 +152,26 @@ describe('M3: Procedimientos — Base de Datos Clínica y Contratos', () => {
       { alias: 'vaser-hd', canonical: 'lipo-vaser' },
       { alias: 'lipectomia-abdominal', canonical: 'abdominoplastia' },
       { alias: 'dermolipectomia', canonical: 'abdominoplastia' },
-      { alias: 'mini-lipectomia', canonical: 'mini-abdominoplastia' },
       { alias: 'marcacion-abdominal', canonical: 'marcacion-abdominal-hd' },
       { alias: 'lipo-hd-abdomen', canonical: 'marcacion-abdominal-hd' },
       { alias: 'lipoinyeccion-glutea', canonical: 'transferencia-glutea-bbl' },
       { alias: 'bbl-colombia', canonical: 'transferencia-glutea-bbl' },
       { alias: 'gluteoplastia-con-implantes', canonical: 'gluteoplastia' },
       { alias: 'implantes-gluteos', canonical: 'gluteoplastia' },
+      { alias: 'pexia-glutea-laser', canonical: 'levantamiento-de-gluteos' },
       { alias: 'cruroplastia', canonical: 'cruroplastia-lifting-muslos' },
       { alias: 'lifting-de-muslos', canonical: 'cruroplastia-lifting-muslos' },
       { alias: 'braquioplastia', canonical: 'braquioplastia-lifting-brazos' },
       { alias: 'lifting-de-brazos', canonical: 'braquioplastia-lifting-brazos' },
-      { alias: 'revision-de-cicatrices', canonical: 'correccion-de-cicatrices' },
-      { alias: 'plastias-cicatriciales', canonical: 'correccion-de-cicatrices' },
+      { alias: 'retiro-de-biopolimeros', canonical: 'extraccion-de-biopolimeros' },
+      { alias: 'j-plasma', canonical: 'renuvion-j-plasma' },
       { alias: 'mamoplastia-de-aumento', canonical: 'aumento-de-senos' },
       { alias: 'protesis-mamarias', canonical: 'aumento-de-senos' },
-      { alias: 'reduccion-mamaria', canonical: 'reduccion-de-senos' },
-      { alias: 'mamoplastia-reductora', canonical: 'reduccion-de-senos' },
-      { alias: 'pexia-mamaria', canonical: 'levantamiento-de-senos' },
-      { alias: 'mastopexia', canonical: 'levantamiento-de-senos' },
+      { alias: 'reduccion-mamaria', canonical: 'reduccion-y-levantamiento-de-senos' },
+      { alias: 'reduccion-de-senos', canonical: 'reduccion-y-levantamiento-de-senos' },
+      { alias: 'pexia-mamaria', canonical: 'reduccion-y-levantamiento-de-senos' },
+      { alias: 'levantamiento-de-senos', canonical: 'reduccion-y-levantamiento-de-senos' },
+      { alias: 'mastopexia', canonical: 'reduccion-y-levantamiento-de-senos' },
       { alias: 'retiro-de-implantes', canonical: 'explantacion-mamaria' },
       { alias: 'capsulectomia-en-bloque', canonical: 'explantacion-mamaria' },
       { alias: 'reduccion-pectoral-masculina', canonical: 'ginecomastia' },
@@ -177,24 +184,14 @@ describe('M3: Procedimientos — Base de Datos Clínica y Contratos', () => {
       { alias: 'afinamiento-facial', canonical: 'bichectomia' },
       { alias: 'ritidoplastia', canonical: 'lifting-facial' },
       { alias: 'estiramiento-facial', canonical: 'lifting-facial' },
-      { alias: 'cervicoplastia', canonical: 'cervicoplastia-cuello' },
-      { alias: 'lifting-de-cuello', canonical: 'cervicoplastia-cuello' },
-      { alias: 'cirugia-de-menton', canonical: 'mentoplastia' },
-      { alias: 'aumento-de-menton', canonical: 'mentoplastia' },
       { alias: 'cirugia-de-orejas', canonical: 'otoplastia' },
       { alias: 'correccion-orejas-en-asa', canonical: 'otoplastia' },
-      { alias: 'labioplastia', canonical: 'labioplastia-ninfoplastia' },
-      { alias: 'ninfoplastia', canonical: 'labioplastia-ninfoplastia' },
-      { alias: 'colporrafia-posterior', canonical: 'vaginoplastia' },
-      { alias: 'tensado-vaginal', canonical: 'vaginoplastia' },
+      { alias: 'rejuvenecimiento-vaginal', canonical: 'rejuvenecimiento-vaginal-laser' },
+      { alias: 'vaginoplastia', canonical: 'rejuvenecimiento-vaginal-laser' },
+      { alias: 'tensado-vaginal', canonical: 'rejuvenecimiento-vaginal-laser' },
       { alias: 'laser-vaginal', canonical: 'rejuvenecimiento-vaginal-laser' },
-      { alias: 'tensado-laser', canonical: 'rejuvenecimiento-vaginal-laser' },
-      { alias: 'voluminizacion-labios-mayores', canonical: 'lipotransferencia-labios-mayores' },
-      { alias: 'injerto-graso-vulvar', canonical: 'lipotransferencia-labios-mayores' },
       { alias: 'lipoplastia-pubica', canonical: 'monsplastia-reduccion-monte-de-venus' },
       { alias: 'monsplastia', canonical: 'monsplastia-reduccion-monte-de-venus' },
-      { alias: 'reconstruccion-perineal', canonical: 'perineoplastia' },
-      { alias: 'reparacion-del-introito', canonical: 'perineoplastia' },
     ];
 
     for (const item of registeredAliases) {
@@ -246,8 +243,53 @@ describe('M3: Procedimientos — Base de Datos Clínica y Contratos', () => {
 
   it('TC-M3-11: Procedimientos Agrupados por Categoría (getProceduresGroupedByCategory)', () => {
     const grouped = getProceduresGroupedByCategory();
-    assert.equal(grouped['cirugia-corporal'].length, 15);
+    assert.equal(grouped['cirugia-corporal'].length, 17);
     assert.equal(grouped['cirugia-facial'].length, 7);
-    assert.equal(grouped['cirugia-intima'].length, 6);
+    assert.equal(grouped['cirugia-intima'].length, 5);
+  });
+
+  it('TC-M3-12: Cumplimiento Legal, Editorial y Privacidad en src/ y public/', () => {
+    const forbiddenPatterns = [
+      /Director Científico/i,
+      /Director de Cirugía/i,
+      /18\.000/,
+      /\+30\s*congresos/i,
+      /Dora Calderón/i,
+      /Jefa Dora/i,
+      /evitando la sobredimensión/i,
+      /equipo multidisciplinario/i,
+      /\bgarantiz(a|an|ando|ado|ada)\b/i,
+      /79484120/,
+    ];
+
+    const collectFiles = (dir: string): string[] => {
+      const entries = fs.readdirSync(dir, { withFileTypes: true });
+      return entries.flatMap((entry) => {
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) return collectFiles(full);
+        if (/\.(ts|tsx|html)$/.test(entry.name)) return [full];
+        return [];
+      });
+    };
+
+    const filesToCheck = [
+      path.join(ROOT_DIR, 'index.html'),
+      ...collectFiles(path.join(ROOT_DIR, 'src')),
+    ];
+
+    for (const file of filesToCheck) {
+      const content = fs.readFileSync(file, 'utf8');
+      for (const pattern of forbiddenPatterns) {
+        assert.equal(
+          pattern.test(content),
+          false,
+          `Patrón prohibido ${pattern} encontrado en ${path.relative(ROOT_DIR, file)}`
+        );
+      }
+    }
+
+    const certDir = path.join(ROOT_DIR, 'public', 'certificates');
+    const certFiles = fs.readdirSync(certDir);
+    assert.equal(certFiles.some((f) => /pregrado|cursos/i.test(f)), false);
   });
 });

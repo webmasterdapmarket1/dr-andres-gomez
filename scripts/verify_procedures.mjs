@@ -43,29 +43,31 @@ const symbols = {
 };
 
 // ============================================================================
-// ESPECIFICACIÓN CANÓNICA AUTORIZADA (28 PROCEDIMIENTOS)
+// ESPECIFICACIÓN CANÓNICA AUTORIZADA (29 PROCEDIMIENTOS)
 // ============================================================================
 
 export const CANONICAL_INVENTORY = {
   'cirugia-corporal': {
-    expectedCount: 15,
+    expectedCount: 17,
     subcategories: {
       'contorno-corporal': [
         'lipoescultura-laser',
-        'lipo-vaser',
         'abdominoplastia',
-        'mini-abdominoplastia',
         'marcacion-abdominal-hd',
         'transferencia-glutea-bbl',
         'gluteoplastia',
-        'cruroplastia-lifting-muslos',
+        'levantamiento-de-gluteos',
         'braquioplastia-lifting-brazos',
-        'correccion-de-cicatrices'
+        'cruroplastia-lifting-muslos',
+        'extraccion-de-biopolimeros',
+        'renuvion-j-plasma',
+        'lipo-vaser',
+        'microaire',
+        'retraction'
       ],
       'cirugia-mamaria': [
+        'reduccion-y-levantamiento-de-senos',
         'aumento-de-senos',
-        'reduccion-de-senos',
-        'levantamiento-de-senos',
         'explantacion-mamaria',
         'ginecomastia'
       ]
@@ -74,24 +76,23 @@ export const CANONICAL_INVENTORY = {
   'cirugia-facial': {
     expectedCount: 7,
     slugs: [
-      'rinoplastia-ultrasonica',
       'blefaroplastia',
+      'rinoplastia-ultrasonica',
+      'alectoplastia',
+      'otoplastia',
+      'lipopapada',
       'bichectomia',
-      'lifting-facial',
-      'cervicoplastia-cuello',
-      'mentoplastia',
-      'otoplastia'
+      'lifting-facial'
     ]
   },
   'cirugia-intima': {
-    expectedCount: 6,
+    expectedCount: 5,
     slugs: [
-      'labioplastia-ninfoplastia',
-      'vaginoplastia',
       'rejuvenecimiento-vaginal-laser',
-      'lipotransferencia-labios-mayores',
-      'monsplastia-reduccion-monte-de-venus',
-      'perineoplastia'
+      'faloplastia',
+      'frenuloplastia',
+      'escrotoplastia',
+      'monsplastia-reduccion-monte-de-venus'
     ]
   }
 };
@@ -183,10 +184,10 @@ export class ProcedureVerifier {
   verifyCountsAndCategories() {
     console.log(`\n${colors.bold}1. Verificando Conteo Total y Categorías Canónicas...${colors.reset}`);
 
-    if (this.procedures.length !== 28) {
-      this.recordError('R1.ConteoTotal', `Se esperaban exactamente 28 procedimientos, se encontraron ${this.procedures.length}.`);
+    if (this.procedures.length !== 29) {
+      this.recordError('R1.ConteoTotal', `Se esperaban exactamente 29 procedimientos, se encontraron ${this.procedures.length}.`);
     } else {
-      this.recordPass('Conteo total 28');
+      this.recordPass('Conteo total 29');
     }
 
     const categories = {
@@ -205,10 +206,10 @@ export class ProcedureVerifier {
 
     this.stats.byCategory = categories;
 
-    if (categories['cirugia-corporal'] === 15) {
-      this.recordPass('Cirugía Corporal: 15 procedimientos');
+    if (categories['cirugia-corporal'] === 17) {
+      this.recordPass('Cirugía Corporal: 17 procedimientos');
     } else {
-      this.recordError('R1.ConteoCorporal', `Se esperaban 15 en 'cirugia-corporal', encontrados ${categories['cirugia-corporal']}.`);
+      this.recordError('R1.ConteoCorporal', `Se esperaban 17 en 'cirugia-corporal', encontrados ${categories['cirugia-corporal']}.`);
     }
 
     if (categories['cirugia-facial'] === 7) {
@@ -217,10 +218,10 @@ export class ProcedureVerifier {
       this.recordError('R1.ConteoFacial', `Se esperaban 7 en 'cirugia-facial', encontrados ${categories['cirugia-facial']}.`);
     }
 
-    if (categories['cirugia-intima'] === 6) {
-      this.recordPass('Cirugía Íntima: 6 procedimientos');
+    if (categories['cirugia-intima'] === 5) {
+      this.recordPass('Cirugía Íntima: 5 procedimientos');
     } else {
-      this.recordError('R1.ConteoIntima', `Se esperaban 6 en 'cirugia-intima', encontrados ${categories['cirugia-intima']}.`);
+      this.recordError('R1.ConteoIntima', `Se esperaban 5 en 'cirugia-intima', encontrados ${categories['cirugia-intima']}.`);
     }
   }
 
@@ -470,16 +471,16 @@ export class ProcedureVerifier {
       }
     }
 
-    if (contornoCount === 10) {
-      this.recordPass('Subcategoría Contorno Corporal: exactamente 10 procedimientos');
+    if (contornoCount === 13) {
+      this.recordPass('Subcategoría Contorno Corporal: exactamente 13 procedimientos');
     } else {
-      this.recordError('R5.ContornoCount', `Se esperaban 10 en 'contorno-corporal', encontrados ${contornoCount}.`);
+      this.recordError('R5.ContornoCount', `Se esperaban 13 en 'contorno-corporal', encontrados ${contornoCount}.`);
     }
 
-    if (mamariaCount === 5) {
-      this.recordPass('Subcategoría Cirugía Mamaria: exactamente 5 procedimientos');
+    if (mamariaCount === 4) {
+      this.recordPass('Subcategoría Cirugía Mamaria: exactamente 4 procedimientos');
     } else {
-      this.recordError('R5.MamariaCount', `Se esperaban 5 en 'cirugia-mamaria', encontrados ${mamariaCount}.`);
+      this.recordError('R5.MamariaCount', `Se esperaban 4 en 'cirugia-mamaria', encontrados ${mamariaCount}.`);
     }
   }
 
@@ -576,9 +577,9 @@ export class ProcedureVerifier {
 
     console.log(`\n${colors.cyan}Estadísticas Generales:${colors.reset}`);
     console.log(` ${symbols.bullet} Procedimientos totales evaluados: ${colors.bold}${this.stats.total}${colors.reset}`);
-    console.log(` ${symbols.bullet} Cirugía Corporal: ${colors.bold}${this.stats.byCategory['cirugia-corporal'] || 0}/15${colors.reset}`);
+    console.log(` ${symbols.bullet} Cirugía Corporal: ${colors.bold}${this.stats.byCategory['cirugia-corporal'] || 0}/17${colors.reset}`);
     console.log(` ${symbols.bullet} Cirugía Facial:   ${colors.bold}${this.stats.byCategory['cirugia-facial'] || 0}/7${colors.reset}`);
-    console.log(` ${symbols.bullet} Cirugía Íntima:   ${colors.bold}${this.stats.byCategory['cirugia-intima'] || 0}/6${colors.reset}`);
+    console.log(` ${symbols.bullet} Cirugía Íntima:   ${colors.bold}${this.stats.byCategory['cirugia-intima'] || 0}/5${colors.reset}`);
     console.log(` ${symbols.bullet} Aliases registrados: ${colors.bold}${this.stats.aliasesCount}${colors.reset}`);
     console.log(` ${symbols.bullet} Preguntas Frecuentes (FAQs): ${colors.bold}${this.stats.faqsTotal}${colors.reset}`);
     console.log(` ${symbols.bullet} Módulos Técnicos validados: ${colors.bold}${this.stats.techModulesVerified}${colors.reset}`);
@@ -599,7 +600,7 @@ export class ProcedureVerifier {
       return false;
     } else {
       console.log(`\n${colors.bgGreen} AUDITORÍA COMPLETADA CON ÉXITO ${colors.reset}\n`);
-      console.log(`${colors.green}${colors.bold}✔ TODOS LOS CRITERIOS CLÍNICOS Y TÉCNICOS HAN SIDO SATISFECHOS (28/28).${colors.reset}\n`);
+      console.log(`${colors.green}${colors.bold}✔ TODOS LOS CRITERIOS CLÍNICOS Y TÉCNICOS HAN SIDO SATISFECHOS (29/29).${colors.reset}\n`);
       return true;
     }
   }
@@ -624,7 +625,7 @@ async function main() {
   console.log(`${colors.bold}${colors.cyan}`);
   console.log('╔══════════════════════════════════════════════════════════╗');
   console.log('║   Dr. Andrés Gómez — Verificador Clínico de Catálogo     ║');
-  console.log('║   Auditoría de Integridad: 28 Procedimientos Quirúrgicos ║');
+  console.log('║   Auditoría de Integridad: 29 Procedimientos Quirúrgicos ║');
   console.log('╚══════════════════════════════════════════════════════════╝');
   console.log(`${colors.reset}`);
 

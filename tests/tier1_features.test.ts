@@ -100,7 +100,7 @@ describe('Tier 1: Feature Coverage (60 Test Cases)', () => {
     it('TC-T1-HEADER-02: Identidad visual del logotipo y navegación a Home', () => {
       // Verify brand title and author in index.html
       const htmlContent = fs.readFileSync(path.resolve(ROOT_DIR, 'index.html'), 'utf8');
-      expect(htmlContent).toContain('<title>Dr. Andrés Gómez | Cirujano Plástico &amp; Reconstructivo • Bogotá</title>');
+      expect(htmlContent).toContain('<title>Dr. Andrés Gómez | Especialista en Cirugía Plástica • Bogotá</title>');
       expect(htmlContent).toContain('<meta name="author" content="Dr. Andrés Gómez" />');
 
       // Verify canonical doctor identity and specialty in site config
@@ -221,7 +221,7 @@ describe('Tier 1: Feature Coverage (60 Test Cases)', () => {
       // Verify the 3 core trust cards in src/App.tsx
       const appContent = fs.readFileSync(path.resolve(ROOT_DIR, 'src/App.tsx'), 'utf8');
       expect(appContent).toContain('Seguridad Quirúrgica');
-      expect(appContent).toContain('28 Procedimientos');
+      expect(appContent).toContain('29 Procedimientos');
       expect(appContent).toContain('Tecnología Avanzada');
 
       // Verify medical icons are imported and rendered in trust cards
@@ -560,7 +560,7 @@ describe('Tier 1: Feature Coverage (60 Test Cases)', () => {
     it('TC-T1-BOOK-02: Selector de modalidad de atención (Presencial vs Teleconsulta)', () => {
       // Verify booking modalities specified in index.html and canonical site config
       const htmlContent = fs.readFileSync(path.resolve(ROOT_DIR, 'index.html'), 'utf8');
-      expect(htmlContent).toContain('Consultas presenciales');
+      expect(htmlContent).toContain('Consultas de valoración presencial');
       expect(htmlContent).toContain('teleconsultas');
       expect(htmlContent).toContain('Torre Zentai');
     });
