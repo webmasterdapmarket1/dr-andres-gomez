@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   Calendar,
@@ -16,7 +16,6 @@ import {
   Lock,
 } from 'lucide-react';
 import SectionHeading from '@/components/ui/SectionHeading';
-import HeroToggle, { HeroVariant } from '@/components/ui/HeroToggle';
 import { siteConfig } from '@/data/siteConfig';
 import { clinicalCases } from '@/data/cases';
 import { patientStories } from '@/data/resources';
@@ -46,50 +45,35 @@ const GeneralSurgeryIcon: React.FC<{ className?: string }> = ({ className = 'w-5
 );
 
 export const HomePage: React.FC = () => {
-  const [heroVariant, setHeroVariant] = useState<HeroVariant>('warm');
-
   return (
     <div className="space-y-0">
       {/* =========================================================================
-          SECTION 1: DYNAMIC HERO (WARM NEUTRAL #F4EFE9 VS NAVY DARK #0E1424)
+          SECTION 1: HERO (WARM NEUTRAL #F4EFE9)
           ========================================================================= */}
       <section
         id="hero-section"
-        className={`relative overflow-hidden transition-colors duration-500 py-12 lg:py-20 ${
-          heroVariant === 'dark'
-            ? 'bg-navy-900 text-white selection:bg-medical-soft selection:text-medical-softText'
-            : 'bg-cream-100 text-navy-800 selection:bg-medical-soft selection:text-medical-softText'
-        }`}
+        className="relative overflow-hidden py-12 lg:py-20 bg-cream-100 text-navy-800 selection:bg-medical-soft selection:text-medical-softText"
       >
         {/* Subtle Decorative Gradients */}
         <div
-          className={`absolute top-0 right-0 -mr-40 -mt-40 w-96 h-96 rounded-full blur-3xl pointer-events-none transition-opacity duration-500 ${
-            heroVariant === 'dark' ? 'bg-medical-primary/20 opacity-60' : 'bg-medical-soft/40 opacity-70'
-          }`}
+          className="absolute top-0 right-0 -mr-40 -mt-40 w-96 h-96 rounded-full blur-3xl pointer-events-none bg-medical-soft/40 opacity-70"
           aria-hidden="true"
         />
         <div
-          className={`absolute bottom-0 left-0 -ml-40 -mb-40 w-96 h-96 rounded-full blur-3xl pointer-events-none transition-opacity duration-500 ${
-            heroVariant === 'dark' ? 'bg-navy-700/30 opacity-50' : 'bg-cream-200/60 opacity-80'
-          }`}
+          className="absolute bottom-0 left-0 -ml-40 -mb-40 w-96 h-96 rounded-full blur-3xl pointer-events-none bg-cream-200/60 opacity-80"
           aria-hidden="true"
         />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          {/* Top Switcher Bar */}
-          <div className="flex justify-end mb-6">
-            <HeroToggle variant={heroVariant} onToggle={setHeroVariant} />
-          </div>
-
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Column: Heading & CTAs */}
             <div className="lg:col-span-7 space-y-8 text-left">
               <SectionHeading
                 align="left"
-                theme={heroVariant === 'dark' ? 'dark' : 'light'}
+                theme="light"
                 kicker="Cirugía Plástica de Alta Precisión"
                 title="Cirugía Plástica Avanzada con *excelencia* y naturalidad"
-                subtitle="Más de 29 años de trayectoria transformando vidas con tecnología láser, vaser y un profundo compromiso bioético en Bogotá."
+                subtitle="Más de 16 años de trayectoria como especialista en cirugía plástica con tecnología láser adaptada a cada paciente, J-Plasma (Renuvion) y un profundo compromiso bioético en Bogotá."
               />
 
               {/* Primary & Secondary Action Buttons */}
@@ -104,27 +88,17 @@ export const HomePage: React.FC = () => {
 
                 <Link
                   to="/procedimientos"
-                  className={`inline-flex items-center justify-center gap-2 text-base font-semibold py-3.5 px-6 rounded-full transition-all duration-200 border ${
-                    heroVariant === 'dark'
-                      ? 'bg-white/10 hover:bg-white/20 text-white border-white/20'
-                      : 'bg-white hover:bg-cream-50 text-navy-800 border-cream-300 shadow-sm'
-                  }`}
+                  className="inline-flex items-center justify-center gap-2 text-base font-semibold py-3.5 px-6 rounded-full transition-all duration-200 border bg-white hover:bg-cream-50 text-navy-800 border-cream-300 shadow-sm"
                 >
                   <span>Explorar Procedimientos</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
               </div>
 
-              {/* 3 Medical Trust Cards (Tested in Tier 1) */}
+              {/* 3 Medical Trust Cards */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4">
                 {/* Trust Card 1: Seguridad Quirúrgica */}
-                <div
-                  className={`p-3.5 rounded-2xl border transition-all ${
-                    heroVariant === 'dark'
-                      ? 'bg-navy-800/80 border-navy-700/80'
-                      : 'bg-white/90 border-cream-300/80 shadow-sm'
-                  }`}
-                >
+                <div className="p-3.5 rounded-2xl border transition-all bg-white/90 border-cream-300/80 shadow-sm">
                   <div className="flex items-center gap-2.5 mb-1">
                     <div className="w-8 h-8 rounded-full bg-medical-soft/40 text-medical-primary flex items-center justify-center flex-shrink-0">
                       <ShieldCheck className="w-4 h-4" aria-hidden="true" />
@@ -136,19 +110,13 @@ export const HomePage: React.FC = () => {
                   </p>
                 </div>
 
-                {/* Trust Card 2: 28 Procedimientos */}
-                <div
-                  className={`p-3.5 rounded-2xl border transition-all ${
-                    heroVariant === 'dark'
-                      ? 'bg-navy-800/80 border-navy-700/80'
-                      : 'bg-white/90 border-cream-300/80 shadow-sm'
-                  }`}
-                >
+                {/* Trust Card 2: 29 Procedimientos */}
+                <div className="p-3.5 rounded-2xl border transition-all bg-white/90 border-cream-300/80 shadow-sm">
                   <div className="flex items-center gap-2.5 mb-1">
                     <div className="w-8 h-8 rounded-full bg-medical-soft/40 text-medical-primary flex items-center justify-center flex-shrink-0">
                       <Stethoscope className="w-4 h-4" aria-hidden="true" />
                     </div>
-                    <span className="font-semibold text-xs text-inherit">28 Procedimientos</span>
+                    <span className="font-semibold text-xs text-inherit">29 Procedimientos</span>
                   </div>
                   <p className="text-[11px] text-graphite-muted leading-tight">
                     Catálogo integral en Cirugía Corporal, Facial e Íntima.
@@ -156,13 +124,7 @@ export const HomePage: React.FC = () => {
                 </div>
 
                 {/* Trust Card 3: Tecnología Avanzada */}
-                <div
-                  className={`p-3.5 rounded-2xl border transition-all ${
-                    heroVariant === 'dark'
-                      ? 'bg-navy-800/80 border-navy-700/80'
-                      : 'bg-white/90 border-cream-300/80 shadow-sm'
-                  }`}
-                >
+                <div className="p-3.5 rounded-2xl border transition-all bg-white/90 border-cream-300/80 shadow-sm">
                   <div className="flex items-center gap-2.5 mb-1">
                     <div className="w-8 h-8 rounded-full bg-medical-soft/40 text-medical-primary flex items-center justify-center flex-shrink-0">
                       <GeneralSurgeryIcon className="w-4 h-4 text-medical-primary" />
@@ -170,7 +132,7 @@ export const HomePage: React.FC = () => {
                     <span className="font-semibold text-xs text-inherit">Tecnología Avanzada</span>
                   </div>
                   <p className="text-[11px] text-graphite-muted leading-tight">
-                    Láser HD, Vaser ultrasónico y radiofrecuencia Tensamax.
+                    Plataformas láser personalizadas, J-Plasma (Renuvion) y Tensamax.
                   </p>
                 </div>
               </div>
@@ -179,27 +141,17 @@ export const HomePage: React.FC = () => {
             {/* Right Column: Doctor Hero Portrait & Credentials Overlay */}
             <div className="lg:col-span-5 relative flex justify-center">
               <div className="relative w-full max-w-md">
-                <div
-                  className={`rounded-3xl overflow-hidden shadow-2xl border ${
-                    heroVariant === 'dark' ? 'border-navy-700 bg-navy-800' : 'border-cream-300 bg-white'
-                  }`}
-                >
+                <div className="rounded-3xl overflow-hidden shadow-2xl border border-cream-300 bg-gradient-to-b from-cream-50 via-white to-cream-200/50 pt-6 px-4 flex justify-center">
                   <img
-                    src="/images/dr-andres-gomez-ccoym-1024x682.webp"
-                    alt="Dr. Andrés Gómez, Cirujano Plástico y Reconstructivo en Bogotá"
-                    className="w-full aspect-[4/4.3] object-cover object-[45%_top]"
+                    src="/images/dr-gomez-hero-scrubs.png"
+                    alt="Dr. Andrés Gómez, Especialista en Cirugía Plástica en Bogotá"
+                    className="w-full aspect-[4/4.3] object-contain object-bottom"
                     loading="eager"
                   />
                 </div>
 
                 {/* Floating Doctor Overlay Card */}
-                <div
-                  className={`absolute -bottom-6 -left-4 sm:-left-6 right-4 sm:right-6 p-4 rounded-2xl border shadow-elevated backdrop-blur-md transition-all ${
-                    heroVariant === 'dark'
-                      ? 'bg-navy-950/90 border-navy-700 text-white'
-                      : 'bg-white/95 border-cream-300 text-navy-800'
-                  }`}
-                >
+                <div className="absolute -bottom-6 -left-4 sm:-left-6 right-4 sm:right-6 p-4 rounded-2xl border shadow-elevated backdrop-blur-md transition-all bg-white/95 border-cream-300 text-navy-800">
                   <div className="flex items-center justify-between">
                     <div>
                       <span className="font-serif text-base font-bold block">
@@ -209,8 +161,8 @@ export const HomePage: React.FC = () => {
                         Especialista SACPER &amp; Miembro de Número SCCP
                       </span>
                     </div>
-                    <span className="badge-medical-soft text-[10px] font-bold px-2 py-1 rounded-full flex-shrink-0">
-                      +29 Años
+                    <span className="badge-medical-soft text-[10px] font-bold px-2.5 py-1 rounded-full flex-shrink-0">
+                      +16 Años
                     </span>
                   </div>
                 </div>
@@ -228,37 +180,37 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 divide-y sm:divide-y-0 sm:divide-x divide-cream-300/60 text-center">
             <div className="pt-4 sm:pt-0">
               <span className="font-serif text-4xl sm:text-5xl font-bold text-medical-primary block">
-                +29
+                +16
               </span>
               <span className="text-xs sm:text-sm font-semibold text-navy-800 block mt-1">
                 Años de Experiencia Quirúrgica
               </span>
               <span className="text-[11px] text-graphite-muted block">
-                Práctica médica continua en Bogotá y Buenos Aires
+                Especialista formado en Bogotá y Buenos Aires
               </span>
             </div>
 
             <div className="pt-4 sm:pt-0 sm:pl-6">
               <span className="font-serif text-4xl sm:text-5xl font-bold text-medical-primary block">
-                +18.000
+                29
               </span>
               <span className="text-xs sm:text-sm font-semibold text-navy-800 block mt-1">
-                Procedimientos Realizados
+                Procedimientos Quirúrgicos
               </span>
               <span className="text-[11px] text-graphite-muted block">
-                Trayectoria comprobada con alta satisfacción
+                Cirugía Corporal, Facial e Íntima especializada
               </span>
             </div>
 
             <div className="pt-4 sm:pt-0 sm:pl-6">
               <span className="font-serif text-4xl sm:text-5xl font-bold text-medical-primary block">
-                +5
+                +90%
               </span>
               <span className="text-xs sm:text-sm font-semibold text-navy-800 block mt-1">
-                Acreditaciones de Excelencia
+                Satisfacción en la Experiencia de Servicio
               </span>
               <span className="text-[11px] text-graphite-muted block">
-                SCCP, SACPER, FILACP y habilitación distrital
+                Atención centrada en el bienestar del paciente
               </span>
             </div>
 
@@ -267,10 +219,10 @@ export const HomePage: React.FC = () => {
                 100%
               </span>
               <span className="text-xs sm:text-sm font-semibold text-navy-800 block mt-1">
-                Quirófanos Acreditados
+                Quirófanos Habilitados
               </span>
               <span className="text-[11px] text-graphite-muted block">
-                Monitoreo anestésico y bioseguridad hospitalaria
+                Respaldo institucional de 29 años de la CCOM
               </span>
             </div>
           </div>
@@ -294,10 +246,6 @@ export const HomePage: React.FC = () => {
                     loading="lazy"
                   />
                 </div>
-                <div className="absolute -bottom-4 -right-4 bg-medical-primary text-white p-3.5 rounded-2xl shadow-floating text-center">
-                  <span className="font-serif text-2xl font-bold block">+30</span>
-                  <span className="text-[10px] font-sans uppercase tracking-wider block">Congresos</span>
-                </div>
               </div>
             </div>
 
@@ -305,17 +253,17 @@ export const HomePage: React.FC = () => {
             <div className="lg:col-span-7 space-y-6">
               <SectionHeading
                 align="left"
-                kicker="Dirección Científica"
+                kicker="Criterio Quirúrgico"
                 title="Criterio quirúrgico basado en el *mínimo* trauma y máxima armonía"
-                subtitle="El Dr. Andrés Gómez enfoca cada procedimiento desde la preservación anatómica, evitando la sobredimensión y priorizando la recuperación sin dolor severo."
+                subtitle="El Dr. Andrés Gómez enfoca cada procedimiento desde la preservación anatómica, adaptando la técnica a las expectativas y proporciones de cada paciente."
               />
 
               <div className="space-y-3 text-sm text-graphite-body leading-relaxed">
                 <p>
-                  Graduado de la Escuela de Medicina Juan N. Corpas y con formación especializada en Cirugía Plástica, Estética y Reconstructiva en SACPER (Buenos Aires, Argentina), lidera el equipo quirúrgico con protocolos vanguardistas de retracción de piel con láser y ultrasonido.
+                  Graduado de la Escuela de Medicina Juan N. Corpas y con formación especializada en Cirugía Plástica y Reparadora en SACPER (Buenos Aires, Argentina), selecciona la tecnología láser más adecuada para cada caso junto a plataformas como J-Plasma (Renuvion) y ultrasonido.
                 </p>
                 <p>
-                  Como Director de Cirugía Plástica en la{' '}
+                  Su práctica quirúrgica, respaldada por los 29 años de trayectoria institucional de la{' '}
                   <a
                     href={siteConfig.contact.address.mapsUrl}
                     target="_blank"
@@ -325,7 +273,7 @@ export const HomePage: React.FC = () => {
                   >
                     Clínica Colombiana de Obesidad y Metabolismo (CCOM)
                   </a>
-                  , supervisa cada caso con un equipo multidisciplinario que incluye enfermería especializada 1 a 1 encabezada por la Jefa Dora Calderón Vega.
+                  , brinda acompañamiento continuo 1 a 1 junto a un equipo de profesionales y auxiliares de enfermería en quirófano y postoperatorio.
                 </p>
               </div>
 
@@ -369,7 +317,7 @@ export const HomePage: React.FC = () => {
           <SectionHeading
             kicker="Catálogo de Especialidades"
             title="Tres áreas de excelencia con *tecnología* de última generación"
-            subtitle="28 procedimientos quirúrgicos planificados con rigor anatómico, privacidad y seguridad en Bogotá."
+            subtitle="29 procedimientos quirúrgicos planificados con rigor anatómico, privacidad y seguridad en Bogotá."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
@@ -378,7 +326,7 @@ export const HomePage: React.FC = () => {
               <div>
                 <div className="flex items-center justify-between mb-4">
                   <span className="badge-medical-soft text-xs font-bold px-3 py-1 rounded-full">
-                    15 Procedimientos
+                    17 Procedimientos
                   </span>
                   <span className="text-xs font-semibold text-graphite-muted">Alta Definición</span>
                 </div>
@@ -386,20 +334,20 @@ export const HomePage: React.FC = () => {
                   Cirugía Corporal
                 </h3>
                 <p className="text-xs text-graphite-body leading-relaxed mb-6">
-                  Lipólisis Láser 3D, Lipo Vaser HD, Abdominoplastia, Marcación muscular y Pexia Mamaria con enfoque de retracción tisular y mínima incisión.
+                  Lipólisis Láser, J-Plasma (Renuvion), Abdominoplastia, Marcación abdominal y Cirugía Mamaria con enfoque de retracción tisular y mínima incisión.
                 </p>
                 <ul className="space-y-2 text-xs text-navy-800 font-medium mb-6">
                   <li className="flex items-center gap-2">
                     <ChevronRight className="w-3.5 h-3.5 text-medical-primary" aria-hidden="true" />
-                    <span>Abdominoplastia Reconstructiva</span>
+                    <span>Abdominoplastia o Lipectomía</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <ChevronRight className="w-3.5 h-3.5 text-medical-primary" aria-hidden="true" />
-                    <span>Lipólisis Láser &amp; Vaser HD</span>
+                    <span>Lipólisis Láser &amp; J-Plasma (Renuvion)</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <ChevronRight className="w-3.5 h-3.5 text-medical-primary" aria-hidden="true" />
-                    <span>Cirugía Mamaria (Aumento / Pexia)</span>
+                    <span>Cirugía Mamaria (Aumento / Reducción y Pexia)</span>
                   </li>
                 </ul>
               </div>
@@ -407,7 +355,7 @@ export const HomePage: React.FC = () => {
                 to="/procedimientos/cirugia-corporal"
                 className="btn-primary py-2.5 px-4 text-xs font-semibold text-center justify-center flex items-center gap-1.5"
               >
-                <span>Ver los 15 corporales</span>
+                <span>Ver los 17 corporales</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
               </Link>
             </div>
@@ -456,7 +404,7 @@ export const HomePage: React.FC = () => {
               <div>
                 <div className="flex items-center justify-between mb-4">
                   <span className="bg-cream-200 text-navy-800 text-xs font-bold px-3 py-1 rounded-full">
-                    6 Procedimientos
+                    5 Procedimientos
                   </span>
                   <span className="text-xs font-semibold text-medical-primary flex items-center gap-1">
                     <Lock className="w-3 h-3" /> Privacidad 100%
@@ -466,20 +414,20 @@ export const HomePage: React.FC = () => {
                   Cirugía Íntima
                 </h3>
                 <p className="text-xs text-graphite-body leading-relaxed mb-6">
-                  Labioplastia láser, Rejuvenecimiento y tensado vaginal, Faloplastia y procedimientos masculinos con absoluta reserva profesional.
+                  Rejuvenecimiento vaginal, Faloplastia, Frenuloplastia, Escrotoplastia y Lipoplastia púbica con absoluta reserva profesional.
                 </p>
                 <ul className="space-y-2 text-xs text-navy-800 font-medium mb-6">
                   <li className="flex items-center gap-2">
                     <ChevronRight className="w-3.5 h-3.5 text-medical-primary" aria-hidden="true" />
-                    <span>Labioplastia &amp; Ninfoplastia</span>
+                    <span>Rejuvenecimiento Vaginal</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <ChevronRight className="w-3.5 h-3.5 text-medical-primary" aria-hidden="true" />
-                    <span>Rejuvenecimiento Vaginal Láser</span>
+                    <span>Faloplastia &amp; Frenuloplastia</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <ChevronRight className="w-3.5 h-3.5 text-medical-primary" aria-hidden="true" />
-                    <span>Faloplastia &amp; Engrosamiento</span>
+                    <span>Escrotoplastia &amp; Lipoplastia Púbica</span>
                   </li>
                 </ul>
               </div>
@@ -487,7 +435,7 @@ export const HomePage: React.FC = () => {
                 to="/procedimientos/cirugia-intima"
                 className="btn-primary py-2.5 px-4 text-xs font-semibold text-center justify-center flex items-center gap-1.5"
               >
-                <span>Ver los 6 íntimos (Confidencial)</span>
+                <span>Ver los 5 íntimos (Confidencial)</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
               </Link>
             </div>
@@ -586,7 +534,7 @@ export const HomePage: React.FC = () => {
           <SectionHeading
             kicker="Tu Ruta de Atención"
             title="Un acompañamiento continuo en *tres* etapas definidas"
-            subtitle="Desde tu primera consulta diagnóstica hasta el alta definitiva con seguimiento médico y enfermería."
+            subtitle="Desde tu primera consulta de valoración presencial hasta el alta definitiva con seguimiento médico y enfermería."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
@@ -595,10 +543,10 @@ export const HomePage: React.FC = () => {
                 1
               </div>
               <h3 className="font-serif text-xl font-bold text-navy-800">
-                Diagnóstico Personalizado
+                Valoración Personalizada
               </h3>
               <p className="text-xs text-graphite-body leading-relaxed">
-                Valoración presencial en Torre Zentai o teleconsulta guiada. Examen antropométrico, revisión de historial médico y propuesta quirúrgica honesta y transparente.
+                Consulta de valoración presencial en Torre Zentai o teleconsulta guiada. Examen antropométrico, revisión de historial médico y propuesta quirúrgica honesta y transparente.
               </p>
             </div>
 
@@ -610,7 +558,7 @@ export const HomePage: React.FC = () => {
                 Procedimiento en Quirófano Acreditado
               </h3>
               <p className="text-xs text-graphite-body leading-relaxed">
-                Cirugía en sala hospitalaria certificada con monitoreo anestésico permanente, tecnología láser o ultrasonido Vaser y máxima bioseguridad.
+                Cirugía en sala hospitalaria certificada con monitoreo anestésico permanente, tecnología láser adaptada al paciente, J-Plasma (Renuvion) y máxima bioseguridad.
               </p>
             </div>
 
@@ -622,7 +570,7 @@ export const HomePage: React.FC = () => {
                 Recuperación Asistida 1 a 1
               </h3>
               <p className="text-xs text-graphite-body leading-relaxed">
-                Seguimiento permanente con la Jefa Dora Calderón Vega, sesiones de drenaje asistido con Tensamax y guardia postquirúrgica activa 24/7.
+                Seguimiento continuo con nuestro equipo de profesionales y auxiliares de enfermería, sesiones de drenaje asistido con Tensamax y guardia postquirúrgica activa 24/7.
               </p>
             </div>
           </div>
@@ -707,7 +655,7 @@ export const HomePage: React.FC = () => {
                 align="left"
                 kicker="Sede Principal en Bogotá"
                 title="Atención médica en *Torre* Zentai, Consultorio 805"
-                subtitle="Instalaciones diseñadas para tu comodidad, privacidad y valoración diagnóstica integral en el norte de Bogotá."
+                subtitle="Instalaciones diseñadas para tu comodidad, privacidad y consulta de valoración presencial integral en el norte de Bogotá."
               />
 
               <div className="space-y-4 text-xs text-graphite-body">

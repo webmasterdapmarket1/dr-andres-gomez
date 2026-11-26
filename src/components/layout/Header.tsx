@@ -80,7 +80,7 @@ export const Header: React.FC = () => {
               Dr. Andrés Gómez
             </span>
             <span className="font-sans text-[10px] sm:text-[11px] font-bold tracking-wider text-medical-primary uppercase -mt-0.5">
-              Cirujano Plástico &amp; Reconstructivo
+              Especialista en Cirugía Plástica
             </span>
           </Link>
 
@@ -150,52 +150,56 @@ export const Header: React.FC = () => {
                         Contorno Corporal
                       </div>
                       <ul className="space-y-1 mb-3">
-                        {PROCEDURE_CATEGORIES[0].procedures.slice(0, 7).map((proc) => (
-                          <li key={proc.slug}>
-                            <Link
-                              to={proc.href}
-                              className="block py-1 px-2 -mx-2 rounded-lg text-xs text-graphite-body hover:text-navy-800 hover:bg-cream-50 transition-colors"
-                            >
-                              <div className="font-medium text-navy-800 flex items-center justify-between">
-                                <span>{proc.name}</span>
-                                {proc.badge && (
-                                  <span className="text-[10px] font-sans font-bold text-medical-primary bg-medical-soft/40 px-1.5 rounded">
-                                    {proc.badge}
-                                  </span>
-                                )}
-                              </div>
-                            </Link>
-                          </li>
-                        ))}
+                        {PROCEDURE_CATEGORIES[0].procedures
+                          .filter((proc) => proc.subcategory === 'contorno-corporal')
+                          .map((proc) => (
+                            <li key={proc.slug}>
+                              <Link
+                                to={proc.href}
+                                className="block py-1 px-2 -mx-2 rounded-lg text-xs text-graphite-body hover:text-navy-800 hover:bg-cream-50 transition-colors"
+                              >
+                                <div className="font-medium text-navy-800 flex items-center justify-between">
+                                  <span>{proc.name}</span>
+                                  {proc.badge && (
+                                    <span className="text-[10px] font-sans font-bold text-medical-primary bg-medical-soft/40 px-1.5 rounded">
+                                      {proc.badge}
+                                    </span>
+                                  )}
+                                </div>
+                              </Link>
+                            </li>
+                          ))}
                       </ul>
 
                       <div className="text-[11px] font-bold uppercase tracking-wider text-medical-primary mb-1.5 pt-2 border-t border-cream-300/40">
                         Cirugía Mamaria &amp; Especialidades
                       </div>
                       <ul className="space-y-1">
-                        {PROCEDURE_CATEGORIES[0].procedures.slice(7, 15).map((proc) => (
-                          <li key={proc.slug}>
-                            <Link
-                              to={proc.href}
-                              className="block py-1 px-2 -mx-2 rounded-lg text-xs text-graphite-body hover:text-navy-800 hover:bg-cream-50 transition-colors"
-                            >
-                              <div className="font-medium text-navy-800 flex items-center justify-between">
-                                <span>{proc.name}</span>
-                                {proc.badge && (
-                                  <span className="text-[10px] font-sans font-bold text-medical-primary bg-medical-soft/40 px-1.5 rounded">
-                                    {proc.badge}
-                                  </span>
-                                )}
-                              </div>
-                            </Link>
-                          </li>
-                        ))}
+                        {PROCEDURE_CATEGORIES[0].procedures
+                          .filter((proc) => proc.subcategory === 'cirugia-mamaria')
+                          .map((proc) => (
+                            <li key={proc.slug}>
+                              <Link
+                                to={proc.href}
+                                className="block py-1 px-2 -mx-2 rounded-lg text-xs text-graphite-body hover:text-navy-800 hover:bg-cream-50 transition-colors"
+                              >
+                                <div className="font-medium text-navy-800 flex items-center justify-between">
+                                  <span>{proc.name}</span>
+                                  {proc.badge && (
+                                    <span className="text-[10px] font-sans font-bold text-medical-primary bg-medical-soft/40 px-1.5 rounded">
+                                      {proc.badge}
+                                    </span>
+                                  )}
+                                </div>
+                              </Link>
+                            </li>
+                          ))}
                       </ul>
                       <Link
                         to="/procedimientos/cirugia-corporal"
                         className="inline-flex items-center gap-1 text-xs font-semibold text-medical-primary hover:text-medical-hover mt-3 pt-2"
                       >
-                        <span>Ver los 15 procedimientos corporales</span>
+                        <span>Ver los {PROCEDURE_CATEGORIES[0].count} procedimientos corporales</span>
                         <ArrowRight className="w-3 h-3" aria-hidden="true" />
                       </Link>
                     </div>
@@ -308,7 +312,7 @@ export const Header: React.FC = () => {
                       to="/procedimientos"
                       className="text-xs font-bold text-medical-primary hover:text-medical-hover inline-flex items-center gap-1"
                     >
-                      <span>Índice general de los 28 procedimientos</span>
+                      <span>Índice general de los 29 procedimientos</span>
                       <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                     </Link>
                   </div>
@@ -452,7 +456,7 @@ export const Header: React.FC = () => {
                     }
                     className="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-base font-semibold text-navy-800 hover:bg-cream-200"
                   >
-                    <span>Procedimientos (28)</span>
+                    <span>Procedimientos (29)</span>
                     <ChevronDown
                       className={`w-4 h-4 transition-transform ${mobileExpandedCat === 'procedimientos' ? 'rotate-180 text-medical-primary' : ''}`}
                     />

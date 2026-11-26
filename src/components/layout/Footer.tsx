@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   MapPin,
@@ -12,8 +12,11 @@ import {
 } from 'lucide-react';
 import { siteConfig } from '@/data/siteConfig';
 import { PROCEDURE_CATEGORIES, FOOTER_QUICK_LINKS } from '@/data/navigation';
+import CredentialsModal from '@/components/ui/CredentialsModal';
 
 export const Footer: React.FC = () => {
+  const [isCredentialsOpen, setIsCredentialsOpen] = useState(false);
+
   return (
     <footer className="bg-navy-950 text-cream-100 border-t border-navy-800 pt-16 pb-12 selection:bg-medical-soft selection:text-medical-softText">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -30,19 +33,37 @@ export const Footer: React.FC = () => {
               </span>
             </div>
             <p className="text-graphite-muted text-xs leading-relaxed">
-              Más de 29 años de experiencia quirúrgica transformando vidas en Bogotá. Protocolos
-              quirúrgicos de alta definición con tecnología láser y vaser, y enfoque de mínima
-              invasión y calidez humana.
+              Más de 16 años de experiencia como especialista en cirugía plástica en Bogotá.
+              Protocolos quirúrgicos personalizados con tecnología láser, J-Plasma (Renuvion) y
+              el respaldo de 29 años de la Clínica Colombiana de Obesidad y Metabolismo.
             </p>
             <div className="pt-2 space-y-1.5 text-xs text-cream-200">
-              <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setIsCredentialsOpen(true)}
+                className="flex items-center gap-2 text-left hover:text-medical-soft transition-colors"
+                title="Ver certificados oficiales SCCP, SACPER y FILACP"
+              >
                 <Award className="w-4 h-4 text-medical-soft flex-shrink-0" aria-hidden="true" />
                 <span>Sociedad Colombiana de Cirugía Plástica (SCCP)</span>
-              </div>
-              <div className="flex items-center gap-2">
+              </button>
+              <button
+                type="button"
+                onClick={() => setIsCredentialsOpen(true)}
+                className="flex items-center gap-2 text-left hover:text-medical-soft transition-colors"
+                title="Ver diploma de especialista SACPER"
+              >
                 <Award className="w-4 h-4 text-medical-soft flex-shrink-0" aria-hidden="true" />
                 <span>Especialista SACPER (Buenos Aires, Argentina)</span>
-              </div>
+              </button>
+              <button
+                type="button"
+                onClick={() => setIsCredentialsOpen(true)}
+                className="flex items-center gap-2 text-left text-medical-soft hover:text-white font-semibold transition-colors pt-1"
+              >
+                <span>Ver certificados y acreditaciones (SACPER / FILACP / SCCP)</span>
+                <ExternalLink className="w-3 h-3 flex-shrink-0" aria-hidden="true" />
+              </button>
             </div>
           </div>
 
@@ -254,6 +275,11 @@ export const Footer: React.FC = () => {
           </div>
         </div>
       </div>
+
+      <CredentialsModal
+        isOpen={isCredentialsOpen}
+        onClose={() => setIsCredentialsOpen(false)}
+      />
     </footer>
   );
 };

@@ -11,17 +11,20 @@ import {
   MapPin,
   Clock,
   HeartHandshake,
+  FileText,
 } from 'lucide-react';
 import SectionHeading from '@/components/ui/SectionHeading';
+import CredentialsModal from '@/components/ui/CredentialsModal';
 import { doctorProfile } from '@/data/doctor';
 import { siteConfig } from '@/data/siteConfig';
 
 export const AboutDoctorPage: React.FC = () => {
   const [showAllCongresses, setShowAllCongresses] = useState(false);
+  const [isCredentialsOpen, setIsCredentialsOpen] = useState(false);
 
   const displayedCongresses = showAllCongresses
     ? doctorProfile.congressTimeline
-    : doctorProfile.congressTimeline.slice(0, 10);
+    : doctorProfile.congressTimeline.slice(0, 8);
 
   return (
     <div className="py-10 lg:py-16 space-y-16 lg:space-y-24">
@@ -34,8 +37,8 @@ export const AboutDoctorPage: React.FC = () => {
           <div className="lg:col-span-7 space-y-6">
             <SectionHeading
               align="left"
-              kicker="Trayectoria Quirúrgica y Dirección Científica"
-              title="Dr. Andrés Gómez — Cirugía Plástica con *rigor* científico y calidez humana"
+              kicker="Trayectoria Quirúrgica y Formación Especializada"
+              title="Dr. Andrés Gómez — Cirugía Plástica con *rigor* médico y calidez humana"
               subtitle={doctorProfile.shortBio}
             />
 
@@ -48,16 +51,16 @@ export const AboutDoctorPage: React.FC = () => {
             {/* Authority Numbers Strip */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-cream-300">
               <div className="p-3 rounded-xl bg-white border border-cream-300 text-center">
-                <span className="font-serif text-3xl font-bold text-medical-primary block">+29</span>
-                <span className="text-[11px] font-semibold text-navy-800 block">Años de Ejercicio</span>
+                <span className="font-serif text-3xl font-bold text-medical-primary block">+16</span>
+                <span className="text-[11px] font-semibold text-navy-800 block">Años Especialista</span>
               </div>
               <div className="p-3 rounded-xl bg-white border border-cream-300 text-center">
-                <span className="font-serif text-3xl font-bold text-medical-primary block">+18.000</span>
+                <span className="font-serif text-3xl font-bold text-medical-primary block">29</span>
                 <span className="text-[11px] font-semibold text-navy-800 block">Procedimientos</span>
               </div>
               <div className="p-3 rounded-xl bg-white border border-cream-300 text-center">
-                <span className="font-serif text-3xl font-bold text-medical-primary block">+30</span>
-                <span className="text-[11px] font-semibold text-navy-800 block">Congresos &amp; Cursos</span>
+                <span className="font-serif text-3xl font-bold text-medical-primary block">+90%</span>
+                <span className="text-[11px] font-semibold text-navy-800 block">Satisfacción</span>
               </div>
               <div className="p-3 rounded-xl bg-white border border-cream-300 text-center">
                 <span className="font-serif text-3xl font-bold text-medical-primary block">100%</span>
@@ -70,29 +73,46 @@ export const AboutDoctorPage: React.FC = () => {
                 <Calendar className="w-4 h-4" />
                 <span>Agendar Valoración con el Dr. Gómez</span>
               </Link>
+              <button
+                type="button"
+                onClick={() => setIsCredentialsOpen(true)}
+                className="btn-secondary py-3 px-5 text-sm inline-flex items-center gap-2"
+              >
+                <FileText className="w-4 h-4 text-medical-primary" />
+                <span>Ver Certificados Oficiales</span>
+              </button>
             </div>
           </div>
 
           {/* Right Column: Doctor Portrait & Official Badge */}
           <div className="lg:col-span-5 flex justify-center">
             <div className="relative w-full max-w-md">
-              <div className="rounded-3xl overflow-hidden shadow-elevated border border-cream-300 bg-white">
+              <div className="rounded-3xl overflow-hidden shadow-elevated border border-cream-300 bg-gradient-to-b from-cream-50 via-white to-cream-200/40 pt-6 px-4 flex justify-center">
                 <img
-                  src="/images/dr-andres-gomez-ccoym-1024x682.webp"
-                  alt="Dr. Andrés Gómez, Cirujano Plástico Corpas y SACPER"
-                  className="w-full aspect-[4/3.6] object-cover object-[45%_top]"
+                  src="/images/dr-gomez-hero-scrubs.png"
+                  alt="Dr. Andrés Gómez, Especialista en Cirugía Plástica Corpas y SACPER"
+                  className="w-full aspect-[4/3.8] object-contain object-bottom"
                 />
               </div>
 
-              <div className="mt-4 p-4 rounded-2xl bg-white border border-cream-300 shadow-sm space-y-2">
-                <div className="flex items-center gap-2 text-xs font-bold text-navy-800">
-                  <ShieldCheck className="w-4 h-4 text-medical-primary" />
-                  <span>Acreditaciones Científicas Oficiales</span>
+              <div className="mt-4 p-4 rounded-2xl bg-white border border-cream-300 shadow-sm space-y-2.5">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2 text-xs font-bold text-navy-800">
+                    <ShieldCheck className="w-4 h-4 text-medical-primary" />
+                    <span>Acreditaciones Oficiales</span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setIsCredentialsOpen(true)}
+                    className="text-[11px] font-bold text-medical-primary hover:underline"
+                  >
+                    Ver documentos →
+                  </button>
                 </div>
                 <ul className="text-xs text-graphite-muted space-y-1">
                   <li>• Miembro de Número — Sociedad Colombiana de Cirugía Plástica (SCCP)</li>
                   <li>• Especialista SACPER — Buenos Aires, Argentina</li>
-                  <li>• Director Científico de Cirugía Plástica — CCOM</li>
+                  <li>• Miembro FILACP — Federación Ibero Latinoamericana</li>
                 </ul>
               </div>
             </div>
@@ -107,8 +127,8 @@ export const AboutDoctorPage: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             kicker="Formación Académica"
-            title="Títulos universitarios y *membresías* científicas de primer nivel"
-            subtitle="Una formación continua de más de tres décadas respaldada por las principales academias de cirugía plástica de Iberoamérica."
+            title="Títulos universitarios y *membresías* científicas acreditadas"
+            subtitle="Formación médica y quirúrgica respaldada por instituciones académicas y sociedades científicas de Colombia e Iberoamérica."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
@@ -118,8 +138,8 @@ export const AboutDoctorPage: React.FC = () => {
                 <GraduationCap className="w-6 h-6" />
               </div>
               <div className="space-y-1 text-sm">
-                <span className="text-xs font-bold text-medical-primary uppercase tracking-wider block">Pregrado Médico</span>
-                <h3 className="font-serif text-xl font-bold text-navy-800">Médico Cirujano General</h3>
+                <span className="text-xs font-bold text-medical-primary uppercase tracking-wider block">Pregrado Médico • 1999</span>
+                <h3 className="font-serif text-xl font-bold text-navy-800">Médico y Cirujano General</h3>
                 <p className="text-graphite-body font-medium">Escuela de Medicina Juan N. Corpas</p>
                 <p className="text-xs text-graphite-muted">Bogotá D.C., Colombia • Formación médico-quirúrgica integral con enfoque humanístico y rigor bioético.</p>
               </div>
@@ -131,10 +151,10 @@ export const AboutDoctorPage: React.FC = () => {
                 <Award className="w-6 h-6" />
               </div>
               <div className="space-y-1 text-sm">
-                <span className="text-xs font-bold text-medical-primary uppercase tracking-wider block">Especialidad Quirúrgica</span>
-                <h3 className="font-serif text-xl font-bold text-navy-800">Especialista en Cirugía Plástica, Estética y Reconstructiva</h3>
-                <p className="text-graphite-body font-medium">Universidad / SACPER (Sociedad Argentina de Cirugía Plástica)</p>
-                <p className="text-xs text-graphite-muted">Buenos Aires, Argentina • Residencia intensiva en microcirugía reconstructiva, cirugía craniomaxilofacial y remodelado corporal.</p>
+                <span className="text-xs font-bold text-medical-primary uppercase tracking-wider block">Especialidad Quirúrgica • 2011</span>
+                <h3 className="font-serif text-xl font-bold text-navy-800">Especialista en Cirugía Plástica y Reparadora</h3>
+                <p className="text-graphite-body font-medium">SACPER — Asociación Médica Argentina</p>
+                <p className="text-xs text-graphite-muted">Buenos Aires, Argentina • Especialización intensiva en cirugía reconstructiva, contorno corporal y armonización facial.</p>
               </div>
             </div>
           </div>
@@ -200,33 +220,46 @@ export const AboutDoctorPage: React.FC = () => {
       </section>
 
       {/* =========================================================================
-          TIMELINE OF +30 CONGRESSES & SCIENTIFIC UPDATES
+          TIMELINE OF CONGRESSES & SCIENTIFIC UPDATES
           ========================================================================= */}
       <section className="bg-cream-50 py-16 border-y border-cream-300/80">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             kicker="Actualización Continua"
-            title="Más de 30 congresos y simposios *internacionales* en cirugía plástica"
-            subtitle="Participación activa en los foros científicos más exigentes del mundo en contorno corporal, ultrasonido, láser y rejuvenecimiento facial."
+            title="Congresos, simposios y *entrenamientos* internacionales"
+            subtitle="Participación activa en congresos nacionales e internacionales de cirugía plástica, contorno corporal, trasplante capilar y cirugía íntima."
           />
 
           <div className="mt-12 space-y-4">
             {displayedCongresses.map((item, idx) => (
               <div
                 key={idx}
-                className="flex items-start gap-4 p-4 rounded-xl bg-white border border-cream-300/80 shadow-sm"
+                className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-xl bg-white border border-cream-300/80 shadow-sm"
               >
-                <span className="font-serif text-lg font-bold text-medical-primary flex-shrink-0 w-16 text-right">
-                  {item.year}
-                </span>
-                <div className="border-l border-cream-300 pl-4 space-y-0.5">
-                  <h4 className="font-semibold text-xs text-navy-800">
-                    {item.title}
-                  </h4>
-                  <span className="text-[11px] text-graphite-muted block">
-                    {item.location}
+                <div className="flex items-start gap-4">
+                  <span className="font-serif text-lg font-bold text-medical-primary flex-shrink-0 w-16 text-right">
+                    {item.year}
                   </span>
+                  <div className="border-l border-cream-300 pl-4 space-y-0.5">
+                    <h4 className="font-semibold text-xs text-navy-800">
+                      {item.title}
+                    </h4>
+                    <span className="text-[11px] text-graphite-muted block">
+                      {item.location}
+                    </span>
+                  </div>
                 </div>
+                {item.certificateUrl && (
+                  <a
+                    href={item.certificateUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-[11px] font-bold text-medical-primary hover:text-medical-hover bg-medical-soft/40 px-3 py-1.5 rounded-full flex-shrink-0 self-end sm:self-center"
+                  >
+                    <FileText className="w-3 h-3" />
+                    <span>Certificado</span>
+                  </a>
+                )}
               </div>
             ))}
           </div>
@@ -237,7 +270,7 @@ export const AboutDoctorPage: React.FC = () => {
               onClick={() => setShowAllCongresses(!showAllCongresses)}
               className="btn-secondary py-2.5 px-6 text-xs inline-flex items-center gap-2"
             >
-              <span>{showAllCongresses ? 'Mostrar menos eventos' : `Ver los +30 congresos y certificaciones completas`}</span>
+              <span>{showAllCongresses ? 'Mostrar menos eventos' : 'Ver historial completo de congresos y entrenamientos'}</span>
               <ChevronDown className={`w-3.5 h-3.5 transition-transform ${showAllCongresses ? 'rotate-180' : ''}`} />
             </button>
           </div>
@@ -267,12 +300,12 @@ export const AboutDoctorPage: React.FC = () => {
               align="left"
               kicker="Infraestructura Hospitalaria"
               title="Respaldo institucional de la Clínica Colombiana de *Obesidad* y Metabolismo"
-              subtitle="Toda intervención se lleva a cabo en quirófanos certificados bajo estrictas normas de bioseguridad, esterilización y cuidados postanestésicos."
+              subtitle="Con 29 años de trayectoria institucional, toda intervención se lleva a cabo en quirófanos certificados bajo estrictas normas de bioseguridad y esterilización."
             />
 
             <div className="space-y-3 text-xs text-graphite-body leading-relaxed">
               <p>
-                Como Director Científico de Cirugía Plástica en la{' '}
+                En articulación con la{' '}
                 <a
                   href={siteConfig.contact.address.mapsUrl}
                   target="_blank"
@@ -282,7 +315,7 @@ export const AboutDoctorPage: React.FC = () => {
                 >
                   Clínica Colombiana de Obesidad y Metabolismo (CCOM)
                 </a>
-                , el Dr. Andrés Gómez garantiza a cada paciente una infraestructura de salud de nivel hospitalario, evitando cualquier procedimiento en consultorios no autorizados.
+                , el Dr. Andrés Gómez vela por una infraestructura de salud de nivel hospitalario para cada paciente, evitando cualquier procedimiento en consultorios no autorizados.
               </p>
               <p>
                 Cada cirugía cuenta con la presencia permanente de un médico especialista en Anestesiología y Reanimación, sala de recuperación monitorizada y tecnología médica de marcas líderes mundiales.
@@ -315,7 +348,7 @@ export const AboutDoctorPage: React.FC = () => {
       </section>
 
       {/* =========================================================================
-          SURGICAL NURSING TEAM: DORA CALDERÓN VEGA
+          SURGICAL NURSING TEAM: CONTINUOUS 1-ON-1 CARE
           ========================================================================= */}
       <section className="bg-cream-50 py-16 border-y border-cream-300/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -324,16 +357,16 @@ export const AboutDoctorPage: React.FC = () => {
               <SectionHeading
                 align="left"
                 kicker="Acompañamiento Postquirúrgico 1 a 1"
-                title="Enfermería especializada para una recuperación *segura* y sin dolor"
-                subtitle="El cuidado postoperatorio es determinante para el resultado estético final. Nuestro equipo te acompaña en cada etapa."
+                title="Enfermería especializada para una recuperación *segura* y confortable"
+                subtitle="El cuidado postoperatorio es determinante para la evolución clínica. Nuestro equipo de enfermería te acompaña en cada etapa."
               />
 
               <div className="space-y-3 text-xs text-graphite-body leading-relaxed">
                 <p>
-                  Liderada por la <strong>Jefa de Enfermería Dora Calderón Vega</strong>, nuestra unidad de postoperatorio aplica protocolos individualizados que incluyen drenajes linfáticos indoloros asistidos por radiofrecuencia Tensamax, ajuste ergonómico de fajas postquirúrgicas y control estricto de cicatrización.
+                  Desde la salida de quirófano hasta los controles ambulatorios, el seguimiento es brindado por nuestro equipo de profesionales y auxiliares de enfermería, quienes aplican protocolos individualizados con drenajes linfáticos asistidos por radiofrecuencia Tensamax, ajuste ergonómico de fajas y control de cicatrización.
                 </p>
                 <p>
-                  Nuestros pacientes disponen de una línea directa de guardia postquirúrgica activa 24 horas al día, 7 días a la semana, para resolver cualquier duda y garantizar total tranquilidad durante el proceso de recuperación.
+                  Nuestros pacientes disponen de una línea directa de guardia postquirúrgica activa 24 horas al día, 7 días a la semana, para resolver cualquier inquietud y brindar tranquilidad durante todo su proceso de recuperación.
                 </p>
               </div>
 
@@ -350,18 +383,20 @@ export const AboutDoctorPage: React.FC = () => {
               </div>
             </div>
 
-            <div className="lg:col-span-5 flex justify-center">
-              <div className="w-full max-w-sm rounded-3xl overflow-hidden border border-cream-300 shadow-elevated bg-white">
-                <img
-                  src="/images/dora-calderon.png"
-                  alt="Dora Calderón Vega, Enfermera Jefe de Recuperación y Postoperatorio"
-                  className="w-full h-auto object-cover"
-                  loading="lazy"
-                />
-                <div className="p-4 text-center">
-                  <span className="font-serif text-base font-bold text-navy-800 block">Dora Calderón Vega</span>
-                  <span className="text-xs text-medical-primary font-semibold block">Jefa de Enfermería &amp; Recuperación Postoperatoria</span>
-                </div>
+            <div className="lg:col-span-5 grid grid-cols-1 gap-4">
+              <div className="p-5 rounded-2xl bg-white border border-cream-300 shadow-sm space-y-1.5">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-medical-primary">Etapa 1 • Quirófano y Recuperación Inmediata</span>
+                <h4 className="font-serif text-lg font-bold text-navy-800">Monitorización Postanestésica</h4>
+                <p className="text-xs text-graphite-body leading-relaxed">
+                  Vigilancia continua por personal de enfermería entrenado durante las primeras horas posteriores al procedimiento.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-white border border-cream-300 shadow-sm space-y-1.5">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-medical-primary">Etapa 2 • Postoperatorio Ambulatorio</span>
+                <h4 className="font-serif text-lg font-bold text-navy-800">Drenajes, Tensamax y Control Clínico</h4>
+                <p className="text-xs text-graphite-body leading-relaxed">
+                  Sesiones asistidas por profesionales y auxiliares de enfermería enfocadas en desinflamación confortable y prevención de fibrosis.
+                </p>
               </div>
             </div>
           </div>
@@ -375,7 +410,7 @@ export const AboutDoctorPage: React.FC = () => {
         <SectionHeading
           kicker="Comienza Hoy"
           title="Agenda tu cita de valoración con el *Dr. Gómez*"
-          subtitle="Consulta presencial en el Consultorio 805 de Torre Zentai en Bogotá o teleconsulta virtual guiada si resides fuera de la ciudad."
+          subtitle="Consulta de valoración presencial en el Consultorio 805 de Torre Zentai en Bogotá o teleconsulta virtual guiada si resides fuera de la ciudad."
         />
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
@@ -389,6 +424,11 @@ export const AboutDoctorPage: React.FC = () => {
           </Link>
         </div>
       </section>
+
+      <CredentialsModal
+        isOpen={isCredentialsOpen}
+        onClose={() => setIsCredentialsOpen(false)}
+      />
     </div>
   );
 };
