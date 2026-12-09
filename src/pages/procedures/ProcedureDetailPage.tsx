@@ -128,8 +128,15 @@ export const ProcedureDetailPage: React.FC<ProcedureDetailPageProps> = ({
           {/* Subtle decorative background glow */}
           <div className="absolute top-0 right-0 w-80 h-80 bg-medical-soft/40 rounded-full blur-3xl pointer-events-none" />
 
-          <div className="relative z-10 max-w-4xl">
-            {/* Badges Row */}
+          <div
+            className={`relative z-10 ${
+              procedure.featuredImage
+                ? 'grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center'
+                : 'max-w-4xl'
+            }`}
+          >
+            <div className={procedure.featuredImage ? 'lg:col-span-7' : ''}>
+              {/* Badges Row */}
             <div className="flex flex-wrap items-center gap-2.5 mb-4">
               <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-cream-50 text-navy-800 border border-cream-300">
                 {getSubcategoryLabel()}
@@ -183,6 +190,19 @@ export const ProcedureDetailPage: React.FC<ProcedureDetailPageProps> = ({
                 <span>Consulta Rápida por WhatsApp</span>
               </a>
             </div>
+            </div>
+
+            {procedure.featuredImage && (
+              <div className="lg:col-span-5">
+                <div className="rounded-2xl overflow-hidden border border-cream-300 shadow-elevated aspect-[4/3] bg-cream-100">
+                  <img
+                    src={procedure.featuredImage}
+                    alt={procedure.name}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </header>

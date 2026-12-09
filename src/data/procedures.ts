@@ -24,6 +24,7 @@ export const procedures: Procedure[] = [
   {
     id: 'lipoescultura-laser',
     slug: 'lipoescultura-laser',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/10/lipolisis-laser.webp',
     aliases: ['lipolisis-laser', 'lipo-laser'],
     name: 'Lipoescultura Láser / Lipólisis 3D',
     subtitle: 'Definición corporal tridimensional de alta precisión y máxima retracción cutánea',
@@ -108,6 +109,7 @@ export const procedures: Procedure[] = [
   {
     id: 'lipo-vaser',
     slug: 'lipo-vaser',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/vaser-1.webp',
     aliases: ['lipolisis-vaser', 'vaser-hd'],
     name: 'Lipólisis Vaser / VASER Lipo HD',
     subtitle: 'Ultrasonido selectivo para definición atlética y marcación muscular de alta fidelidad',
@@ -188,6 +190,7 @@ export const procedures: Procedure[] = [
   {
     id: 'abdominoplastia',
     slug: 'abdominoplastia',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/10/abdominoplastia.webp',
     aliases: ['lipectomia-abdominal', 'dermolipectomia'],
     name: 'Abdominoplastia / Lipectomía',
     subtitle: 'Reconstrucción de la pared abdominal y resección de piel redundante posparto o pospérdida ponderal',
@@ -241,6 +244,7 @@ export const procedures: Procedure[] = [
   {
     id: 'levantamiento-de-gluteos',
     slug: 'levantamiento-de-gluteos',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/levantamiento-de-gluteos.webp',
     aliases: ['pexia-glutea-laser', 'lifting-gluteo'],
     name: 'Levantamiento de Glúteos / Pexia Glútea',
     subtitle: 'Elevación y reafirmación del tejido glúteo con soporte anatómico y tecnología láser',
@@ -294,6 +298,7 @@ export const procedures: Procedure[] = [
   {
     id: 'marcacion-abdominal-hd',
     slug: 'marcacion-abdominal-hd',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/10/marcacion-abdominal.webp',
     aliases: ['marcacion-abdominal', 'lipo-hd-abdomen'],
     name: 'Marcación Abdominal HD',
     subtitle: 'Esculpido anatómico de los relieves musculares rectos y oblicuos',
@@ -347,6 +352,7 @@ export const procedures: Procedure[] = [
   {
     id: 'transferencia-glutea-bbl',
     slug: 'transferencia-glutea-bbl',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/lipoinyeccion-glutea.webp',
     aliases: ['lipoinyeccion-glutea', 'bbl-colombia'],
     name: 'Transferencia Glútea / BBL',
     subtitle: 'Aumento y proyección glútea con tejido adiposo autólogo purificado',
@@ -400,6 +406,7 @@ export const procedures: Procedure[] = [
   {
     id: 'gluteoplastia',
     slug: 'gluteoplastia',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/gluteo-plastia.webp',
     aliases: ['gluteoplastia-con-implantes', 'implantes-gluteos'],
     name: 'Gluteoplastia con Implantes',
     subtitle: 'Aumento de volumen y proyección glútea mediante prótesis de gel cohesivo de silicona',
@@ -559,6 +566,7 @@ export const procedures: Procedure[] = [
   {
     id: 'extraccion-de-biopolimeros',
     slug: 'extraccion-de-biopolimeros',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/extraccion-de-biopolimeros.webp',
     aliases: ['retiro-de-biopolimeros', 'biopolimeros'],
     name: 'Retiro de Biopolímeros',
     subtitle: 'Cirugía reconstructiva especializada para remoción segura de sustancias alogénicas',
@@ -612,6 +620,7 @@ export const procedures: Procedure[] = [
   {
     id: 'renuvion-j-plasma',
     slug: 'renuvion-j-plasma',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/10/RENUVION-JPLASMA-2.webp',
     aliases: ['j-plasma', 'jplasma'],
     name: 'J-Plasma (Renuvion)',
     subtitle: 'Energía de helio plasma subdérmico para retracción cutánea avanzada sin cicatrices extensas',
@@ -665,6 +674,7 @@ export const procedures: Procedure[] = [
   {
     id: 'microaire',
     slug: 'microaire',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2025/03/micro-aire.webp',
     aliases: ['liposuccion-microaire'],
     name: 'Microaire (Liposucción Asistida)',
     subtitle: 'Cánula vibratoria de alta frecuencia para extracción grasa atraumática y precisa',
@@ -718,6 +728,7 @@ export const procedures: Procedure[] = [
   {
     id: 'retraction',
     slug: 'retraction',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/retraction-lipo-1.webp',
     aliases: ['retraccion-tisular-retraction'],
     name: 'Retraction (Retracción Tisular)',
     subtitle: 'Plataforma subdérmica enfocada en firmeza cutánea y prevención de flacidez post-lipólisis',
@@ -773,6 +784,7 @@ export const procedures: Procedure[] = [
   {
     id: 'aumento-de-senos',
     slug: 'aumento-de-senos',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/10/mamoplastia-de-aumento.webp',
     aliases: ['mamoplastia-de-aumento', 'protesis-mamarias'],
     name: 'Mamoplastia de Aumento',
     subtitle: 'Proyección y armonización del busto mediante implantes de última generación',
@@ -826,6 +838,7 @@ export const procedures: Procedure[] = [
   {
     id: 'reduccion-y-levantamiento-de-senos',
     slug: 'reduccion-y-levantamiento-de-senos',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/reduccion-mamaria.webp',
     aliases: ['reduccion-de-senos', 'reduccion-mamaria', 'mamoplastia-reductora', 'levantamiento-de-senos', 'pexia-mamaria', 'mastopexia'],
     name: 'Reducción y/o Levantamiento de Senos',
     subtitle: 'Reubicación, firmeza y/o reducción de volumen mamario con armonía anatómica',
@@ -879,6 +892,7 @@ export const procedures: Procedure[] = [
   {
     id: 'explantacion-mamaria',
     slug: 'explantacion-mamaria',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/Explantacion-Mamariajpg.webp',
     aliases: ['retiro-de-implantes', 'capsulectomia-en-bloque'],
     name: 'Explantación Mamaria en Bloque',
     subtitle: 'Retiro definitivo de prótesis con capsulectomía total y reconstrucción tisular',
@@ -932,6 +946,7 @@ export const procedures: Procedure[] = [
   {
     id: 'ginecomastia',
     slug: 'ginecomastia',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/ginecomastia.webp',
     aliases: ['reduccion-pectoral-masculina', 'ginecomastia-laser'],
     name: 'Ginecomastia Pectoral',
     subtitle: 'Aplanamiento y masculinización del tórax en varones con aumento del tejido mamario',
@@ -989,6 +1004,7 @@ export const procedures: Procedure[] = [
   {
     id: 'rinoplastia-ultrasonica',
     slug: 'rinoplastia-ultrasonica',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/rinoplastia.webp',
     aliases: ['rinoplastia', 'cirugia-de-nariz'],
     name: 'Rinoplastia Ultrasónica',
     subtitle: 'Precisión milimétrica ósea con piezoeléctrico para moldear el dorso y la punta nasal sin traumatismos',
@@ -1042,6 +1058,7 @@ export const procedures: Procedure[] = [
   {
     id: 'blefaroplastia',
     slug: 'blefaroplastia',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/blefaroplastia.webp',
     aliases: ['cirugia-de-parpados', 'blefaroplastia-laser'],
     name: 'Blefaroplastia / Párpados',
     subtitle: 'Rejuvenecimiento de la mirada retirando bolsas grasas y exceso de piel palpebral',
@@ -1094,6 +1111,7 @@ export const procedures: Procedure[] = [
   {
     id: 'bichectomia',
     slug: 'bichectomia',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/bichectomia.webp',
     aliases: ['extraccion-bolsas-bichat', 'afinamiento-facial'],
     name: 'Bichectomía / Bolsas de Bichat',
     subtitle: 'Afinamiento de las mejillas para destacar los pómulos y la línea mandibular',
@@ -1146,6 +1164,7 @@ export const procedures: Procedure[] = [
   {
     id: 'lifting-facial',
     slug: 'lifting-facial',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/lifting-facial.webp',
     aliases: ['ritidoplastia', 'estiramiento-facial'],
     name: 'Lifting Facial / Ritidoplastia',
     subtitle: 'Reposicionamiento del plano SMAS profundo para devolver la juventud y tensión facial natural',
@@ -1302,6 +1321,7 @@ export const procedures: Procedure[] = [
   {
     id: 'otoplastia',
     slug: 'otoplastia',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/otoplastia.webp',
     aliases: ['cirugia-de-orejas', 'correccion-orejas-en-asa'],
     name: 'Otoplastia / Orejas en Asa',
     subtitle: 'Corrección de la separación y remodelación del cartílago auricular',
@@ -1359,6 +1379,7 @@ export const procedures: Procedure[] = [
   {
     id: 'rejuvenecimiento-vaginal-laser',
     slug: 'rejuvenecimiento-vaginal-laser',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/rejuvenecimiento-vaginal.webp',
     aliases: ['rejuvenecimiento-vaginal', 'laser-vaginal', 'tensado-laser', 'vaginoplastia', 'tensado-vaginal'],
     name: 'Rejuvenecimiento Vaginal',
     subtitle: 'Vaginoplastia funcional y tensado láser del canal vaginal y suelo pélvico',
@@ -1411,6 +1432,7 @@ export const procedures: Procedure[] = [
   {
     id: 'faloplastia',
     slug: 'faloplastia',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/faloplastia.webp',
     aliases: ['elongacion-peneana'],
     name: 'Faloplastia',
     subtitle: 'Elongación anatómica mediante liberación calibrada del ligamento suspensorio',
@@ -1463,6 +1485,7 @@ export const procedures: Procedure[] = [
   {
     id: 'frenuloplastia',
     slug: 'frenuloplastia',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/alt-urologo-frenuloplastia-circuncision.webp',
     aliases: ['frenuloplastia-laser'],
     name: 'Frenuloplastia',
     subtitle: 'Corrección quirúrgica del frenillo peneano corto o restrictivo con tecnología láser',
@@ -1515,6 +1538,7 @@ export const procedures: Procedure[] = [
   {
     id: 'escrotoplastia',
     slug: 'escrotoplastia',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/escrotoplastia-1.webp',
     aliases: ['lifting-escrotal'],
     name: 'Escrotoplastia',
     subtitle: 'Resección y elevación del tejido escrotal redundante o colgante',
@@ -1567,6 +1591,7 @@ export const procedures: Procedure[] = [
   {
     id: 'monsplastia-reduccion-monte-de-venus',
     slug: 'monsplastia-reduccion-monte-de-venus',
+    featuredImage: 'https://clinicacolombianaobesidad.com/wp-content/uploads/2024/11/genitales-hombre_lipolaser-pubico-masculino_clinica-sanza.webp',
     aliases: ['lipoplastia-pubica', 'monsplastia'],
     name: 'Lipoplastia Púbica / Monte de Venus',
     subtitle: 'Reducción del abultamiento graso y flacidez en el pubis para mayor comodidad',

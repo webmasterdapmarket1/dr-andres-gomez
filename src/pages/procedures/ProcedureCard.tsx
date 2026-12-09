@@ -32,12 +32,29 @@ export const ProcedureCard: React.FC<ProcedureCardProps> = ({
 
   return (
     <article
-      className={`group relative flex flex-col justify-between bg-white rounded-card p-6 sm:p-7 border border-cream-300 shadow-card hover:shadow-card-hover hover:border-medical-primary/40 transition-all duration-300 transform hover:-translate-y-1 ${
+      className={`group relative flex flex-col bg-white rounded-card border border-cream-300 shadow-card hover:shadow-card-hover hover:border-medical-primary/40 transition-all duration-300 transform hover:-translate-y-1 overflow-hidden ${
         featured ? 'ring-1 ring-medical-primary/50' : ''
       } ${className}`}
     >
-      <div>
-        {/* Top Badges Row */}
+      {procedure.featuredImage && (
+        <Link
+          to={`/procedimientos/${procedure.category}/${procedure.slug}`}
+          className="block aspect-[16/10] w-full overflow-hidden bg-cream-100 border-b border-cream-200/80"
+          tabIndex={-1}
+          aria-hidden="true"
+        >
+          <img
+            src={procedure.featuredImage}
+            alt={procedure.name}
+            loading="lazy"
+            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+        </Link>
+      )}
+
+      <div className="p-6 sm:p-7 flex flex-col justify-between flex-1">
+        <div>
+          {/* Top Badges Row */}
         <div className="flex items-center justify-between gap-2 mb-3.5">
           <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-cream-50 text-navy-800 border border-cream-300">
             {getSubcategoryLabel()}
@@ -104,6 +121,7 @@ export const ProcedureCard: React.FC<ProcedureCardProps> = ({
             <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1.5" />
           </Link>
         </div>
+      </div>
       </div>
     </article>
   );

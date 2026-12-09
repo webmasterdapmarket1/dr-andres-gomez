@@ -81,4 +81,5 @@ export interface Procedure {
   iconLucide?: string;
   iconHealthIcon?: string;
   hasBeforeAfterGallery?: boolean;
+  featuredImage?: string;
 }
