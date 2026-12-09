@@ -290,14 +290,32 @@ export const AboutDoctorPage: React.FC = () => {
           ========================================================================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          {/* Operating Room Image */}
+          {/* Operating Room / Clinic Infrastructure Video (Desktop & Mobile) */}
           <div className="lg:col-span-6">
-            <div className="rounded-3xl overflow-hidden border border-cream-300 shadow-elevated">
-              <img
-                src="/images/quirofano-acreditado.png"
-                alt="Quirófano plenamente acreditado por la Secretaría de Salud"
-                className="w-full h-auto object-cover"
-                loading="lazy"
+            <div className="rounded-3xl overflow-hidden border border-cream-300 shadow-elevated bg-navy-900">
+              <video
+                src="https://clinicacolombianaobesidad.com/wp-content/uploads/2025/01/Espacios-Clinica-Horizontal-17-01-2025.mp4"
+                poster="/images/quirofano-acreditado.png"
+                aria-label="Video de la infraestructura hospitalaria y espacios de la Clínica Colombiana de Obesidad y Metabolismo"
+                className="hidden md:block w-full h-auto object-cover"
+                autoPlay
+                muted
+                loop
+                playsInline
+                controls
+                preload="metadata"
+              />
+              <video
+                src="https://clinicacolombianaobesidad.com/wp-content/uploads/2024/12/Espacios-clinica-de-la-obesidad_vertical.mp4"
+                poster="/images/quirofano-acreditado.png"
+                aria-label="Video de la infraestructura hospitalaria y espacios de la Clínica Colombiana de Obesidad y Metabolismo"
+                className="block md:hidden w-full h-auto object-cover"
+                autoPlay
+                muted
+                loop
+                playsInline
+                controls
+                preload="metadata"
               />
             </div>
           </div>
