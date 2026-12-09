@@ -297,7 +297,7 @@ export const ContactPage: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
           <div className="rounded-3xl overflow-hidden border border-cream-300 shadow-sm">
             <img
-              src="/images/recepcion-torre-zentai.png"
+              src="/images/recepcion-torre-zentai.webp"
               alt="Recepción y sala de espera Torre Zentai"
               className="w-full h-64 object-cover"
               loading="lazy"
@@ -310,7 +310,7 @@ export const ContactPage: React.FC = () => {
 
           <div className="rounded-3xl overflow-hidden border border-cream-300 shadow-sm">
             <img
-              src="/images/consulta-examen.png"
+              src="/images/consulta-examen.webp"
               alt="Consultorio médico de valoración presencial"
               className="w-full h-64 object-cover"
               loading="lazy"
