@@ -87,15 +87,6 @@ export const Header: React.FC = () => {
           {/* Desktop Navigation Links */}
           <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2" aria-label="Navegación principal">
             <Link
-              to="/"
-              className={`px-3 py-2 rounded-full text-sm font-medium transition-colors ${
-                location.pathname === '/' ? 'text-medical-primary font-semibold' : 'text-navy-800 hover:text-medical-primary'
-              }`}
-            >
-              Inicio
-            </Link>
-
-            <Link
               to="/sobre-el-dr-gomez"
               className={`px-3 py-2 rounded-full text-sm font-medium transition-colors ${
                 location.pathname === '/sobre-el-dr-gomez' ? 'text-medical-primary font-semibold' : 'text-navy-800 hover:text-medical-primary'
@@ -434,12 +425,6 @@ export const Header: React.FC = () => {
           <div className="w-full max-w-sm ml-auto bg-cream-100 h-[calc(100vh-5rem)] overflow-y-auto shadow-2xl p-6 flex flex-col justify-between border-l border-cream-300">
             <div className="space-y-4">
               <nav className="space-y-1">
-                <Link
-                  to="/"
-                  className="block px-3 py-2.5 rounded-xl text-base font-semibold text-navy-800 hover:bg-cream-200"
-                >
-                  Inicio
-                </Link>
                 <Link
                   to="/sobre-el-dr-gomez"
                   className="block px-3 py-2.5 rounded-xl text-base font-semibold text-navy-800 hover:bg-cream-200"

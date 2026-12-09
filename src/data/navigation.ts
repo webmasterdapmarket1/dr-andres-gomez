@@ -258,7 +258,6 @@ export const PROCEDURE_CATEGORIES: ProcedureCategoryNav[] = [
 ];
 
 export const MAIN_NAV_ITEMS: NavItem[] = [
-  { label: 'Inicio', href: '/' },
   { label: 'Sobre el Dr. Gómez', href: '/sobre-el-dr-gomez' },
   { label: 'Resultados', href: '/resultados' },
   { label: 'Blog', href: '/recursos/blog' },
