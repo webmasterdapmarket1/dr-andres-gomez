@@ -13,7 +13,7 @@ export const IntimateNoticeCard: React.FC<IntimateNoticeCardProps> = ({
   className = '',
 }) => {
   const whatsappUrl = `https://wa.me/573123255900?text=${encodeURIComponent(
-    'Hola Dr. Andrés Gómez, solicito información confidencial sobre valoración médica para cirugía íntima en Torre Zentai.'
+    'Hola Dr. Andrés Gómez, solicito información confidencial sobre valoración médica para cirugía íntima.'
   )}`;
 
   const isCompact = variant === 'compact';
@@ -62,7 +62,7 @@ export const IntimateNoticeCard: React.FC<IntimateNoticeCardProps> = ({
               <Lock className="w-4 h-4 text-medical-primary shrink-0 mt-0.5" />
               <div className="text-xs">
                 <strong className="block text-navy-800 font-semibold mb-0.5">Consulta Privada 1 a 1</strong>
-                <span className="text-graphite-muted">Valoración médica en consultorio exclusivo en Torre Zentai o teleconsulta cifrada.</span>
+                <span className="text-graphite-muted">Valoración médica en consultorio privado en Bogotá o teleconsulta cifrada.</span>
               </div>
             </div>
 
@@ -100,7 +100,7 @@ export const IntimateNoticeCard: React.FC<IntimateNoticeCardProps> = ({
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-button text-xs sm:text-sm font-semibold bg-navy-800 text-white hover:bg-navy-700 transition-colors shadow-sm"
             >
               <Calendar className="w-4 h-4" />
-              <span>Agendar Cita Privada en Torre Zentai</span>
+              <span>Agendar Cita Privada</span>
             </Link>
           </div>
         </div>

@@ -97,7 +97,7 @@ export const ProcedureCategoryPage: React.FC<ProcedureCategoryPageProps> = ({
   ).length;
 
   const whatsappUrl = `https://wa.me/573123255900?text=${encodeURIComponent(
-    `Hola Dr. Andrés Gómez, deseo agendar una consulta de valoración presencial para procedimientos de ${config.categoryLabel} en Torre Zentai.`
+    `Hola Dr. Andrés Gómez, deseo agendar una consulta de valoración presencial para procedimientos de ${config.categoryLabel} en Bogotá.`
   )}`;
 
   return (
@@ -257,13 +257,13 @@ export const ProcedureCategoryPage: React.FC<ProcedureCategoryPageProps> = ({
         <section className="bg-navy-900 rounded-card p-8 sm:p-12 text-cream-100 shadow-elevated relative overflow-hidden">
           <div className="max-w-3xl relative z-10">
             <span className="text-xs font-bold uppercase tracking-kicker text-medical-soft mb-2 inline-block font-sans">
-              ATENCIÓN PERSONALIZADA EN TORRE ZENTAI
+              ATENCIÓN MÉDICA PERSONALIZADA
             </span>
             <h2 className="font-serif text-2xl sm:text-4xl font-semibold text-white mb-4 leading-tight">
               ¿Deseas saber si eres candidato para un procedimiento de <em className="italic text-medical-soft">{config.categoryLabel}</em>?
             </h2>
             <p className="text-sm sm:text-base text-cream-200/90 leading-relaxed mb-8">
-              Agenda tu consulta de valoración presencial en Torre Zentai, Bogotá, o solicita una teleconsulta guiada si resides fuera de la ciudad.
+              Agenda tu consulta de valoración presencial en Bogotá, o solicita una teleconsulta guiada si resides fuera de la ciudad.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

@@ -271,7 +271,7 @@ export const Header: React.FC = () => {
 
                       <div className="mb-3 px-2 py-1.5 rounded-lg bg-navy-900 text-cream-100 flex items-center gap-2 text-[11px]">
                         <ShieldCheck className="w-4 h-4 text-medical-soft flex-shrink-0" aria-hidden="true" />
-                        <span>Protocolo confidencial y valoración privada en Torre Zentai.</span>
+                        <span>Protocolo confidencial y valoración privada.</span>
                       </div>
 
                       <ul className="space-y-1.5">
@@ -525,7 +525,7 @@ export const Header: React.FC = () => {
                   to="/contacto"
                   className="block px-3 py-2.5 rounded-xl text-base font-semibold text-navy-800 hover:bg-cream-200"
                 >
-                  Contacto &amp; Sede Zentai
+                  Contacto &amp; Ubicación
                 </Link>
               </nav>
             </div>

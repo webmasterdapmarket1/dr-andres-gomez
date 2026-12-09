@@ -13,22 +13,22 @@ export const WhatsAppFloat: React.FC = () => {
       return 'Hola Dr. Andrés Gómez, vi los resultados de antes y después y me gustaría recibir información médica sobre un procedimiento.';
     }
     if (path.startsWith('/sobre-el-dr-gomez')) {
-      return 'Hola Dr. Andrés Gómez, leí sobre su trayectoria y me gustaría solicitar una cita de valoración diagnóstica en Torre Zentai.';
+      return 'Hola Dr. Andrés Gómez, leí sobre su trayectoria y me gustaría solicitar una cita de valoración diagnóstica en Bogotá.';
     }
     if (path.startsWith('/procedimientos/cirugia-intima')) {
-      return 'Hola, quisiera recibir orientación confidencial y privada sobre los procedimientos de Cirugía Íntima con el Dr. Andrés Gómez en Torre Zentai.';
+      return 'Hola, quisiera recibir orientación confidencial y privada sobre los procedimientos de Cirugía Íntima con el Dr. Andrés Gómez.';
     }
     if (path.startsWith('/procedimientos/cirugia-corporal')) {
-      return 'Hola Dr. Andrés Gómez, deseo consultar información sobre una valoración de Cirugía Corporal (Lipólisis / Abdominoplastia / Marcación) en Torre Zentai.';
+      return 'Hola Dr. Andrés Gómez, deseo consultar información sobre una valoración de Cirugía Corporal (Lipólisis / Abdominoplastia / Marcación).';
     }
     if (path.startsWith('/procedimientos/cirugia-facial')) {
-      return 'Hola Dr. Andrés Gómez, tengo interés en agendar una consulta diagnóstica de Cirugía Facial (Rinoplastia / Párpados / Rejuvenecimiento) en Torre Zentai.';
+      return 'Hola Dr. Andrés Gómez, tengo interés en agendar una consulta diagnóstica de Cirugía Facial (Rinoplastia / Párpados / Rejuvenecimiento).';
     }
     if (path.startsWith('/agendar')) {
-      return 'Hola Dr. Andrés Gómez, deseo agendar mi valoración quirúrgica personalizada en Torre Zentai.';
+      return 'Hola Dr. Andrés Gómez, deseo agendar mi valoración quirúrgica personalizada.';
     }
     if (path.startsWith('/contacto')) {
-      return 'Hola, quisiera consultar los horarios y disponibilidad de consulta médica en el consultorio 805 de Torre Zentai Bogotá.';
+      return 'Hola, quisiera consultar los horarios y disponibilidad de consulta médica en el consultorio en Bogotá.';
     }
     return 'Hola Dr. Andrés Gómez, deseo agendar una valoración médica especializada y recibir orientación.';
   }, [location.pathname]);

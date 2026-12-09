@@ -70,8 +70,8 @@ export const ProcedureDetailPage: React.FC<ProcedureDetailPageProps> = ({
 
   const whatsappConsultationUrl = `https://wa.me/573123255900?text=${encodeURIComponent(
     procedure.isSensitiveIntimate
-      ? `Hola Dr. Andrés Gómez, deseo agendar una consulta médica privada y confidencial sobre ${procedure.name} en Torre Zentai.`
-      : `Hola Dr. Andrés Gómez, deseo agendar una consulta de valoración presencial para ${procedure.name} en Torre Zentai.`
+      ? `Hola Dr. Andrés Gómez, deseo agendar una consulta médica privada y confidencial sobre ${procedure.name}.`
+      : `Hola Dr. Andrés Gómez, deseo agendar una consulta de valoración presencial para ${procedure.name} en Bogotá.`
   )}`;
 
   const toggleFaq = (index: number) => {
@@ -146,17 +146,6 @@ export const ProcedureDetailPage: React.FC<ProcedureDetailPageProps> = ({
                   Sinergia Tensamax + Retraction + Microaire
                 </span>
               ) : null}
-
-              <a
-                href={siteConfig.contact.address.mapsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium text-graphite-muted hover:text-medical-primary bg-white border border-cream-200 transition-colors"
-                title="Ver dirección de la clínica en Google Maps"
-              >
-                <Building2 className="w-3.5 h-3.5 text-medical-primary" />
-                Torre Zentai, Consultorio 805
-              </a>
             </div>
 
             {/* Subtitle kicker */}
@@ -534,7 +523,7 @@ export const ProcedureDetailPage: React.FC<ProcedureDetailPageProps> = ({
             </h2>
 
             <p className="text-sm sm:text-base text-cream-200/90 leading-relaxed mb-6">
-              El Dr. Andrés Gómez atiende consultas individuales en su sede de Torre Zentai, Bogotá. Cada paciente recibe un diagnóstico minucioso y una explicación detallada del plan quirúrgico.
+              El Dr. Andrés Gómez atiende consultas individuales en su consultorio en Bogotá. Cada paciente recibe un diagnóstico minucioso y una explicación detallada del plan quirúrgico.
             </p>
 
             <div className="flex flex-wrap items-center gap-2 text-xs text-cream-200/80 mb-8">

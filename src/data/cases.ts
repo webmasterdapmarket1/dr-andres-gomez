@@ -95,7 +95,7 @@ export const clinicalCases: ClinicalCase[] = [
 export const intimateEthicsNotice = {
   title: "Aviso de Confidencialidad y Bioética en Cirugía Íntima",
   description:
-    "Por estricto respeto a la intimidad, dignidad y privacidad de nuestros pacientes, y en cumplimiento de las directrices bioéticas de la Sociedad Colombiana de Cirugía Plástica (SCCP), no publicamos fotografías de procedimientos íntimos en galerías abiertas de internet. En tu valoración diagnóstica personalizada en Torre Zentai o mediante teleconsulta privada guiada, podrás revisar casos clínicos de archivo bajo absoluta confidencialidad y reserva médica.",
+    "Por estricto respeto a la intimidad, dignidad y privacidad de nuestros pacientes, y en cumplimiento de las directrices bioéticas de la Sociedad Colombiana de Cirugía Plástica (SCCP), no publicamos fotografías de procedimientos íntimos en galerías abiertas de internet. En tu valoración diagnóstica personalizada en nuestro consultorio en Bogotá o mediante teleconsulta privada guiada, podrás revisar casos clínicos de archivo bajo absoluta confidencialidad y reserva médica.",
   ctaText: "Agendar Consulta Privada y Confidencial",
   ctaLink: "/agendar",
 };

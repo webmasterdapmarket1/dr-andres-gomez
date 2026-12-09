@@ -550,7 +550,7 @@ export const HomePage: React.FC = () => {
                 Valoración Personalizada
               </h3>
               <p className="text-xs text-graphite-body leading-relaxed">
-                Consulta de valoración presencial en Torre Zentai o teleconsulta guiada. Examen antropométrico, revisión de historial médico y propuesta quirúrgica honesta y transparente.
+                Consulta de valoración presencial en Bogotá o teleconsulta guiada. Examen antropométrico, revisión de historial médico y propuesta quirúrgica honesta y transparente.
               </p>
             </div>
 
@@ -790,7 +790,7 @@ export const HomePage: React.FC = () => {
           </h2>
 
           <p className="text-sm sm:text-base text-cream-200/90 max-w-2xl mx-auto leading-relaxed">
-            Agenda tu cita de valoración con el Dr. Andrés Gómez en el consultorio 805 de Torre Zentai o mediante teleconsulta virtual guiada.
+            Agenda tu cita de valoración con el Dr. Andrés Gómez de forma presencial en Bogotá o mediante teleconsulta virtual guiada.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">

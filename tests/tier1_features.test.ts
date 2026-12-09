@@ -562,7 +562,7 @@ describe('Tier 1: Feature Coverage (60 Test Cases)', () => {
       const htmlContent = fs.readFileSync(path.resolve(ROOT_DIR, 'index.html'), 'utf8');
       expect(htmlContent).toContain('Consultas de valoración presencial');
       expect(htmlContent).toContain('teleconsultas');
-      expect(htmlContent).toContain('Torre Zentai');
+      expect(htmlContent).toContain('Bogotá');
     });
 
     it('TC-T1-BOOK-03: Checkbox mandatorio de consentimiento conforme a Ley 1581 de 2012', () => {

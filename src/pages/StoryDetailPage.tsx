@@ -28,7 +28,7 @@ export const StoryDetailPage: React.FC = () => {
     },
     {
       title: '2. La valoración médica con el Dr. Andrés Gómez',
-      content: story.fullNarrative[1] || 'Examen clínico riguroso en Torre Zentai, con explicación honesta de expectativas y tecnología adecuada.',
+      content: story.fullNarrative[1] || 'Examen clínico riguroso en consulta, con explicación honesta de expectativas y tecnología adecuada.',
     },
     {
       title: '3. El día quirúrgico y la recuperación asistida',
@@ -122,7 +122,7 @@ export const StoryDetailPage: React.FC = () => {
             ¿Te gustaría una valoración para {story.procedureName}?
           </h3>
           <p className="text-xs sm:text-sm text-cream-200/90 max-w-lg mx-auto">
-            El Dr. Andrés Gómez evalúa tu anatomía con rigor y honestidad en el consultorio 805 de Torre Zentai Bogotá.
+            El Dr. Andrés Gómez evalúa tu anatomía con rigor y honestidad en su consultorio en Bogotá.
           </p>
           <div className="pt-2 flex flex-wrap justify-center gap-4">
             <Link to="/agendar" className="btn-primary py-3 px-6 text-xs inline-flex items-center gap-2">

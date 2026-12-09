@@ -1402,7 +1402,7 @@ export const procedures: Procedure[] = [
       },
       {
         question: '¿Cómo se protege mi privacidad?',
-        answer: 'Todo el proceso se maneja bajo estricto secreto profesional médico y agenda privada en Torre Zentai.'
+        answer: 'Todo el proceso se maneja bajo estricto secreto profesional médico y agenda privada en consulta.'
       }
     ],
     relatedSlugs: ['monsplastia-reduccion-monte-de-venus', 'faloplastia'],

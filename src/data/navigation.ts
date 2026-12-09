@@ -275,7 +275,7 @@ export const FOOTER_QUICK_LINKS: NavItem[] = [
   { label: 'Blog Médico', href: '/recursos/blog' },
   { label: 'Historias de Pacientes', href: '/recursos/historias-de-vida' },
   { label: 'Apariciones en Prensa', href: '/recursos/prensa' },
-  { label: 'Sede Torre Zentai', href: '/contacto' },
+  { label: 'Ubicación y Contacto', href: '/contacto' },
   { label: 'Reserva tu Cita', href: '/agendar' },
   { label: 'Política de Tratamiento de Datos', href: '/politica-de-datos' },
 ];

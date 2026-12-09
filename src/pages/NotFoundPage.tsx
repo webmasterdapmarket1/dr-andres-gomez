@@ -14,7 +14,7 @@ export const NotFoundPage: React.FC = () => {
       </h1>
 
       <p className="text-sm text-graphite-body leading-relaxed">
-        La ruta que buscas no existe o ha sido trasladada. Puedes regresar al inicio, explorar nuestro catálogo de 29 procedimientos quirúrgicos o contactar a nuestra sede Torre Zentai.
+        La ruta que buscas no existe o ha sido trasladada. Puedes regresar al inicio, explorar nuestro catálogo de 29 procedimientos quirúrgicos o contactar a nuestro consultorio en Bogotá.
       </p>
 
       <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">

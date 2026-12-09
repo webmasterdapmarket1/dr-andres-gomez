@@ -5,7 +5,6 @@ import {
   X,
   Calendar,
   MessageCircle,
-  MapPin,
   ChevronRight,
   ShieldCheck,
   CheckCircle2,
@@ -15,7 +14,6 @@ import SectionHeading from '@/components/ui/SectionHeading';
 import ProcedureCard from './ProcedureCard';
 import IntimateNoticeCard from './IntimateNoticeCard';
 import { getAllProcedures } from '@/data/procedures';
-import { siteConfig } from '@/data/siteConfig';
 import type { ProcedureCategory } from '@/types/procedure';
 
 export const ProceduresIndexPage: React.FC = () => {
@@ -48,7 +46,7 @@ export const ProceduresIndexPage: React.FC = () => {
   const intimaCount = allProcedures.filter((p) => p.category === 'cirugia-intima').length;
 
   const whatsappGeneralUrl = `https://wa.me/573123255900?text=${encodeURIComponent(
-    'Hola Dr. Andrés Gómez, deseo agendar una consulta de valoración presencial para cirugía plástica en Torre Zentai.'
+    'Hola Dr. Andrés Gómez, deseo agendar una consulta de valoración presencial para cirugía plástica en Bogotá.'
   )}`;
 
   return (
@@ -75,7 +73,7 @@ export const ProceduresIndexPage: React.FC = () => {
         <SectionHeading
           kicker="Catálogo Quirúrgico de Vanguardia"
           title="29 Procedimientos Diseñados para una *armonía* natural"
-          subtitle="Cirugía plástica con protocolos hospitalarios acreditados, tecnología láser personalizada y J-Plasma (Renuvion) en Torre Zentai, Bogotá."
+          subtitle="Cirugía plástica con protocolos hospitalarios acreditados, tecnología láser personalizada y J-Plasma (Renuvion) en Bogotá."
           align="center"
           className="mb-8"
         />
@@ -98,16 +96,6 @@ export const ProceduresIndexPage: React.FC = () => {
             <ShieldCheck className="w-4 h-4 text-medical-primary" />
             5 Cirugía Íntima
           </span>
-          <a
-            href={siteConfig.contact.address.mapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-cream-300 shadow-sm hover:border-medical-primary hover:text-medical-primary transition-colors"
-            title="Ver ubicación de la clínica en Google Maps"
-          >
-            <MapPin className="w-3.5 h-3.5 text-medical-primary" />
-            Torre Zentai, Bogotá
-          </a>
         </div>
 
         {/* 3 Featured Category Jump Cards */}
@@ -344,7 +332,7 @@ export const ProceduresIndexPage: React.FC = () => {
           </div>
         )}
 
-        {/* Closing Torre Zentai Consultation CTA */}
+        {/* Closing Consultation CTA */}
         <section className="bg-navy-900 rounded-card p-8 sm:p-12 text-cream-100 shadow-elevated relative overflow-hidden">
           <div className="max-w-3xl relative z-10">
             <span className="text-xs font-bold uppercase tracking-kicker text-medical-soft mb-2 inline-block font-sans">
@@ -354,7 +342,7 @@ export const ProceduresIndexPage: React.FC = () => {
               Toda transformación comienza con una consulta de valoración <em className="italic text-medical-soft">honesta</em>
             </h2>
             <p className="text-sm sm:text-base text-cream-200/90 leading-relaxed mb-8">
-              En consultorios privados en Torre Zentai, Bogotá, el Dr. Andrés Gómez analiza tu estructura anatómica, historia clínica y expectativas para estructurar un plan quirúrgico a tu medida.
+              En consultorio privado en Bogotá, el Dr. Andrés Gómez analiza tu estructura anatómica, historia clínica y expectativas para estructurar un plan quirúrgico a tu medida.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

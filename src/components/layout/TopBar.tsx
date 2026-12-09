@@ -14,9 +14,9 @@ export const TopBar: React.FC = () => {
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-white transition-colors duration-150 inline-flex items-center gap-1"
-            title="Ver ubicación de Torre Zentai en Google Maps"
+            title="Ver ubicación del consultorio en Google Maps"
           >
-            <span className="font-semibold text-white">Torre Zentai:</span>
+            <span className="font-semibold text-white">Consultorio:</span>
             <span className="hidden sm:inline">
               {siteConfig.contact.address.street}, {siteConfig.contact.address.tower}, Cons. 805 • Bogotá
             </span>
@@ -37,7 +37,7 @@ export const TopBar: React.FC = () => {
             <a
               href={`tel:${siteConfig.contact.pbx[0].replace(/\s+/g, '')}`}
               className="text-cream-200 hover:text-white transition-colors duration-150 font-medium"
-              title="Llamar a PBX Torre Zentai"
+              title="Llamar al PBX"
             >
               PBX: {siteConfig.contact.pbx[0]}
             </a>

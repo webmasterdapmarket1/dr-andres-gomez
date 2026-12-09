@@ -48,7 +48,7 @@ export const blogPosts: BlogPost[] = [
       "La evolución tecnológica en la cirugía de contorno corporal ha transformado radicalmente la experiencia del paciente. Lejos de la liposucción mecánica tradicional, hoy disponemos de herramientas de alta precisión que protegen los tejidos circundantes.",
       "La Lipólisis Láser utiliza una microfibra óptica calibrada que emite energía térmica controlada. Esta energía licúa selectivamente las células adiposas mientras coagula pequeños vasos sanguíneos, reduciendo el sangrado y estimulando la neocologénesis profunda para una retracción cutánea uniforme.",
       "Por su parte, el sistema Vaser emplea ondas de ultrasonido de frecuencia específica para resonar con las células de grasa, desprendiéndolas suavemente sin fracturar las estructuras vasculares ni la matriz tisular. Esto permite definir surcos anatómicos atléticos (marcación HD) y obtener grasa de óptima calidad para injertos autólogos.",
-      "En la consulta de valoración presencial en Torre Zentai determinamos la combinación adecuada según el grosor del panículo adiposo, el tono elástico de la piel y los objetivos estéticos del paciente."
+      "En la consulta de valoración presencial en Bogotá determinamos la combinación adecuada según el grosor del panículo adiposo, el tono elástico de la piel y los objetivos estéticos del paciente."
     ],
     category: "Corporal",
     author: "Dr. Andrés Gómez",
@@ -112,7 +112,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       "La cirugía íntima femenina abarca procedimientos reconstructivos y funcionales como la labioplastia y el tensado vaginal láser, orientados a resolver molestias físicas reales durante el deporte o las relaciones, así como a mejorar la autoimagen.",
       "El abordaje mediante tecnología láser minimiza el edema y permite incisiones imperceptibles con una cicatrización acelerada y mínimo disconfort.",
-      "La privacidad, el secreto médico riguroso y el trato respetuoso son la base fundamental de nuestra consulta en Torre Zentai."
+      "La privacidad, el secreto médico riguroso y el trato respetuoso son la base fundamental de nuestra consulta."
     ],
     category: "Íntima",
     author: "Dr. Andrés Gómez",
@@ -155,7 +155,7 @@ export const patientStories: PatientStory[] = [
     quote: "El Dr. Andrés Gómez entendió exactamente lo que buscaba: definir mi cintura sin exageraciones. La recuperación con el equipo de enfermería fue increíblemente rápida y sin dolor.",
     fullNarrative: [
       "Tras haber probado dietas estrictas y rutinas intensas en el gimnasio, persistían depósitos grasos en mi abdomen bajo y flancos que me hacían sentir incómoda con mi ropa.",
-      "En la consulta de valoración presencial en Torre Zentai, el Dr. Gómez me explicó con total honestidad qué podíamos lograr mediante Lipólisis Láser y retracción de piel con Tensamax.",
+      "En la consulta de valoración presencial, el Dr. Gómez me explicó con total honestidad qué podíamos lograr mediante Lipólisis Láser y retracción de piel con Tensamax.",
       "A los cuatro meses de la intervención, mi silueta es armónica, natural y mi piel quedó completamente adherida. La atención del equipo de enfermería fue insuperable."
     ],
     verified: true

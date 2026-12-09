@@ -54,14 +54,14 @@ export const BookAppointmentPage: React.FC = () => {
     setSubmitted(true);
   };
 
-  const whatsappMessage = `Hola Dr. Andrés Gómez, he solicitado una valoración médica:\n• Nombre: ${formData.fullName}\n• Procedimiento: ${formData.procedure}\n• Modalidad: ${formData.modality === 'presencial' ? 'Presencial en Torre Zentai' : 'Teleconsulta Virtual'}\n• Teléfono: ${formData.phone}\n• Correo: ${formData.email}`;
+  const whatsappMessage = `Hola Dr. Andrés Gómez, he solicitado una valoración médica:\n• Nombre: ${formData.fullName}\n• Procedimiento: ${formData.procedure}\n• Modalidad: ${formData.modality === 'presencial' ? 'Presencial en Bogotá (Consultorio)' : 'Teleconsulta Virtual'}\n• Teléfono: ${formData.phone}\n• Correo: ${formData.email}`;
   const whatsappUrl = `https://wa.me/${siteConfig.contact.whatsapp.primary}?text=${encodeURIComponent(whatsappMessage)}`;
 
   return (
     <div className="py-10 lg:py-16 space-y-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         <SectionHeading
-          kicker="Atención Personalizada en Torre Zentai"
+          kicker="Atención Médica Personalizada"
           title="Reserva tu cita de *valoración* médica presencial"
           subtitle="Da el primer paso hacia tu procedimiento con el Dr. Andrés Gómez. Consulta de valoración presencial en Bogotá o teleconsulta virtual guiada si resides fuera de la ciudad."
         />
@@ -87,7 +87,7 @@ export const BookAppointmentPage: React.FC = () => {
             <div className="space-y-1">
               <h4 className="font-serif text-base font-bold text-navy-800">2. Examen Diagnóstico</h4>
               <p className="text-xs text-graphite-body">
-                Valoración presencial en Torre Zentai Cons. 805 o Teleconsulta guiada con análisis antropométrico sincero.
+                Valoración presencial en consultorio en Bogotá o Teleconsulta guiada con análisis antropométrico sincero.
               </p>
             </div>
           </div>
@@ -124,7 +124,7 @@ export const BookAppointmentPage: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-cream-50 border border-cream-300 max-w-md mx-auto text-left text-xs space-y-1">
                   <span className="font-bold text-navy-800 block">Resumen de tu solicitud:</span>
                   <p>• Procedimiento: {formData.procedure}</p>
-                  <p>• Modalidad: {formData.modality === 'presencial' ? 'Presencial (Torre Zentai, Bogotá)' : 'Teleconsulta Virtual'}</p>
+                  <p>• Modalidad: {formData.modality === 'presencial' ? 'Presencial (Bogotá)' : 'Teleconsulta Virtual'}</p>
                   <p>• Horario preferente: {formData.preferredTime === 'manana' ? 'Jornada de la Mañana' : 'Jornada de la Tarde'}</p>
                 </div>
 
@@ -154,7 +154,7 @@ export const BookAppointmentPage: React.FC = () => {
                     Formulario de Solicitud de Cita
                   </h3>
                   <p className="text-xs text-graphite-muted">
-                    Completa tus datos para coordinar tu cita en el Consultorio 805 de Torre Zentai o de forma virtual.
+                    Completa tus datos para coordinar tu cita presencial en Bogotá o de forma virtual.
                   </p>
                 </div>
 
@@ -264,7 +264,7 @@ export const BookAppointmentPage: React.FC = () => {
                       onChange={handleChange}
                       className="w-full px-3.5 py-2.5 rounded-xl border border-cream-300 text-sm focus:outline-none focus:ring-2 focus:ring-medical-primary bg-white text-navy-800"
                     >
-                      <option value="presencial">Presencial en Torre Zentai (Bogotá)</option>
+                      <option value="presencial">Presencial en Bogotá (Consultorio)</option>
                       <option value="teleconsulta">Teleconsulta Virtual Guiada (Nacional / Exterior)</option>
                     </select>
                   </div>
@@ -382,7 +382,7 @@ export const BookAppointmentPage: React.FC = () => {
                   ¿Prefieres agendar en 1 clic por WhatsApp?
                 </h4>
                 <p className="text-xs text-graphite-body leading-relaxed">
-                  Chatea directamente con nuestro equipo de admisiones médicas en Torre Zentai.
+                  Chatea directamente con nuestro equipo de admisiones médicas.
                 </p>
               </div>
               <a

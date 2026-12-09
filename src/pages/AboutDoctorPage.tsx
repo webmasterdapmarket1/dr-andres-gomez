@@ -418,7 +418,7 @@ export const AboutDoctorPage: React.FC = () => {
         <SectionHeading
           kicker="Comienza Hoy"
           title="Agenda tu cita de valoración con el *Dr. Gómez*"
-          subtitle="Consulta de valoración presencial en el Consultorio 805 de Torre Zentai en Bogotá o teleconsulta virtual guiada si resides fuera de la ciudad."
+          subtitle="Consulta de valoración presencial en Bogotá o teleconsulta virtual guiada si resides fuera de la ciudad."
         />
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
@@ -428,7 +428,7 @@ export const AboutDoctorPage: React.FC = () => {
           </Link>
           <Link to="/contacto" className="btn-secondary py-3.5 px-7 text-sm inline-flex items-center gap-2">
             <MapPin className="w-4 h-4" />
-            <span>Ver Sede Torre Zentai</span>
+            <span>Ver Ubicación del Consultorio</span>
           </Link>
         </div>
       </section>

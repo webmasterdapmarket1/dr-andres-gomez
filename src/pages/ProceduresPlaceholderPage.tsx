@@ -100,7 +100,7 @@ export const ProceduresPlaceholderPage: React.FC = () => {
             Agenda tu valoración para {currentProcedure.name}
           </h2>
           <p className="text-xs sm:text-sm text-cream-200/90 max-w-xl mx-auto leading-relaxed">
-            El Dr. Andrés Gómez analizará tu caso en consulta de valoración presencial en el Consultorio 805 de Torre Zentai Bogotá o mediante teleconsulta médica guiada.
+            El Dr. Andrés Gómez analizará tu caso en consulta de valoración presencial en Bogotá o mediante teleconsulta médica guiada.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link

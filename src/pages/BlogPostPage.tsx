@@ -138,7 +138,7 @@ export const BlogPostPage: React.FC = () => {
             ¿Deseas una consulta de valoración presencial?
           </h3>
           <p className="text-xs sm:text-sm text-cream-200/90 max-w-lg mx-auto">
-            Agenda tu cita en el Consultorio 805 de Torre Zentai o mediante teleconsulta médica guiada.
+            Agenda tu cita de valoración presencial en Bogotá o mediante teleconsulta médica guiada.
           </p>
           <div className="pt-2 flex flex-wrap justify-center gap-4">
             <Link to="/agendar" className="btn-primary py-3 px-6 text-xs inline-flex items-center gap-2">
