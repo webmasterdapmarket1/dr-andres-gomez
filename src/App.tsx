@@ -52,12 +52,12 @@ export const App: React.FC = () => {
           <Route path="/resultados" element={<ResultsIndexPage />} />
           <Route path="/resultados/:categoria" element={<ResultsCategoryPage />} />
 
-          {/* Recursos: Blog, Historias de Vida, Prensa */}
-          <Route path="/recursos/blog" element={<BlogListPage />} />
-          <Route path="/recursos/blog/:slug" element={<BlogPostPage />} />
-          <Route path="/recursos/historias-de-vida" element={<StoriesListPage />} />
-          <Route path="/recursos/historias-de-vida/:slug" element={<StoryDetailPage />} />
-          <Route path="/recursos/prensa" element={<PressPage />} />
+          {/* Recursos: Blog, Historias de Vida, Prensa (rutas directas) */}
+          <Route path="/blog" element={<BlogListPage />} />
+          <Route path="/blog/:slug" element={<BlogPostPage />} />
+          <Route path="/historias-de-vida" element={<StoriesListPage />} />
+          <Route path="/historias-de-vida/:slug" element={<StoryDetailPage />} />
+          <Route path="/prensa" element={<PressPage />} />
 
           {/* Catálogo Quirúrgico (29 Procedimientos) */}
           <Route path="/procedimientos/*" element={<ProcedureRoutes />} />

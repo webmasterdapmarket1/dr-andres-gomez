@@ -338,7 +338,10 @@ export const Header: React.FC = () => {
                 aria-expanded={isResourcesOpen}
                 aria-haspopup="true"
                 className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-sm font-medium transition-colors ${
-                  isResourcesOpen || location.pathname.startsWith('/recursos')
+                  isResourcesOpen ||
+                  location.pathname.startsWith('/blog') ||
+                  location.pathname.startsWith('/historias-de-vida') ||
+                  location.pathname.startsWith('/prensa')
                     ? 'text-medical-primary font-semibold'
                     : 'text-navy-800 hover:text-medical-primary'
                 }`}
@@ -356,19 +359,19 @@ export const Header: React.FC = () => {
                   className="absolute left-0 top-full mt-2 w-56 bg-white rounded-xl shadow-elevated border border-cream-300/80 py-2 z-50 animate-fadeIn"
                 >
                   <Link
-                    to="/recursos/blog"
+                    to="/blog"
                     className="block px-4 py-2 text-sm text-navy-800 hover:bg-cream-50 hover:text-medical-primary font-medium"
                   >
                     Blog Médico
                   </Link>
                   <Link
-                    to="/recursos/historias-de-vida"
+                    to="/historias-de-vida"
                     className="block px-4 py-2 text-sm text-navy-800 hover:bg-cream-50 hover:text-medical-primary font-medium"
                   >
                     Historias de Vida
                   </Link>
                   <Link
-                    to="/recursos/prensa"
+                    to="/prensa"
                     className="block px-4 py-2 text-sm text-navy-800 hover:bg-cream-50 hover:text-medical-primary font-medium"
                   >
                     Notas de Prensa
@@ -502,19 +505,19 @@ export const Header: React.FC = () => {
                     Recursos &amp; Información
                   </span>
                   <Link
-                    to="/recursos/blog"
+                    to="/blog"
                     className="block px-3 py-2 rounded-xl text-sm font-medium text-navy-800 hover:bg-cream-200"
                   >
                     Blog Médico
                   </Link>
                   <Link
-                    to="/recursos/historias-de-vida"
+                    to="/historias-de-vida"
                     className="block px-3 py-2 rounded-xl text-sm font-medium text-navy-800 hover:bg-cream-200"
                   >
                     Historias de Vida
                   </Link>
                   <Link
-                    to="/recursos/prensa"
+                    to="/prensa"
                     className="block px-3 py-2 rounded-xl text-sm font-medium text-navy-800 hover:bg-cream-200"
                   >
                     Prensa &amp; Reconocimientos

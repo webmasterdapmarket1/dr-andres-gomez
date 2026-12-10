@@ -427,7 +427,7 @@ describe('Tier 2: Boundary & Corner Cases (40 Test Cases)', () => {
     });
 
     it('TC-T2-QUERY-04: Parámetro de búsqueda en blog con query vacía o duplicada', () => {
-      const harness = new OpaqueBoxHarness('/recursos/blog?q=&categoria=');
+      const harness = new OpaqueBoxHarness('/blog?q=&categoria=');
       const query = harness.queryParams.get('q') || '';
       expect(query).toBe('');
       const results = query ? [] : SAMPLE_BLOG_ARTICLES;
@@ -473,13 +473,13 @@ describe('Tier 2: Boundary & Corner Cases (40 Test Cases)', () => {
       expect(validCategories.includes('cirugia-espacial')).toBe(false);
     });
 
-    it('TC-T2-404-04: Artículo de blog inexistente (/recursos/blog/articulo-borrado-2020)', () => {
+    it('TC-T2-404-04: Artículo de blog inexistente (/blog/articulo-borrado-2020)', () => {
       const targetSlug = 'articulo-borrado-2020';
       const article = SAMPLE_BLOG_ARTICLES.find((a) => a.slug === targetSlug);
       expect(article).toBeUndefined();
     });
 
-    it('TC-T2-404-05: Historia de vida no registrada (/recursos/historias-de-vida/historia-no-existente)', () => {
+    it('TC-T2-404-05: Historia de vida no registrada (/historias-de-vida/historia-no-existente)', () => {
       // Verify against CANONICAL_PATIENT_STORIES exported from canonical_data
       const story = CANONICAL_PATIENT_STORIES.find((s) => s.id === 'historia-no-existente');
       expect(story).toBeUndefined();

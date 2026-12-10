@@ -581,7 +581,7 @@ export const HomePage: React.FC = () => {
                     </span>
                   </div>
                   <Link
-                    to={`/recursos/historias-de-vida/${story.slug}`}
+                    to={`/historias-de-vida/${story.slug}`}
                     className="text-xs font-bold text-medical-primary hover:text-medical-hover"
                   >
                     Leer relato
@@ -593,7 +593,7 @@ export const HomePage: React.FC = () => {
 
           <div className="text-center mt-10">
             <Link
-              to="/recursos/historias-de-vida"
+              to="/historias-de-vida"
               className="inline-flex items-center gap-2 text-sm font-bold text-medical-primary hover:text-medical-hover"
             >
               <span>Ver todos los testimonios de pacientes</span>

@@ -469,8 +469,8 @@ describe('Tier 1: Feature Coverage (60 Test Cases)', () => {
 
     it('TC-T1-BLOG-04: Navegación al detalle del artículo y datos médicos', () => {
       const article = SAMPLE_BLOG_ARTICLES[0];
-      const articleUrl = `/recursos/blog/${article.slug}`;
-      expect(articleUrl).toBe('/recursos/blog/cuidados-postoperatorios-lipoescultura');
+      const articleUrl = `/blog/${article.slug}`;
+      expect(articleUrl).toBe('/blog/cuidados-postoperatorios-lipoescultura');
       expect(article.author).toBe('Dr. Andrés Gómez');
       expect(article.readTime).toContain('min');
     });
@@ -689,8 +689,8 @@ describe('Tier 1: Feature Coverage (60 Test Cases)', () => {
     });
 
     it('TC-T1-VERCEL-04: Hidratación correcta de React Router tras recarga', () => {
-      const harness = new OpaqueBoxHarness('/recursos/blog/cuidados-postoperatorios');
-      expect(harness.currentRoute).toBe('/recursos/blog/cuidados-postoperatorios');
+      const harness = new OpaqueBoxHarness('/blog/cuidados-postoperatorios');
+      expect(harness.currentRoute).toBe('/blog/cuidados-postoperatorios');
     });
 
     it('TC-T1-VERCEL-05: Entrega correcta de activos estáticos sin colisión', () => {

@@ -140,7 +140,7 @@ export const BlogListPage: React.FC = () => {
                   </div>
 
                   <h3 className="font-serif text-xl font-bold text-navy-800 leading-snug hover:text-medical-primary transition-colors">
-                    <Link to={`/recursos/blog/${post.slug}`}>{post.title}</Link>
+                    <Link to={`/blog/${post.slug}`}>{post.title}</Link>
                   </h3>
 
                   <p className="text-xs text-graphite-body leading-relaxed line-clamp-3">
@@ -156,7 +156,7 @@ export const BlogListPage: React.FC = () => {
                   </div>
 
                   <Link
-                    to={`/recursos/blog/${post.slug}`}
+                    to={`/blog/${post.slug}`}
                     className="font-bold text-medical-primary hover:text-medical-hover inline-flex items-center gap-1"
                   >
                     <span>Leer</span>
