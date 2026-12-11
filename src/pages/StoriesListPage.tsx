@@ -62,7 +62,7 @@ export const StoriesListPage: React.FC = () => {
 
               <div className="pt-6 mt-6 border-t border-cream-300 flex items-center justify-between">
                 <Link
-                  to={`/recursos/historias-de-vida/${story.slug}`}
+                  to={`/historias-de-vida/${story.slug}`}
                   className="font-bold text-xs text-medical-primary hover:text-medical-hover inline-flex items-center gap-1.5"
                 >
                   <span>Leer historia completa</span>

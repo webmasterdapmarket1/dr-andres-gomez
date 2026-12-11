@@ -99,3 +99,54 @@ export const intimateEthicsNotice = {
   ctaText: "Agendar Consulta Privada y Confidencial",
   ctaLink: "/agendar",
 };
+
+export interface VideoResultCase {
+  id: string;
+  patientName: string;
+  patientMeta: string;
+  badge: string;
+  procedureName: string;
+  procedureSlug: string;
+  categorySlug: 'cirugia-corporal' | 'cirugia-facial' | 'cirugia-intima';
+  videoUrl: string;
+  description: string;
+}
+
+export const videoResults: VideoResultCase[] = [
+  {
+    id: "video-catalina-cortez",
+    patientName: "Catalina Cortez",
+    patientMeta: "16 días postoperatorio",
+    badge: "Mamoplastia",
+    procedureName: "Mamoplastia",
+    procedureSlug: "aumento-de-senos",
+    categorySlug: "cirugia-corporal",
+    videoUrl: "https://clinicacolombianaobesidad.com/wp-content/uploads/2025/01/catalina-tertimonio.mp4",
+    description:
+      "Catalina comparte su experiencia a los 16 días de su mamoplastia. Relata que todo salió tal como lo planeó, con una recuperación rápida y sin dolor desde el quinto día, eligiendo la clínica tras ver los resultados previos de su mamá.",
+  },
+  {
+    id: "video-jessica-espana",
+    patientName: "Jessica",
+    patientMeta: "Paciente internacional • España",
+    badge: "Contorno Corporal",
+    procedureName: "Liposucción, Lipectomía e Inyección Glútea",
+    procedureSlug: "abdominoplastia",
+    categorySlug: "cirugia-corporal",
+    videoUrl: "https://clinicacolombianaobesidad.com/wp-content/uploads/2025/01/tentimonio-modificado.mp4",
+    description:
+      "Paciente residente en España que llegó por recomendación para realizarse una combinación de liposucción, lipectomía e inyección glútea. Destaca una recuperación sin complicaciones, un resultado que cumplió su sueño y la excelente atención del Dr. Gómez y el equipo de enfermería.",
+  },
+  {
+    id: "video-catalina-cabrera",
+    patientName: "Catalina Cabrera",
+    patientMeta: "23 años • Seguimiento 1 a 1",
+    badge: "Mamoplastia",
+    procedureName: "Mamoplastia",
+    procedureSlug: "aumento-de-senos",
+    categorySlug: "cirugia-corporal",
+    videoUrl: "https://clinicacolombianaobesidad.com/wp-content/uploads/2025/01/29-de-mayo-testimonio.mp4",
+    description:
+      "Catalina, de 23 años, cuenta su satisfacción tras realizarse una mamoplastia. Resalta el resultado fantástico, el cuidado el día de la cirugía y el acompañamiento constante del Dr. Gómez en controles postoperatorios y resolución de dudas por WhatsApp.",
+  },
+];

@@ -52,7 +52,7 @@ describe('Feature 12: Vercel SPA Rewrite & Deployment Readiness', () => {
       '/procedimientos/cirugia-corporal/lipoescultura-laser',
       '/procedimientos/cirugia-facial/rinoplastia-ultrasonica',
       '/procedimientos/cirugia-intima/labioplastia-ninfoplastia',
-      '/recursos/blog/cuidados-postoperatorios-lipoescultura',
+      '/blog/cuidados-postoperatorios-lipoescultura',
       '/resultados/cirugia-corporal'
     ];
 
@@ -70,8 +70,8 @@ describe('Feature 12: Vercel SPA Rewrite & Deployment Readiness', () => {
     expect(htmlContent).toContain('<script type="module" src="/src/main.tsx"></script>');
 
     // Verify deep path recognition in test harness
-    const harness = new OpaqueBoxHarness('/recursos/blog/cuidados-postoperatorios');
-    expect(harness.currentRoute).toBe('/recursos/blog/cuidados-postoperatorios');
+    const harness = new OpaqueBoxHarness('/blog/cuidados-postoperatorios');
+    expect(harness.currentRoute).toBe('/blog/cuidados-postoperatorios');
   });
 
   it('TC-T1-VERCEL-05: Static asset exemption from SPA rewrites', () => {

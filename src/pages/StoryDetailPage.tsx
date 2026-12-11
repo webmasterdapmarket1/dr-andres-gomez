@@ -18,7 +18,7 @@ export const StoryDetailPage: React.FC = () => {
   const story = patientStories.find((s) => s.slug === slug);
 
   if (!story) {
-    return <Navigate to="/recursos/historias-de-vida" replace />;
+    return <Navigate to="/historias-de-vida" replace />;
   }
 
   const journeyStages = [
@@ -41,7 +41,7 @@ export const StoryDetailPage: React.FC = () => {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         {/* Back Link */}
         <Link
-          to="/recursos/historias-de-vida"
+          to="/historias-de-vida"
           className="inline-flex items-center gap-2 text-xs font-bold text-medical-primary hover:text-medical-hover"
         >
           <ArrowLeft className="w-3.5 h-3.5" />

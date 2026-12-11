@@ -16,8 +16,9 @@ import {
   Lock,
 } from 'lucide-react';
 import SectionHeading from '@/components/ui/SectionHeading';
+import VideoResultCard from '@/components/ui/VideoResultCard';
 import { siteConfig } from '@/data/siteConfig';
-import { clinicalCases } from '@/data/cases';
+import { videoResults } from '@/data/cases';
 import { patientStories } from '@/data/resources';
 
 // GeneralSurgery Medical Icon component matching @healthicons/react or medical SVG
@@ -448,65 +449,20 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* =========================================================================
-          SECTION 5: FEATURED BEFORE/AFTER CASES PREVIEW & BIOETHICS NOTICE
+          SECTION 5: FEATURED VIDEO TESTIMONIALS & RESULTS PREVIEW
           ========================================================================= */}
       <section className="bg-cream-100 py-16 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            kicker="Evidencia y Casos Clínicos"
+            kicker="Evidencia y Testimonios Reales"
             title="Resultados reales con *rigor* bioético y consentimiento"
-            subtitle="Fotografías de pacientes reales que autorizaron su uso con fines informativos y educativos."
+            subtitle="Videos de pacientes reales que autorizaron compartir su experiencia, procedimiento y proceso de recuperación."
           />
 
-          {/* Cases Grid */}
+          {/* 3-Column Vertical 9:16 Video Results Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
-            {clinicalCases.slice(0, 3).map((item) => (
-              <div
-                key={item.id}
-                className="bg-white rounded-2xl overflow-hidden border border-cream-300 shadow-sm hover:shadow-elevated transition-all flex flex-col justify-between"
-              >
-                <div>
-                  <div className="relative overflow-hidden bg-navy-950">
-                    <img
-                      src={item.beforeAfterImage}
-                      alt={`Caso clínico de ${item.procedureName}`}
-                      className="w-full h-56 object-cover"
-                      loading="lazy"
-                    />
-                    <div className="absolute top-3 left-3 bg-navy-900/90 text-white text-[10px] font-bold px-2 py-0.5 rounded">
-                      Antes &amp; Después
-                    </div>
-                    <div className="absolute top-3 right-3 bg-medical-primary text-white text-[10px] font-bold px-2 py-0.5 rounded">
-                      {item.postOpDuration}
-                    </div>
-                  </div>
-
-                  <div className="p-5 space-y-2.5">
-                    <div className="flex items-center justify-between text-xs text-graphite-muted">
-                      <span>{item.patientDemographics.gender}, {item.patientDemographics.age} años</span>
-                      <span className="font-semibold text-medical-primary">{item.patientDemographics.location}</span>
-                    </div>
-
-                    <h4 className="font-serif text-lg font-bold text-navy-800 leading-snug">
-                      {item.title}
-                    </h4>
-
-                    <p className="text-xs text-graphite-body leading-relaxed line-clamp-2">
-                      {item.clinicalMetric}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="p-5 pt-0">
-                  <Link
-                    to="/resultados"
-                    className="inline-flex items-center gap-1 text-xs font-bold text-medical-primary hover:text-medical-hover"
-                  >
-                    <span>Ver caso detallado en resultados (+18)</span>
-                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                  </Link>
-                </div>
-              </div>
+            {videoResults.map((item) => (
+              <VideoResultCard key={item.id} item={item} />
             ))}
           </div>
 
@@ -625,7 +581,7 @@ export const HomePage: React.FC = () => {
                     </span>
                   </div>
                   <Link
-                    to={`/recursos/historias-de-vida/${story.slug}`}
+                    to={`/historias-de-vida/${story.slug}`}
                     className="text-xs font-bold text-medical-primary hover:text-medical-hover"
                   >
                     Leer relato
@@ -637,7 +593,7 @@ export const HomePage: React.FC = () => {
 
           <div className="text-center mt-10">
             <Link
-              to="/recursos/historias-de-vida"
+              to="/historias-de-vida"
               className="inline-flex items-center gap-2 text-sm font-bold text-medical-primary hover:text-medical-hover"
             >
               <span>Ver todos los testimonios de pacientes</span>

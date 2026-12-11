@@ -100,7 +100,7 @@ describe('Tier 3: Cross-Feature Combinations (5 Integrated Flows)', () => {
   });
 
   it('TC-T3-FLOW-04: Búsqueda en Blog -> Chip de Procedimiento Relacionado -> Intercepción +18 en Resultados', () => {
-    const harness = new OpaqueBoxHarness('/recursos/blog');
+    const harness = new OpaqueBoxHarness('/blog');
     expect(sessionStorage.getItem('adult_consent')).toBeFalsy();
 
     // 1. User searches for Vaser technology in blog
