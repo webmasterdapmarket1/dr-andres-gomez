@@ -3,6 +3,7 @@ export interface EducationItem {
   institution: string;
   location: string;
   year?: string;
+  diplomaUrl?: string;
 }
 
 export interface PhilosophyPillar {
@@ -70,12 +71,14 @@ export const doctorProfile: DoctorProfile = {
       institution: "Escuela de Medicina Juan N. Corpas",
       location: "Bogotá, Colombia",
       year: "1999",
+      diplomaUrl: "/certificates/diploma-medico-cirujano-corpas-1999.pdf",
     },
     {
       degree: "Especialista en Cirugía Plástica y Reparadora",
       institution: "SACPER (Sociedad Argentina de Cirugía Plástica, Estética y Reparadora) — Asociación Médica Argentina",
       location: "Buenos Aires, Argentina",
       year: "2011",
+      diplomaUrl: "/certificates/diploma-especialista-sacper.pdf",
     },
   ],
   memberships: [
@@ -85,6 +88,14 @@ export const doctorProfile: DoctorProfile = {
     "Habilitación Seccional de Salud de Bogotá D.C.",
   ],
   verifiedDocuments: [
+    {
+      id: "corpas",
+      title: "Diploma de Médico y Cirujano General",
+      issuer: "Escuela de Medicina Juan N. Corpas (Bogotá D.C., 1999)",
+      detail: "Diploma N° 3391 expedido el 11 de diciembre de 1999 tras culminación del programa médico-quirúrgico.",
+      pdfUrl: "/certificates/diploma-medico-cirujano-corpas-1999.pdf",
+      status: "available",
+    },
     {
       id: "sacper",
       title: "Diploma de Especialista en Cirugía Plástica y Reparadora",
@@ -165,6 +176,20 @@ export const doctorProfile: DoctorProfile = {
       certificateUrl: "/certificates/training-trasplante-capilar-2025.pdf",
     },
     {
+      year: 2025,
+      title: "Curso Básico de Soporte Vital Avanzado (ACLS)",
+      location: "Bogotá, Colombia (60 horas académicas · AJUDISP)",
+      organization: "Asociación AJUDISP",
+      certificateUrl: "/certificates/certificado-soporte-vital-avanzado-acls-2025.pdf",
+    },
+    {
+      year: 2025,
+      title: "Curso Básico de Atención Integral a Víctimas de Violencia Sexual",
+      location: "Bogotá, Colombia (40 horas académicas · AJUDISP)",
+      organization: "Asociación AJUDISP",
+      certificateUrl: "/certificates/certificado-atencion-victimas-violencia-sexual-2025.pdf",
+    },
+    {
       year: 2024,
       title: "XXXIX Congreso de la Sociedad Colombiana de Cirugía Plástica — Ciencia y Evidencia",
       location: "Medellín, Colombia (100 pts recertificación)",
@@ -184,6 +209,20 @@ export const doctorProfile: DoctorProfile = {
       location: "Buenos Aires, Argentina",
       organization: "FILACP / SACPER",
       certificateUrl: "/certificates/certificado-filacp-argentina-2024.pdf",
+    },
+    {
+      year: 2023,
+      title: "Curso Virtual de Bioseguridad",
+      location: "Bogotá, Colombia (30 horas académicas · Secretaría Distrital de Salud)",
+      organization: "Secretaría Distrital de Salud de Bogotá (CDEIS)",
+      certificateUrl: "/certificates/certificado-bioseguridad-sds-2023.pdf",
+    },
+    {
+      year: 2023,
+      title: "Curso AIVVS — Abordaje Integral a Víctimas de Violencia (Medicina y Enfermería)",
+      location: "Bogotá, Colombia (70 horas académicas · Secretaría Distrital de Salud)",
+      organization: "Secretaría Distrital de Salud de Bogotá (CDEIS)",
+      certificateUrl: "/certificates/certificado-aivvs-violencia-sds-2023.pdf",
     },
     { year: 2023, title: "Congreso Nacional SCCP: Innovaciones en Cirugía Mamaria y Contorno Corporal", location: "Cartagena, Colombia" },
     { year: 2022, title: "Congreso Latinoamericano de Cirugía Plástica (FILACP)", location: "Lima, Perú" },

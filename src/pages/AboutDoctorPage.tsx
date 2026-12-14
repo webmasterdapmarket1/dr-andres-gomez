@@ -24,7 +24,7 @@ export const AboutDoctorPage: React.FC = () => {
 
   const displayedCongresses = showAllCongresses
     ? doctorProfile.congressTimeline
-    : doctorProfile.congressTimeline.slice(0, 8);
+    : doctorProfile.congressTimeline.slice(0, 12);
 
   return (
     <div className="py-10 lg:py-16 space-y-16 lg:space-y-24">
@@ -146,6 +146,14 @@ export const AboutDoctorPage: React.FC = () => {
                 <h3 className="font-serif text-xl font-bold text-navy-800">Médico y Cirujano General</h3>
                 <p className="text-graphite-body font-medium">Escuela de Medicina Juan N. Corpas</p>
                 <p className="text-xs text-graphite-muted">Bogotá D.C., Colombia • Formación médico-quirúrgica integral con enfoque humanístico y rigor bioético.</p>
+                <a
+                  href="/certificates/diploma-medico-cirujano-corpas-1999.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 pt-1 text-xs font-bold text-medical-primary hover:underline"
+                >
+                  Ver Diploma Juan N. Corpas (PDF) →
+                </a>
               </div>
             </div>
 
@@ -159,6 +167,14 @@ export const AboutDoctorPage: React.FC = () => {
                 <h3 className="font-serif text-xl font-bold text-navy-800">Especialista en Cirugía Plástica y Reparadora</h3>
                 <p className="text-graphite-body font-medium">SACPER — Asociación Médica Argentina</p>
                 <p className="text-xs text-graphite-muted">Buenos Aires, Argentina • Especialización intensiva en cirugía reconstructiva, contorno corporal y armonización facial.</p>
+                <a
+                  href="/certificates/diploma-especialista-sacper.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 pt-1 text-xs font-bold text-medical-primary hover:underline"
+                >
+                  Ver Diploma SACPER (PDF) →
+                </a>
               </div>
             </div>
           </div>
