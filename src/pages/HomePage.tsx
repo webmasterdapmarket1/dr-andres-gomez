@@ -10,16 +10,15 @@ import {
   Clock,
   Phone,
   MessageCircle,
-  Star,
   ExternalLink,
   ChevronRight,
   Lock,
 } from 'lucide-react';
 import SectionHeading from '@/components/ui/SectionHeading';
 import VideoResultCard from '@/components/ui/VideoResultCard';
+import InstagramFeedSection from '@/components/sections/InstagramFeedSection';
 import { siteConfig } from '@/data/siteConfig';
 import { videoResults } from '@/data/cases';
-import { patientStories } from '@/data/resources';
 
 // GeneralSurgery Medical Icon component matching @healthicons/react or medical SVG
 const GeneralSurgeryIcon: React.FC<{ className?: string }> = ({ className = 'w-5 h-5' }) => (
@@ -538,70 +537,9 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* =========================================================================
-          SECTION 7: PATIENT STORIES PREVIEW
+          SECTION 7: INSTAGRAM FEED (@clinicaobesidadymetabolismo)
           ========================================================================= */}
-      <section className="bg-cream-100 py-16 lg:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            kicker="Historias de Vida"
-            title="La experiencia contada por pacientes que ya *transformaron* su vida"
-            subtitle="Testimonios reales sobre el trato humano, el postoperatorio y la confianza recuperada."
-          />
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
-            {patientStories.slice(0, 3).map((story) => (
-              <div
-                key={story.id}
-                className="bg-white rounded-2xl p-6 sm:p-7 border border-cream-300 shadow-sm flex flex-col justify-between"
-              >
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-1 text-amber-500">
-                      {[...Array(story.rating)].map((_, i) => (
-                        <Star key={i} className="w-4 h-4 fill-current" aria-hidden="true" />
-                      ))}
-                    </div>
-                    <span className="badge-medical-soft text-[10px] font-bold px-2 py-0.5 rounded-full">
-                      Verificada
-                    </span>
-                  </div>
-
-                  <p className="text-xs text-navy-800 italic leading-relaxed">
-                    &ldquo;{story.quote}&rdquo;
-                  </p>
-                </div>
-
-                <div className="pt-6 mt-4 border-t border-cream-300/60 flex items-center justify-between">
-                  <div>
-                    <span className="font-semibold text-xs text-navy-800 block">
-                      {story.patientName} ({story.age} años)
-                    </span>
-                    <span className="text-[11px] text-graphite-muted block">
-                      {story.city} • {story.procedureName}
-                    </span>
-                  </div>
-                  <Link
-                    to={`/historias-de-vida/${story.slug}`}
-                    className="text-xs font-bold text-medical-primary hover:text-medical-hover"
-                  >
-                    Leer relato
-                  </Link>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="text-center mt-10">
-            <Link
-              to="/historias-de-vida"
-              className="inline-flex items-center gap-2 text-sm font-bold text-medical-primary hover:text-medical-hover"
-            >
-              <span>Ver todos los testimonios de pacientes</span>
-              <ArrowRight className="w-4 h-4" aria-hidden="true" />
-            </Link>
-          </div>
-        </div>
-      </section>
+      <InstagramFeedSection />
 
       {/* =========================================================================
           SECTION 8: TORRE ZENTAI LOCATION PREVIEW & MAP

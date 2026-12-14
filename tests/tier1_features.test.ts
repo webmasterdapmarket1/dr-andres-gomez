@@ -10,7 +10,6 @@ import {
   CANONICAL_SITE_CONFIG,
   CANONICAL_PROCEDURES,
   SAMPLE_BLOG_ARTICLES,
-  CANONICAL_PATIENT_STORIES,
   CANONICAL_PRESS_ITEMS,
   CANONICAL_RESULTS_CASES,
   buildWhatsAppLink,
@@ -491,25 +490,28 @@ describe('Tier 1: Feature Coverage (60 Test Cases)', () => {
   });
 
   // ==========================================================================
-  // CARACTERÍSTICA 9: HISTORIAS DE VIDA Y PRENSA (5 CASOS)
+  // CARACTERÍSTICA 9: FEED DE INSTAGRAM Y PRENSA (5 CASOS)
   // ==========================================================================
-  describe('Feature 9: Historias de Vida y Prensa Médica', () => {
-    it('TC-T1-STORIES-01: Renderizado de Historias de Vida con testimonios reales', () => {
-      // Assert against CANONICAL_PATIENT_STORIES exported from canonical_data
-      expect(CANONICAL_PATIENT_STORIES.length).toBeGreaterThanOrEqual(2);
-      for (const s of CANONICAL_PATIENT_STORIES) {
-        expect(s.verified).toBe(true);
-        expect(s.name.length).toBeGreaterThanOrEqual(3);
-        expect(s.testimonial.length).toBeGreaterThan(20);
-        const procExists = CANONICAL_PROCEDURES.some((p) => p.slug === s.procedureSlug);
-        expect(procExists).toBe(true);
-      }
+  describe('Feature 9: Feed de Instagram y Prensa Médica', () => {
+    it('TC-T1-IG-01: Referencia al Feed de Instagram oficial de la clínica en Inicio', () => {
+      const igSectionPath = path.join(ROOT_DIR, 'src/components/sections/InstagramFeedSection.tsx');
+      const siteConfigPath = path.join(ROOT_DIR, 'src/data/siteConfig.ts');
+      const igContent = fs.readFileSync(igSectionPath, 'utf-8');
+      const configContent = fs.readFileSync(siteConfigPath, 'utf-8');
+
+      expect(igContent).toContain('@clinicaobesidadymetabolismo');
+      expect(igContent).toContain('data-wp-instagram-feed="@clinicaobesidadymetabolismo"');
+      expect(configContent).toContain('https://www.instagram.com/clinicaobesidadymetabolismo/');
     });
 
-    it('TC-T1-STORIES-02: Navegación al detalle y cross-link al procedimiento', () => {
-      const crossLink = '/procedimientos/cirugia-corporal/abdominoplastia';
-      const exists = CANONICAL_PROCEDURES.some((p) => `/procedimientos/${p.category}/${p.slug}` === crossLink);
-      expect(exists).toBe(true);
+    it('TC-T1-IG-02: Eliminación completa de rutas de Historias de Vida en App y navegación', () => {
+      const appContent = fs.readFileSync(path.join(ROOT_DIR, 'src/App.tsx'), 'utf-8');
+      const headerContent = fs.readFileSync(path.join(ROOT_DIR, 'src/components/layout/Header.tsx'), 'utf-8');
+      const navContent = fs.readFileSync(path.join(ROOT_DIR, 'src/data/navigation.ts'), 'utf-8');
+
+      expect(appContent).not.toContain('/historias-de-vida');
+      expect(headerContent).not.toContain('/historias-de-vida');
+      expect(navContent).not.toContain('/historias-de-vida');
     });
 
     it('TC-T1-PRESS-01: Muro de notas de prensa y apariciones en medios', () => {

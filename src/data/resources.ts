@@ -12,21 +12,6 @@ export interface BlogPost {
   relatedProcedureSlugs: string[];
 }
 
-export interface PatientStory {
-  id: string;
-  slug: string;
-  patientName: string;
-  age: number;
-  city: string;
-  procedureName: string;
-  procedureSlug: string;
-  rating: number;
-  postOpElapsed: string;
-  quote: string;
-  fullNarrative: string[];
-  verified: boolean;
-}
-
 export interface PressItem {
   id: string;
   mediaOutlet: string;
@@ -138,78 +123,6 @@ export const blogPosts: BlogPost[] = [
     date: "20 de Agosto, 2026",
     readTime: "5 min de lectura",
     relatedProcedureSlugs: []
-  }
-];
-
-export const patientStories: PatientStory[] = [
-  {
-    id: "story-1",
-    slug: "claudia-lipolisis-laser",
-    patientName: "Claudia M.",
-    age: 36,
-    city: "Bogotá",
-    procedureName: "Lipólisis Láser 3D & Tensamax",
-    procedureSlug: "lipolisis-laser",
-    rating: 5,
-    postOpElapsed: "4 meses postoperatorio",
-    quote: "El Dr. Andrés Gómez entendió exactamente lo que buscaba: definir mi cintura sin exageraciones. La recuperación con el equipo de enfermería fue increíblemente rápida y sin dolor.",
-    fullNarrative: [
-      "Tras haber probado dietas estrictas y rutinas intensas en el gimnasio, persistían depósitos grasos en mi abdomen bajo y flancos que me hacían sentir incómoda con mi ropa.",
-      "En la consulta de valoración presencial, el Dr. Gómez me explicó con total honestidad qué podíamos lograr mediante Lipólisis Láser y retracción de piel con Tensamax.",
-      "A los cuatro meses de la intervención, mi silueta es armónica, natural y mi piel quedó completamente adherida. La atención del equipo de enfermería fue insuperable."
-    ],
-    verified: true
-  },
-  {
-    id: "story-2",
-    slug: "sandra-abdominoplastia",
-    patientName: "Sandra P.",
-    age: 44,
-    city: "Miami, EE.UU.",
-    procedureName: "Abdominoplastia Reconstructiva",
-    procedureSlug: "abdominoplastia",
-    rating: 5,
-    postOpElapsed: "6 meses postoperatorio",
-    quote: "Viajé desde el exterior para operarme con el Dr. Gómez. La atención desde la primera teleconsulta hasta el retiro de puntos me dio una tranquilidad inmensa. Mi abdomen quedó plano y natural.",
-    fullNarrative: [
-      "Luego de dos embarazos gemelares, sufría de una diástasis abdominal severa que me generaba molestias posturales y exceso de piel flácida.",
-      "Coordinar mi viaje médico fue sumamente sencillo. El equipo me acompañó en cada paso y el procedimiento se realizó en una sala quirúrgica impecable.",
-      "Hoy puedo lucir vestidos ajustados con total seguridad y no siento dolor ni incomodidad."
-    ],
-    verified: true
-  },
-  {
-    id: "story-3",
-    slug: "marcela-pexia-mamaria",
-    patientName: "Marcela R.",
-    age: 29,
-    city: "Medellín",
-    procedureName: "Pexia Mamaria con Implantes",
-    procedureSlug: "pexia-mamaria",
-    rating: 5,
-    postOpElapsed: "5 meses postoperatorio",
-    quote: "La calidez del doctor y la precisión en el quirófano superaron mis expectativas. El resultado de mis senos se ve completamente armónico con mi contextura.",
-    fullNarrative: [
-      "Deseaba recuperar la firmeza y proyección de mi busto sin que se viera exagerado. El doctor me asesoró en la elección del implante y la técnica periareolar.",
-      "Las cicatrices son casi imperceptibles y la simetría es perfecta. Volvería a ponerme en sus manos sin dudarlo."
-    ],
-    verified: true
-  },
-  {
-    id: "story-4",
-    slug: "alejandro-ginecomastia",
-    patientName: "Alejandro V.",
-    age: 38,
-    city: "Bogotá",
-    procedureName: "Ginecomastia y Marcación Pectoral",
-    procedureSlug: "ginecomastia",
-    rating: 5,
-    postOpElapsed: "3 meses postoperatorio",
-    quote: "Tenía una gran inseguridad para ir a la piscina o usar camisas ajustadas. La cirugía fue ambulatoria, el dolor fue mínimo y el cambio en mi torso es rotundo.",
-    fullNarrative: [
-      "El Dr. Gómez combinó la extracción glandular con lipólisis de contorno pectoral. En pocos días pude retomar mi trabajo y hoy me siento lleno de energía y confianza."
-    ],
-    verified: true
   }
 ];
 

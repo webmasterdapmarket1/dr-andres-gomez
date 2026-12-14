@@ -331,7 +331,6 @@ export const Header: React.FC = () => {
                 className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-sm font-medium transition-colors ${
                   isResourcesOpen ||
                   location.pathname.startsWith('/blog') ||
-                  location.pathname.startsWith('/historias-de-vida') ||
                   location.pathname.startsWith('/prensa')
                     ? 'text-medical-primary font-semibold'
                     : 'text-navy-800 hover:text-medical-primary'
@@ -354,12 +353,6 @@ export const Header: React.FC = () => {
                     className="block px-4 py-2 text-sm text-navy-800 hover:bg-cream-50 hover:text-medical-primary font-medium"
                   >
                     Blog Médico
-                  </Link>
-                  <Link
-                    to="/historias-de-vida"
-                    className="block px-4 py-2 text-sm text-navy-800 hover:bg-cream-50 hover:text-medical-primary font-medium"
-                  >
-                    Historias de Vida
                   </Link>
                   <Link
                     to="/prensa"
@@ -494,12 +487,6 @@ export const Header: React.FC = () => {
                     className="block px-3 py-2 rounded-xl text-sm font-medium text-navy-800 hover:bg-cream-200"
                   >
                     Blog Médico
-                  </Link>
-                  <Link
-                    to="/historias-de-vida"
-                    className="block px-3 py-2 rounded-xl text-sm font-medium text-navy-800 hover:bg-cream-200"
-                  >
-                    Historias de Vida
                   </Link>
                   <Link
                     to="/prensa"

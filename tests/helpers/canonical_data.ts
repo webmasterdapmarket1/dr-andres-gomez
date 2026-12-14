@@ -875,29 +875,6 @@ export function validateContactPayload(data: ContactPayload): { valid: boolean; 
   return { valid: Object.keys(errors).length === 0, errors };
 }
 
-export const CANONICAL_PATIENT_STORIES = [
-  {
-    id: 'historia-camila-r',
-    name: 'Camila R.',
-    procedure: 'Abdominoplastia + Lipoescultura',
-    procedureSlug: 'abdominoplastia',
-    category: 'cirugia-corporal',
-    origin: 'Bogotá, Colombia',
-    verified: true,
-    testimonial: 'Recuperé la seguridad en mi cuerpo después de mis embarazos.'
-  },
-  {
-    id: 'historia-valentina-m',
-    name: 'Valentina M.',
-    procedure: 'Rinoplastia Ultrasónica',
-    procedureSlug: 'rinoplastia-ultrasonica',
-    category: 'cirugia-facial',
-    origin: 'Medellín, Colombia',
-    verified: true,
-    testimonial: 'Buscaba una nariz armónica y funcional sin cicatrices visibles.'
-  }
-];
-
 export const CANONICAL_PRESS_ITEMS = [
   {
     medium: 'Caracol Televisión',

@@ -13,7 +13,7 @@
 | Enfoque | Sitio de **marca personal** del Dr. Andrés Gómez, cirujano plástico. La Clínica Colombiana de Obesidad y Metabolismo se nombra como respaldo, sin protagonismo. |
 | Dominio | Dominio propio del doctor, independiente del de la clínica (sitio nuevo). |
 | Conversión principal | **Reserva tu cita** → WhatsApp (canal principal) + formulario en `/agendar` + teléfono (secundario). |
-| Se incluye | Procedimientos de cirugía corporal, facial e íntima; resultados; blog; historias de vida; prensa; contacto; política de datos. |
+| Se incluye | Procedimientos de cirugía corporal, facial e íntima; resultados; blog; prensa; feed de Instagram; contacto; política de datos. |
 | Se omite | Equipo multidisciplinario, tratamientos estéticos no quirúrgicos, sueroterapias, tratamiento metabólico, balón gástrico, rejuvenecimiento facial, PQRSF, estados financieros, asociación de usuarios, participación social, formas de pago, solicitud de historia clínica. |
 
 ---
@@ -61,7 +61,6 @@
 │   └── /cirugia-intima
 ├── /recursos
 │   ├── /blog                       Listado + /blog/[articulo]
-│   ├── /historias-de-vida          Listado + /historias-de-vida/[historia]
 │   └── /prensa                     Listado de notas de prensa
 ├── /agendar                        Reserva tu cita
 ├── /contacto
@@ -149,7 +148,7 @@ Base de las URLs fuente: `https://clinicacolombianaobesidad.com/servicios/`
 - **Procedimientos** (mega menú: Cirugía corporal · Cirugía facial · Cirugía íntima, con sus procedimientos)
 - Sobre el Dr. Gómez
 - Resultados
-- **Recursos** (desplegable: Blog · Historias de vida · Prensa)
+- **Recursos** (desplegable: Blog · Prensa)
 - Contacto
 - Botón CTA: **Reserva tu cita**
 
@@ -177,7 +176,7 @@ Base de las URLs fuente: `https://clinicacolombianaobesidad.com/servicios/`
 4. **Procedimientos:** 3 tarjetas de categoría (Corporal, Facial, Íntima) con imagen, descripción corta y enlace + procedimientos destacados.
 5. **Resultados:** slider de antes/después seleccionados → `/resultados`.
 6. **Por qué elegirnos:** 3–4 diferenciales (tecnología láser, resultados naturales, recuperación rápida, respaldo clínico).
-7. **Historias de vida:** 2–3 testimonios destacados → `/recursos/historias-de-vida`.
+7. **Feed de Instagram:** bloque referenciado de `@clinicaobesidadymetabolismo` (https://www.instagram.com/clinicaobesidadymetabolismo/) conectado por plugin en WordPress.
 8. **Blog:** últimos 3 artículos.
 9. **Bloque de agendamiento:** CTA final con WhatsApp + formulario corto.
 
@@ -247,12 +246,7 @@ Textos tomados fielmente de la página fuente en la clínica (ver sección 3). L
 - **Detalle `/recursos/blog/[articulo]`:** título, autor (Dr. Gómez), fecha, contenido, procedimientos relacionados, artículos relacionados, CTA.
 - **Fuente:** migración de https://clinicacolombianaobesidad.com/blog-saludable/ (seleccionar artículos alineados con cirugía plástica).
 
-### 5.8 Historias de vida — `/recursos/historias-de-vida`
-- **Listado:** tarjetas con foto, nombre (o iniciales), procedimiento y extracto.
-- **Detalle:** testimonio completo, video si existe, procedimiento relacionado, CTA.
-- **Fuente:** https://clinicacolombianaobesidad.com/historias-de-vida/
-
-### 5.9 Prensa — `/recursos/prensa`
+### 5.8 Prensa — `/recursos/prensa`
 - Listado de apariciones en medios: logo del medio, titular, fecha, enlace o video.
 - **Fuente:** https://clinicacolombianaobesidad.com/notas-prensa/
 
@@ -331,8 +325,8 @@ Indicios disponibles (documento *Servicios_pagina_web* y fuentes actuales), **pe
 | 3 | Índice | `/procedimientos` + 3 índices de categoría |
 | 4 | Procedimiento | 28 páginas |
 | 5 | Resultados | Índice + 3 galerías |
-| 6 | Listado de contenidos | Blog, Historias de vida, Prensa |
-| 7 | Detalle de contenido | Artículo de blog, Historia de vida |
+| 6 | Listado de contenidos | Blog, Prensa |
+| 7 | Detalle de contenido | Artículo de blog |
 | 8 | Formularios / texto | Agendar, Contacto, Política de datos |
 
 ---

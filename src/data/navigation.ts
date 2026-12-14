@@ -261,7 +261,6 @@ export const MAIN_NAV_ITEMS: NavItem[] = [
   { label: 'Sobre el Dr. Gómez', href: '/sobre-el-dr-gomez' },
   { label: 'Resultados', href: '/resultados' },
   { label: 'Blog', href: '/blog' },
-  { label: 'Historias de Vida', href: '/historias-de-vida' },
   { label: 'Prensa', href: '/prensa' },
   { label: 'Contacto', href: '/contacto' },
 ];
@@ -272,7 +271,6 @@ export const FOOTER_QUICK_LINKS: NavItem[] = [
   { label: 'Catálogo de Procedimientos', href: '/procedimientos' },
   { label: 'Casos Clínicos & Resultados (+18)', href: '/resultados' },
   { label: 'Blog Médico', href: '/blog' },
-  { label: 'Historias de Pacientes', href: '/historias-de-vida' },
   { label: 'Apariciones en Prensa', href: '/prensa' },
   { label: 'Ubicación y Contacto', href: '/contacto' },
   { label: 'Reserva tu Cita', href: '/agendar' },

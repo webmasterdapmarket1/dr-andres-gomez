@@ -9,7 +9,6 @@ import { describe, it, expect, beforeEach } from './helpers/test-runner.ts';
 import {
   CANONICAL_PROCEDURES,
   CANONICAL_SITE_CONFIG,
-  CANONICAL_PATIENT_STORIES,
   SAMPLE_BLOG_ARTICLES,
   validateBookingPayload,
   validateContactPayload,
@@ -479,10 +478,10 @@ describe('Tier 2: Boundary & Corner Cases (40 Test Cases)', () => {
       expect(article).toBeUndefined();
     });
 
-    it('TC-T2-404-05: Historia de vida no registrada (/historias-de-vida/historia-no-existente)', () => {
-      // Verify against CANONICAL_PATIENT_STORIES exported from canonical_data
-      const story = CANONICAL_PATIENT_STORIES.find((s) => s.id === 'historia-no-existente');
-      expect(story).toBeUndefined();
+    it('TC-T2-404-05: Ruta eliminada (/historias-de-vida) cae en fallback 404', () => {
+      const appContent = fs.readFileSync(path.join(ROOT_DIR, 'src/App.tsx'), 'utf-8');
+      expect(appContent).not.toContain('/historias-de-vida');
+      expect(appContent).toContain('path="*"');
     });
   });
 });

@@ -29,8 +29,6 @@ import ResultsIndexPage from '@/pages/ResultsIndexPage';
 import ResultsCategoryPage from '@/pages/ResultsCategoryPage';
 import BlogListPage from '@/pages/BlogListPage';
 import BlogPostPage from '@/pages/BlogPostPage';
-import StoriesListPage from '@/pages/StoriesListPage';
-import StoryDetailPage from '@/pages/StoryDetailPage';
 import PressPage from '@/pages/PressPage';
 import BookAppointmentPage from '@/pages/BookAppointmentPage';
 import ContactPage from '@/pages/ContactPage';
@@ -52,11 +50,9 @@ export const App: React.FC = () => {
           <Route path="/resultados" element={<ResultsIndexPage />} />
           <Route path="/resultados/:categoria" element={<ResultsCategoryPage />} />
 
-          {/* Recursos: Blog, Historias de Vida, Prensa (rutas directas) */}
+          {/* Recursos: Blog y Prensa (rutas directas) */}
           <Route path="/blog" element={<BlogListPage />} />
           <Route path="/blog/:slug" element={<BlogPostPage />} />
-          <Route path="/historias-de-vida" element={<StoriesListPage />} />
-          <Route path="/historias-de-vida/:slug" element={<StoryDetailPage />} />
           <Route path="/prensa" element={<PressPage />} />
 
           {/* Catálogo Quirúrgico (29 Procedimientos) */}
